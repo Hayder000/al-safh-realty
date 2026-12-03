@@ -18,7 +18,7 @@ export async function FeaturedSection({ listings, locale }: FeaturedSectionProps
       aria-labelledby="featured-heading"
       className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16"
     >
-      <div className="flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-6 sm:flex-row sm:items-end">
+      <div className="animate-editorial flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-6 sm:flex-row sm:items-end">
         <div>
           <h2
             id="featured-heading"
@@ -40,7 +40,7 @@ export async function FeaturedSection({ listings, locale }: FeaturedSectionProps
         </Link>
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="animate-editorial-delay-1 mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {listings.map((listing) => (
           <ListingCard key={listing.id} listing={listing} />
         ))}

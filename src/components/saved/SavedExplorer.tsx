@@ -51,7 +51,7 @@ export function SavedExplorer() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
-      <div className="flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-6 sm:flex-row sm:items-end">
+      <div className="animate-hero-glide flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-6 sm:flex-row sm:items-end">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
             {t('title')}
@@ -107,7 +107,7 @@ export function SavedExplorer() {
       {savedListings.length === 0 ? (
         <div
           data-testid="saved-empty-state"
-          className="mt-8 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-8 text-center sm:p-14"
+          className="animate-editorial-delay-1 mt-8 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-8 text-center sm:p-14"
         >
           <h2 className="text-xl font-bold text-[var(--text-primary)]">{t('emptyTitle')}</h2>
           <p className="mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -123,7 +123,7 @@ export function SavedExplorer() {
           </div>
         </div>
       ) : (
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="animate-editorial-delay-1 mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {savedListings.map((listing) => (
             <ListingCard key={listing.id} listing={listing} headingLevel="h2" />
           ))}

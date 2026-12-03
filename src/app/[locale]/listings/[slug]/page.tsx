@@ -191,7 +191,7 @@ export default async function ListingDetailPage({
 
       <nav
         aria-label={tDetail('breadcrumbsListings')}
-        className="mb-4 flex flex-wrap items-center gap-1 text-xs text-[var(--text-secondary)]"
+        className="animate-soft-fade mb-4 flex flex-wrap items-center gap-1 text-xs text-[var(--text-secondary)]"
       >
         <Link
           href="/"
@@ -210,11 +210,13 @@ export default async function ListingDetailPage({
         <span className="truncate font-medium text-[var(--text-primary)]">{title}</span>
       </nav>
 
-      <ListingGallery images={listing.images} title={title} />
+      <div className="animate-hero-glide">
+        <ListingGallery images={listing.images} title={title} />
+      </div>
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
         <div className="space-y-8 lg:col-span-8">
-          <div className="border-b border-[var(--border-rule)] pb-6">
+          <div className="animate-editorial border-b border-[var(--border-rule)] pb-6">
             <div className="flex flex-wrap items-center gap-2">
               <Badge
                 variant={listing.purpose === 'sale' ? 'solid' : 'neutral'}
@@ -256,7 +258,7 @@ export default async function ListingDetailPage({
             </div>
           </div>
 
-          <section aria-labelledby="specs-heading">
+          <section aria-labelledby="specs-heading" className="animate-editorial-delay-1">
             <h2 id="specs-heading" className="text-lg font-bold text-[var(--text-primary)]">
               {tDetail('specsTitle')}
             </h2>
@@ -279,7 +281,7 @@ export default async function ListingDetailPage({
             </dl>
           </section>
 
-          <section aria-labelledby="desc-heading">
+          <section aria-labelledby="desc-heading" className="animate-editorial-delay-2">
             <h2 id="desc-heading" className="text-lg font-bold text-[var(--text-primary)]">
               {tDetail('descriptionTitle')}
             </h2>
@@ -288,7 +290,7 @@ export default async function ListingDetailPage({
             </p>
           </section>
 
-          <section aria-labelledby="features-heading">
+          <section aria-labelledby="features-heading" className="animate-editorial-delay-2">
             <h2 id="features-heading" className="text-lg font-bold text-[var(--text-primary)]">
               {tDetail('featuresTitle')}
             </h2>
@@ -308,7 +310,7 @@ export default async function ListingDetailPage({
             </ul>
           </section>
 
-          <section aria-labelledby="location-heading">
+          <section aria-labelledby="location-heading" className="animate-editorial-delay-3">
             <div className="mb-3">
               <h2 id="location-heading" className="text-lg font-bold text-[var(--text-primary)]">
                 {tDetail('locationTitle')}
@@ -322,32 +324,38 @@ export default async function ListingDetailPage({
             />
           </section>
 
-          {listing.purpose === 'sale' ? <MortgageCalculator priceJod={listing.priceJod} /> : null}
+          {listing.purpose === 'sale' ? (
+            <div className="animate-editorial-delay-3">
+              <MortgageCalculator priceJod={listing.priceJod} />
+            </div>
+          ) : null}
         </div>
 
         <aside className="lg:col-span-4">
-          <div className="sticky top-24 space-y-5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm sm:p-6">
-            <div>
-              <p className="text-xs font-medium text-[var(--text-secondary)]">
-                {tProp(`purposes.${listing.purpose}`)}
-              </p>
-              <p className="mt-1 text-3xl font-bold tracking-tight text-[var(--text-primary)] tabular-nums">
-                {priceText}
-                {listing.purpose === 'rent' ? (
-                  <span className="ms-1.5 text-sm font-medium text-[var(--text-secondary)]">
-                    {tProp('perMonth')}
-                  </span>
-                ) : null}
-              </p>
-              {pricePerSqm !== null ? (
-                <p className="mt-1 text-xs font-medium text-[var(--text-secondary)] tabular-nums">
-                  {formatNumber(pricePerSqm, resolved)} {tProp('perSqm')}
+          <div className="sticky top-24">
+            <div className="animate-editorial-delay-1 space-y-5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm sm:p-6">
+              <div>
+                <p className="text-xs font-medium text-[var(--text-secondary)]">
+                  {tProp(`purposes.${listing.purpose}`)}
                 </p>
-              ) : null}
-            </div>
+                <p className="mt-1 text-3xl font-bold tracking-tight text-[var(--text-primary)] tabular-nums">
+                  {priceText}
+                  {listing.purpose === 'rent' ? (
+                    <span className="ms-1.5 text-sm font-medium text-[var(--text-secondary)]">
+                      {tProp('perMonth')}
+                    </span>
+                  ) : null}
+                </p>
+                {pricePerSqm !== null ? (
+                  <p className="mt-1 text-xs font-medium text-[var(--text-secondary)] tabular-nums">
+                    {formatNumber(pricePerSqm, resolved)} {tProp('perSqm')}
+                  </p>
+                ) : null}
+              </div>
 
-            <div className="border-t border-[var(--border-rule)] pt-4">
-              <DetailActions listing={listing} />
+              <div className="border-t border-[var(--border-rule)] pt-4">
+                <DetailActions listing={listing} />
+              </div>
             </div>
           </div>
         </aside>
@@ -356,7 +364,7 @@ export default async function ListingDetailPage({
       {similar.length > 0 ? (
         <section
           aria-labelledby="similar-heading"
-          className="mt-14 border-t border-[var(--border-rule)] pt-10"
+          className="animate-editorial-delay-2 mt-14 border-t border-[var(--border-rule)] pt-10"
         >
           <h2 id="similar-heading" className="text-xl font-bold text-[var(--text-primary)]">
             {tDetail('similarTitle')}

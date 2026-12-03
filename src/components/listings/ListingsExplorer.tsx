@@ -178,7 +178,7 @@ export function ListingsExplorer() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
-      <div className="flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-5 sm:flex-row sm:items-end">
+      <div className="animate-hero-glide flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-5 sm:flex-row sm:items-end">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
             {t('title')}
@@ -239,7 +239,7 @@ export function ListingsExplorer() {
       </div>
 
       {/* Desktop Filter Panel */}
-      <div className="mt-5 hidden rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-4 lg:block">
+      <div className="animate-editorial-delay-1 mt-5 hidden rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-4 lg:block">
         <FilterFields
           filters={filters}
           onChange={updateFilters}
@@ -249,67 +249,69 @@ export function ListingsExplorer() {
       </div>
 
       {/* Mobile Sticky Control Bar: List/Map Toggle + Bottom Filter Drawer + Sort */}
-      <div className="glass-surface sticky top-16 z-30 -mx-4 mt-4 flex flex-wrap items-center justify-between gap-2 border-y border-[var(--border-rule)] px-4 py-2.5 sm:-mx-6 sm:px-6 lg:hidden">
-        <div
-          role="group"
-          aria-label={t('viewMode.list')}
-          className="inline-flex rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-1"
-        >
-          <button
-            type="button"
-            data-testid="mobile-view-list"
-            aria-pressed={mobileView === 'list'}
-            onClick={() => setMobileView('list')}
-            className={cn(
-              'smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[4px] px-3 text-sm font-semibold',
-              mobileView === 'list'
-                ? 'bg-[var(--accent-primary)] text-white'
-                : 'text-[var(--text-secondary)]',
-            )}
+      <div className="glass-surface sticky top-16 z-30 -mx-4 mt-4 border-y border-[var(--border-rule)] px-4 py-2.5 sm:-mx-6 sm:px-6 lg:hidden">
+        <div className="animate-editorial-delay-1 flex flex-wrap items-center justify-between gap-2">
+          <div
+            role="group"
+            aria-label={t('viewMode.list')}
+            className="inline-flex rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-1"
           >
-            <List className="h-4 w-4" aria-hidden="true" />
-            <span>{t('viewMode.list')}</span>
-          </button>
-          <button
-            type="button"
-            data-testid="mobile-view-map"
-            aria-pressed={mobileView === 'map'}
-            onClick={() => setMobileView('map')}
-            className={cn(
-              'smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[4px] px-3 text-sm font-semibold',
-              mobileView === 'map'
-                ? 'bg-[var(--accent-primary)] text-white'
-                : 'text-[var(--text-secondary)]',
-            )}
-          >
-            <MapIcon className="h-4 w-4" aria-hidden="true" />
-            <span>{t('viewMode.map')}</span>
-          </button>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <MobileFilterDrawer filters={filters} onApply={commitFilters} onReset={resetFilters} />
-
-          <div className="relative">
-            <label htmlFor="mobile-sort" className="sr-only">
-              {t('sortLabel')}
-            </label>
-            <select
-              id="mobile-sort"
-              value={filters.sort}
-              onChange={(e) => updateFilters({ sort: e.target.value as SortOption })}
-              className="smooth-interactive min-h-[44px] max-w-[155px] appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] ps-3 pe-8 text-base font-medium text-[var(--text-primary)]"
+            <button
+              type="button"
+              data-testid="mobile-view-list"
+              aria-pressed={mobileView === 'list'}
+              onClick={() => setMobileView('list')}
+              className={cn(
+                'smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[4px] px-3 text-sm font-semibold',
+                mobileView === 'list'
+                  ? 'bg-[var(--accent-primary)] text-white'
+                  : 'text-[var(--text-secondary)]',
+              )}
             >
-              {SORT_OPTIONS.map((option) => (
-                <option key={option} value={option}>
-                  {t(`sortOptions.${option}`)}
-                </option>
-              ))}
-            </select>
-            <ChevronDown
-              className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-              aria-hidden="true"
-            />
+              <List className="h-4 w-4" aria-hidden="true" />
+              <span>{t('viewMode.list')}</span>
+            </button>
+            <button
+              type="button"
+              data-testid="mobile-view-map"
+              aria-pressed={mobileView === 'map'}
+              onClick={() => setMobileView('map')}
+              className={cn(
+                'smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[4px] px-3 text-sm font-semibold',
+                mobileView === 'map'
+                  ? 'bg-[var(--accent-primary)] text-white'
+                  : 'text-[var(--text-secondary)]',
+              )}
+            >
+              <MapIcon className="h-4 w-4" aria-hidden="true" />
+              <span>{t('viewMode.map')}</span>
+            </button>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <MobileFilterDrawer filters={filters} onApply={commitFilters} onReset={resetFilters} />
+
+            <div className="relative">
+              <label htmlFor="mobile-sort" className="sr-only">
+                {t('sortLabel')}
+              </label>
+              <select
+                id="mobile-sort"
+                value={filters.sort}
+                onChange={(e) => updateFilters({ sort: e.target.value as SortOption })}
+                className="smooth-interactive min-h-[44px] max-w-[155px] appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] ps-3 pe-8 text-base font-medium text-[var(--text-primary)]"
+              >
+                {SORT_OPTIONS.map((option) => (
+                  <option key={option} value={option}>
+                    {t(`sortOptions.${option}`)}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown
+                className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
+                aria-hidden="true"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -338,7 +340,7 @@ export function ListingsExplorer() {
           {results.length === 0 ? (
             <div
               data-testid="empty-results-state"
-              className="rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-8 text-center sm:p-12"
+              className="animate-editorial-delay-2 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-8 text-center sm:p-12"
             >
               <h2 className="text-lg font-bold text-[var(--text-primary)]">{t('emptyTitle')}</h2>
               <p className="mx-auto mt-2 max-w-md text-sm text-[var(--text-secondary)]">
@@ -352,7 +354,7 @@ export function ListingsExplorer() {
               </div>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+            <div className="animate-editorial-delay-2 grid grid-cols-1 gap-5 sm:grid-cols-2">
               {results.map((listing, idx) => (
                 <ListingCard
                   key={listing.id}
@@ -372,7 +374,7 @@ export function ListingsExplorer() {
           <div className="flex flex-col gap-2.5 lg:sticky lg:top-20 lg:h-[calc(100svh-6.5rem)]">
             <div
               data-testid="map-legend"
-              className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-medium text-[var(--text-secondary)]"
+              className="animate-editorial-delay-2 flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-medium text-[var(--text-secondary)]"
             >
               <span className="inline-flex items-center gap-2">
                 <span
@@ -390,7 +392,7 @@ export function ListingsExplorer() {
               </span>
             </div>
 
-            <div className="h-[58svh] min-h-[360px] shrink-0 lg:h-auto lg:min-h-0 lg:flex-1">
+            <div className="animate-editorial-delay-2 h-[58svh] min-h-[360px] shrink-0 lg:h-auto lg:min-h-0 lg:flex-1">
               <ListingsMap
                 listings={results}
                 highlightedId={highlightedId}

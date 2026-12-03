@@ -22,7 +22,7 @@ export async function NeighborhoodGrid({ neighborhoods, locale }: NeighborhoodGr
       className="border-t border-[var(--border-rule)] bg-[var(--bg-surface)]"
     >
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
-        <div className="max-w-2xl">
+        <div className="animate-editorial max-w-2xl">
           <h2
             id="neighborhoods-heading"
             className="text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
@@ -32,7 +32,7 @@ export async function NeighborhoodGrid({ neighborhoods, locale }: NeighborhoodGr
           <p className="mt-2 text-sm text-[var(--text-secondary)] sm:text-base">{t('subtitle')}</p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="animate-editorial-delay-1 mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {neighborhoods.map((hood) => (
             <Link
               key={hood.id}

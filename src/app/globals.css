@@ -114,22 +114,22 @@ button {
 @keyframes heroGlide {
   from {
     opacity: 0.99;
-    transform: translateY(12px);
+    transform: translate3d(0, 14px, 0);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0);
   }
 }
 
 @keyframes editorialEnter {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translate3d(0, 16px, 0);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0);
   }
 }
 
@@ -250,6 +250,10 @@ button {
 
 .animate-editorial-delay-2 {
   animation: editorialEnter 900ms var(--ease-editorial) 280ms both;
+}
+
+.animate-editorial-delay-3 {
+  animation: editorialEnter 920ms var(--ease-editorial) 400ms both;
 }
 
 .animate-soft-fade {

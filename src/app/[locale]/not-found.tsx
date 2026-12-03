@@ -6,7 +6,7 @@ export default function LocaleNotFound() {
   const t = useTranslations('notFound');
 
   return (
-    <section className="mx-auto flex max-w-2xl flex-col items-center justify-center px-4 py-24 text-center">
+    <section className="animate-hero-glide mx-auto flex max-w-2xl flex-col items-center justify-center px-4 py-24 text-center">
       <p className="text-sm font-semibold text-[var(--accent-primary)] tabular-nums">404</p>
       <h1 className="mt-3 text-2xl font-bold text-[var(--text-primary)] sm:text-3xl">
         {t('title')}

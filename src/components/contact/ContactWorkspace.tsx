@@ -64,7 +64,7 @@ export function ContactWorkspace() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
-      <div className="max-w-2xl border-b border-[var(--border-rule)] pb-6">
+      <div className="animate-hero-glide max-w-2xl border-b border-[var(--border-rule)] pb-6">
         <h1 className="text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
           {t('title')}
         </h1>
@@ -76,7 +76,7 @@ export function ContactWorkspace() {
       {attachedListing ? (
         <div
           data-testid="contact-prefilled-banner"
-          className="mt-6 flex flex-col justify-between gap-3 rounded-[8px] border border-[var(--accent-primary)]/35 bg-[var(--accent-soft)] p-4 sm:flex-row sm:items-center"
+          className="animate-editorial-delay-1 mt-6 flex flex-col justify-between gap-3 rounded-[8px] border border-[var(--accent-primary)]/35 bg-[var(--accent-soft)] p-4 sm:flex-row sm:items-center"
         >
           <div className="min-w-0">
             <Badge variant="solid">{t('prefilledBadge')}</Badge>
@@ -108,7 +108,7 @@ export function ContactWorkspace() {
       ) : null}
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="space-y-6 lg:col-span-5">
+        <div className="animate-editorial-delay-1 space-y-6 lg:col-span-5">
           <div className="rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 sm:p-6">
             <h2 className="text-lg font-bold text-[var(--text-primary)]">
               {t('whatsappDirectTitle')}
@@ -189,7 +189,7 @@ export function ContactWorkspace() {
           </div>
         </div>
 
-        <div className="lg:col-span-7">
+        <div className="animate-editorial-delay-2 lg:col-span-7">
           <div className="rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 sm:p-6">
             <h2 className="text-lg font-bold text-[var(--text-primary)]">{t('formTitle')}</h2>
 

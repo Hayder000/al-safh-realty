@@ -212,4 +212,19 @@ test.describe('Al-Safh Realty core user flows', () => {
     await page.getByRole('button', { name: 'Close menu' }).click();
     await expect(drawer).toBeHidden({ timeout: 2500 });
   });
+
+  test('all secondary routes apply consistent entrance animations', async ({ page }) => {
+    for (const route of [
+      '/en/listings/',
+      '/en/saved/',
+      '/en/contact/',
+      '/en/listings/abdoun-stone-terrace-apartment/',
+    ]) {
+      await page.goto(route);
+      await expect(page.locator('main h1')).toBeVisible();
+      await expect(
+        page.locator('main .animate-hero-glide, main .animate-editorial').first(),
+      ).toBeVisible();
+    }
+  });
 });
