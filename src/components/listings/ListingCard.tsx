@@ -156,7 +156,7 @@ export function ListingCard({
         <Heading className="mt-2 line-clamp-2 text-base leading-snug font-semibold text-[var(--text-primary)]">
           <Link
             href={`/listings/${listing.slug}/`}
-            className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)] focus-visible:underline"
+            className="smooth-interactive inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)] focus-visible:underline"
           >
             {title}
           </Link>

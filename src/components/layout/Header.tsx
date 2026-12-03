@@ -58,7 +58,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="smooth-interactive inline-flex min-h-[44px] items-center gap-2.5 rounded-[6px] px-1 py-1 text-[var(--text-primary)] hover:opacity-85"
+          className="smooth-interactive inline-flex min-h-[46px] items-center gap-2.5 rounded-[6px] px-1 py-1 text-[var(--text-primary)] hover:opacity-85"
         >
           <BrandMark />
           <span className="flex flex-col leading-tight">

@@ -33,7 +33,7 @@ export async function FeaturedSection({ listings, locale }: FeaturedSectionProps
 
         <Link
           href="/listings/"
-          className="smooth-interactive inline-flex min-h-[44px] shrink-0 items-center gap-2 self-start rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] sm:self-auto"
+          className="smooth-interactive inline-flex min-h-[46px] shrink-0 items-center gap-2 self-start rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] sm:self-auto"
         >
           <span>{t('viewAll')}</span>
           <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />

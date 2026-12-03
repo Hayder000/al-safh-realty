@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AttributionControl, MapLibreMap, Marker, setWorkerUrl } from 'maplibre-gl';
 import { Minus, Plus } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { applyRegionalLabelFilter } from '@/lib/map/basemap-filter';
 
 const OPENFREEMAP_POSITRON = 'https://tiles.openfreemap.org/styles/positron';
 
@@ -54,7 +55,11 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
 
     const marker = new Marker({ element: pin, anchor: 'center' }).setLngLat([lng, lat]).addTo(map);
 
+    map.on('style.load', () => {
+      applyRegionalLabelFilter(map);
+    });
     map.on('load', () => {
+      applyRegionalLabelFilter(map);
       setTileNotice(false);
       setMapReady(true);
     });

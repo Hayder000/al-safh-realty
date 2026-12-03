@@ -11,6 +11,7 @@ import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
 import { formatJod, formatNumber } from '@/lib/format';
 import { getLocalizedText, type Listing, type PropertyPurpose } from '@/lib/listings/types';
+import { applyRegionalLabelFilter } from '@/lib/map/basemap-filter';
 import { cn } from '@/lib/utils';
 
 const OPENFREEMAP_POSITRON = 'https://tiles.openfreemap.org/styles/positron';
@@ -116,7 +117,12 @@ export default function ListingsMap({
       'bottom-right',
     );
 
+    map.on('style.load', () => {
+      applyRegionalLabelFilter(map);
+    });
+
     map.on('load', () => {
+      applyRegionalLabelFilter(map);
       setTileNotice(false);
       setMapReady(true);
     });
