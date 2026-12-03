@@ -10,7 +10,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Diplomatic & upscale residential slopes in West Amman',
     },
     center: { lat: 31.9442, lng: 35.8888 },
-    image: '/images/listings/apt-abdoun-exterior.webp',
+    image: '/images/neighborhoods/abdoun.webp',
   },
   {
     id: 'dabouq',
@@ -21,7 +21,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Private limestone estates and elevated wooded parcels',
     },
     center: { lat: 31.9905, lng: 35.8225 },
-    image: '/images/listings/villa-dabouq-estate.webp',
+    image: '/images/neighborhoods/dabouq.webp',
   },
   {
     id: 'sweifieh',
@@ -32,7 +32,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Contemporary apartments and boutique commercial floors',
     },
     center: { lat: 31.9548, lng: 35.8622 },
-    image: '/images/listings/apt-sweifieh-modern.webp',
+    image: '/images/neighborhoods/sweifieh.webp',
   },
   {
     id: 'khalda',
@@ -43,7 +43,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Quiet family avenues and zoned residential development plots',
     },
     center: { lat: 32.0012, lng: 35.8475 },
-    image: '/images/listings/land-khalda-plot.webp',
+    image: '/images/neighborhoods/khalda.webp',
   },
   {
     id: 'jabal-amman',
@@ -54,7 +54,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Restored limestone heritage residences near the 1st–4th Circles',
     },
     center: { lat: 31.9522, lng: 35.9154 },
-    image: '/images/listings/apt-jabal-amman.webp',
+    image: '/images/neighborhoods/jabal-amman.webp',
   },
   {
     id: 'shmeisani',
@@ -65,7 +65,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Established corporate district for Grade-A offices',
     },
     center: { lat: 31.9698, lng: 35.9012 },
-    image: '/images/listings/office-shmeisani-tower.webp',
+    image: '/images/neighborhoods/shmeisani.webp',
   },
   {
     id: 'tla-al-ali',
@@ -76,7 +76,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Spacious family apartments with fast corridor connectivity',
     },
     center: { lat: 31.9958, lng: 35.8732 },
-    image: '/images/listings/int-living-limestone.webp',
+    image: '/images/neighborhoods/tla-al-ali.webp',
   },
   {
     id: 'um-uthaina',
@@ -87,7 +87,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Refined mixed-use addresses between 5th and 6th Circles',
     },
     center: { lat: 31.9636, lng: 35.8758 },
-    image: '/images/listings/office-um-uthaina.webp',
+    image: '/images/neighborhoods/um-uthaina.webp',
   },
   {
     id: 'aqaba-tala',
@@ -98,7 +98,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Red Sea waterfront residences and coastal investment plots',
     },
     center: { lat: 29.4235, lng: 34.9785 },
-    image: '/images/listings/land-aqaba-coastal.webp',
+    image: '/images/neighborhoods/aqaba-tala.webp',
   },
   {
     id: 'irbid-university',
@@ -109,7 +109,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
       en: 'Modern stone residences and plots across northern Jordan',
     },
     center: { lat: 32.5364, lng: 35.8576 },
-    image: '/images/listings/apt-sweifieh-modern.webp',
+    image: '/images/neighborhoods/irbid-university.webp',
   },
 ];
 

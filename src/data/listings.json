@@ -28,33 +28,48 @@
     "yearBuilt": 2023,
     "featured": true,
     "createdAt": "2026-11-18",
-    "coordinates": { "lat": 31.9434, "lng": 35.8872 },
+    "coordinates": {
+      "lat": 31.9434,
+      "lng": 35.8872
+    },
     "features": [
-      { "ar": "تدفئة أرضية غازية", "en": "Hydronic underfloor heating" },
-      { "ar": "تكييف مركزي موفّر للطاقة", "en": "Concealed VRV climate system" },
-      { "ar": "موقفان خاصان وغرفة خادمة", "en": "Two covered parking bays & staff room" },
-      { "ar": "أباجورات كهربائية وزجاج مزدوج", "en": "Motorized shutters & double glazing" }
+      {
+        "ar": "تدفئة أرضية غازية",
+        "en": "Hydronic underfloor heating"
+      },
+      {
+        "ar": "تكييف مركزي موفّر للطاقة",
+        "en": "Concealed VRV climate system"
+      },
+      {
+        "ar": "موقفان خاصان وغرفة خادمة",
+        "en": "Two covered parking bays & staff room"
+      },
+      {
+        "ar": "أباجورات كهربائية وزجاج مزدوج",
+        "en": "Motorized shutters & double glazing"
+      }
     ],
     "images": [
       {
         "src": "/images/listings/apt-abdoun-exterior.webp",
         "alt": {
-          "ar": "واجهة مبنى سكني من الحجر الأبيض في عبدون مع شرفات واسعة",
-          "en": "White limestone apartment facade in Abdoun with cantilevered terraces"
+          "ar": "واجهة حجر أبيض أردني لشقة فاخرة مع ترّاس زجاجي في عبدون",
+          "en": "White Jordanian limestone facade of a corner apartment building with glass terraces in Abdoun"
         }
       },
       {
         "src": "/images/listings/int-living-limestone.webp",
         "alt": {
-          "ar": "غرفة معيشة واسعة بأرضيات حجرية ونوافذ بانورامية",
-          "en": "Bright minimalist living room with honed limestone floors"
+          "ar": "غرفة معيشة واسعة بجدران حجرية ونوافذ بانورامية تطل على عبدون",
+          "en": "Bright limestone living room opening through full-height glass onto an Abdoun terrace"
         }
       },
       {
         "src": "/images/listings/int-kitchen-modern.webp",
         "alt": {
-          "ar": "مطبخ حديث بخزائن داكنة وجزيرة حجرية",
-          "en": "Contemporary kitchen with dark timber cabinetry and stone island"
+          "ar": "مطبخ حديث بجزيرة رخامية وخزائن بلوط دافئة وإضاءة طبيعية",
+          "en": "Contemporary open-plan kitchen featuring a marble island and warm oak cabinetry"
         }
       }
     ]
@@ -88,33 +103,48 @@
     "yearBuilt": 2022,
     "featured": false,
     "createdAt": "2026-11-12",
-    "coordinates": { "lat": 31.9469, "lng": 35.8914 },
+    "coordinates": {
+      "lat": 31.9469,
+      "lng": 35.8914
+    },
     "features": [
-      { "ar": "أثاث كامل بتجهيز فندقي", "en": "Turnkey contemporary furnishing" },
-      { "ar": "حراسة ومصعد خاص بالبطاقة", "en": "Keycard lift access & 24/7 security" },
-      { "ar": "مكتب منزلي بإضاءة طبيعية", "en": "Dedicated sunlit study room" },
-      { "ar": "تدفئة مركزية وتكييف متكامل", "en": "Central heating & multi-zone AC" }
+      {
+        "ar": "أثاث كامل بتجهيز فندقي",
+        "en": "Turnkey contemporary furnishing"
+      },
+      {
+        "ar": "حراسة ومصعد خاص بالبطاقة",
+        "en": "Keycard lift access & 24/7 security"
+      },
+      {
+        "ar": "مكتب منزلي بإضاءة طبيعية",
+        "en": "Dedicated sunlit study room"
+      },
+      {
+        "ar": "تدفئة مركزية وتكييف متكامل",
+        "en": "Central heating & multi-zone AC"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-02-1.webp",
         "alt": {
-          "ar": "تراس علوي مفروش يطل على تلال غرب عمّان",
-          "en": "Furnished upper terrace overlooking West Amman hills"
+          "ar": "ترّاس خارجي واسع يطل على تلال عبدون الخضراء وقت الغروب",
+          "en": "Elevated penthouse terrace with stone parapet and sunset views over Abdoun hills"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-02-2.webp",
         "alt": {
-          "ar": "صالة جلوس مفروشة بألوان حجرية هادئة",
-          "en": "Furnished reception room with neutral limestone finishes"
+          "ar": "صالة معيشة وطعام دبل فوليوم بواجهات زجاجية كاملة في الدوبلكس",
+          "en": "Sunlit duplex living and dining hall wrapped in floor-to-ceiling glazing"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-02-3.webp",
         "alt": {
-          "ar": "مطبخ حديث مجهز بجزيرة حجرية وخزائن داكنة",
-          "en": "Equipped contemporary kitchen with honed stone island"
+          "ar": "غرفة نوم رئيسية مريحة بجدار حجري دافئ وشرفة خاصة",
+          "en": "Warm stone-accented primary bedroom suite opening onto a private green balcony"
         }
       }
     ]
@@ -148,33 +178,48 @@
     "yearBuilt": 2024,
     "featured": true,
     "createdAt": "2026-11-24",
-    "coordinates": { "lat": 31.9412, "lng": 35.8851 },
+    "coordinates": {
+      "lat": 31.9412,
+      "lng": 35.8851
+    },
     "features": [
-      { "ar": "مصعد داخلي يخدم جميع الطوابق", "en": "Internal elevator across all levels" },
-      { "ar": "فناء خارجي مع بركة سباحة مدفّأة", "en": "Heated lap pool & limestone courtyard" },
-      { "ar": "منظومة طاقة شمسية وبئر ماء 45 م³", "en": "Solar array & 45 m³ water cistern" },
-      { "ar": "مرآب مغلق لأربع سيارات", "en": "Covered garage for four vehicles" }
+      {
+        "ar": "مصعد داخلي يخدم جميع الطوابق",
+        "en": "Internal elevator across all levels"
+      },
+      {
+        "ar": "فناء خارجي مع بركة سباحة مدفّأة",
+        "en": "Heated lap pool & limestone courtyard"
+      },
+      {
+        "ar": "منظومة طاقة شمسية وبئر ماء 45 م³",
+        "en": "Solar array & 45 m³ water cistern"
+      },
+      {
+        "ar": "مرآب مغلق لأربع سيارات",
+        "en": "Covered garage for four vehicles"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "src": "/images/listings/lst-03-1.webp",
         "alt": {
-          "ar": "فناء داخلي لفيلا حجرية مع مظلة وبركة مائية في عبدون",
-          "en": "Private carved limestone courtyard and pergola in Abdoun villa"
+          "ar": "فيلا حجرية مستقلة في عبدون مع فناء داخلي ومسبح خاص",
+          "en": "Independent limestone courtyard villa in Abdoun with private lap pool and pergola"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-03-2.webp",
         "alt": {
-          "ar": "صالة استقبال رئيسية بارتفاع سقف مريح وإطلالة على الحديقة",
-          "en": "Main living pavilion opening onto private courtyard"
+          "ar": "صالة الفيلا بارتفاع مزدوج تفتح مباشرة على الحديقة والمسبح",
+          "en": "Double-height villa reception opening seamlessly onto landscaped courtyard and pool deck"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-03-3.webp",
         "alt": {
-          "ar": "مطبخ رئيسي فاخر بتجهيزات حديثة",
-          "en": "Architectural show kitchen with honed stone finishes"
+          "ar": "حمّام جناح رئيسي بتشطيبات خشب دافئة وحوض استحمام مستقل",
+          "en": "Primary suite spa bathroom clad in warm timber paneling with dual basins and tub"
         }
       }
     ]
@@ -208,32 +253,44 @@
     "yearBuilt": null,
     "featured": false,
     "createdAt": "2026-10-28",
-    "coordinates": { "lat": 31.9395, "lng": 35.8919 },
+    "coordinates": {
+      "lat": 31.9395,
+      "lng": 35.8919
+    },
     "features": [
-      { "ar": "تنظيم سكن (أ) بواجهتين زاوية", "en": "Class-A residential dual-frontage corner" },
-      { "ar": "سند تسجيل مستقل وخالٍ من القيود", "en": "Clean independent title deed" },
-      { "ar": "بنية تحتية كاملة وألياف ضوئية", "en": "All utilities & fiber optic at curb" }
+      {
+        "ar": "تنظيم سكن (أ) بواجهتين زاوية",
+        "en": "Class-A residential dual-frontage corner"
+      },
+      {
+        "ar": "سند تسجيل مستقل وخالٍ من القيود",
+        "en": "Clean independent title deed"
+      },
+      {
+        "ar": "بنية تحتية كاملة وألياف ضوئية",
+        "en": "All utilities & fiber optic at curb"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/land-dabouq-hillside.webp",
+        "src": "/images/listings/lst-04-1.webp",
         "alt": {
-          "ar": "أرض سكنية محاطة بسور حجري وإطلالة غرب عمّان",
-          "en": "Stone-walled residential parcel overlooking West Amman"
+          "ar": "أرض سكنية مشمسة ومرتفعة بإطلالة مفتوحة على الهضاب المحيطة",
+          "en": "Elevated sunlit limestone hillside parcel overlooking surrounding ridge"
         }
       },
       {
-        "src": "/images/listings/land-khalda-plot.webp",
+        "src": "/images/listings/lst-04-2.webp",
         "alt": {
-          "ar": "منظر واضح لحدود الأرض والطريق المعبد المجاور",
-          "en": "Graded corner plot boundary with paved street access"
+          "ar": "مشهد بانورامي للأحياء السكنية والتلال الحجرية المجاورة في غرب عمّان",
+          "en": "Wide panoramic view across West Amman hills and surrounding limestone residential blocks"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-04-3.webp",
         "alt": {
-          "ar": "الإطلالة العامة على تلال عمّان المحيطة",
-          "en": "Surrounding limestone hills panorama in Amman"
+          "ar": "سفح أخضر مشجّر بأشجار الزيتون على حدود قطعة الأرض السكنية",
+          "en": "Olive-bordered terraced slope along the boundary of the residential parcel"
         }
       }
     ]
@@ -267,32 +324,44 @@
     "yearBuilt": 2023,
     "featured": false,
     "createdAt": "2026-11-15",
-    "coordinates": { "lat": 31.9542, "lng": 35.8604 },
+    "coordinates": {
+      "lat": 31.9542,
+      "lng": 35.8604
+    },
     "features": [
-      { "ar": "عزل حراري وصوتي متكامل", "en": "Full thermal & acoustic wall insulation" },
-      { "ar": "تدفئة غاز مستقلة لكل شقة", "en": "Independent gas boiler heating" },
-      { "ar": "غرفة غسيل ومستودع خاص", "en": "Dedicated utility room & storage locker" }
+      {
+        "ar": "عزل حراري وصوتي متكامل",
+        "en": "Full thermal & acoustic wall insulation"
+      },
+      {
+        "ar": "تدفئة غاز مستقلة لكل شقة",
+        "en": "Independent gas boiler heating"
+      },
+      {
+        "ar": "غرفة غسيل ومستودع خاص",
+        "en": "Dedicated utility room & storage locker"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-05-1.webp",
         "alt": {
-          "ar": "مبنى حديث في الصويفية بواجهات حجرية وزجاجية",
-          "en": "Modern limestone and glass mid-rise facade in Sweifieh"
+          "ar": "عمارة سكنية حديثة من الحجر الأردني في الصويفية مع شرفات واسعة",
+          "en": "Modern dressed-limestone mid-rise residential facade in Sweifieh"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-05-2.webp",
         "alt": {
-          "ar": "صالة مفتوحة مضاءة بنوافذ ممتدة من الأرض للسقف",
-          "en": "Open reception room with floor-to-ceiling windows"
+          "ar": "غرفة معيشة حديثة واسعة بواجهات زجاجية منزلقة تفتح على الترّاس",
+          "en": "Spacious bright living salon opening through sliding glass doors to a private deck"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-05-3.webp",
         "alt": {
-          "ar": "مطبخ مفتوح بتشطيبات خشبية وحجرية هادئة",
-          "en": "Open kitchen with dark walnut cabinetry and stone counter"
+          "ar": "مطبخ حديث مشرق بخزائن بيضاء وأسطح غرانيت داكنة وإضاءة نهارية",
+          "en": "Bright sunlit white kitchen with dark granite countertops and breakfast peninsula"
         }
       }
     ]
@@ -326,35 +395,44 @@
     "yearBuilt": 2021,
     "featured": false,
     "createdAt": "2026-11-05",
-    "coordinates": { "lat": 31.9565, "lng": 35.8648 },
+    "coordinates": {
+      "lat": 31.9565,
+      "lng": 35.8648
+    },
     "features": [
       {
         "ar": "أجهزة مطبخ كاملة وغسالة ونشافة",
         "en": "Complete kitchen appliances & washer-dryer"
       },
-      { "ar": "تمديدات ألياف ضوئية عالية السرعة", "en": "Fiber-optic internet ready" },
-      { "ar": "موقف خاص ومصعد حديث", "en": "Dedicated parking bay & elevator" }
+      {
+        "ar": "تمديدات ألياف ضوئية عالية السرعة",
+        "en": "Fiber-optic internet ready"
+      },
+      {
+        "ar": "موقف خاص ومصعد حديث",
+        "en": "Dedicated parking bay & elevator"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-06-1.webp",
         "alt": {
-          "ar": "مطبخ مفتوح مع طاولة طعام حديثة",
-          "en": "Modern compact dining kitchen in Sweifieh flat"
+          "ar": "مبنى سكني عصري من الحجر الأبيض مع شرفات مشجرة في قلب الصويفية",
+          "en": "Contemporary limestone apartment block with planted balconies in central Sweifieh"
         }
       },
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-06-2.webp",
         "alt": {
-          "ar": "الواجهة الخارجية للمبنى السكني في الصويفية",
-          "en": "Exterior architecture of the Sweifieh apartment building"
+          "ar": "صالة معيشة مفروشة بذوق هادئ وجدار حجري مضيء في الصويفية",
+          "en": "Furnished bright living area with textured stone feature wall"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-06-3.webp",
         "alt": {
-          "ar": "غرفة نوم هادئة بإضاءة دافئة",
-          "en": "Quiet furnished bedroom with balcony light"
+          "ar": "مطبخ عملي حديث مجهز بأجهزة مدمجة وإضاءة طبيعية",
+          "en": "Streamlined fitted kitchen with built-in oven and daylight window"
         }
       }
     ]
@@ -388,32 +466,44 @@
     "yearBuilt": 2022,
     "featured": false,
     "createdAt": "2026-10-19",
-    "coordinates": { "lat": 31.9531, "lng": 35.8655 },
+    "coordinates": {
+      "lat": 31.9531,
+      "lng": 35.8655
+    },
     "features": [
-      { "ar": "قواطع زجاجية عازلة للصوت", "en": "Acoustic frameless glass partitions" },
-      { "ar": "شبكة بيانات وغرفة خوادم مجهزة", "en": "Structured CAT6 cabling & server closet" },
-      { "ar": "4 مواقف سيارات ومصعدان", "en": "4 reserved parking bays & dual lifts" }
+      {
+        "ar": "قواطع زجاجية عازلة للصوت",
+        "en": "Acoustic frameless glass partitions"
+      },
+      {
+        "ar": "شبكة بيانات وغرفة خوادم مجهزة",
+        "en": "Structured CAT6 cabling & server closet"
+      },
+      {
+        "ar": "4 مواقف سيارات ومصعدان",
+        "en": "4 reserved parking bays & dual lifts"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-07-1.webp",
         "alt": {
-          "ar": "مكتب تنفيذي حديث بقواطع زجاجية وتفاصيل خشبية",
-          "en": "Contemporary office suite with glass boardroom partition"
+          "ar": "مساحة عمل معمارية هادئة بتشطيبات خشبية وزجاجية في الصويفية",
+          "en": "Minimalist sunlit studio office floor with warm timber desks and glazing"
         }
       },
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-07-2.webp",
         "alt": {
-          "ar": "واجهة المجمع التجاري الحديث",
-          "en": "Boutique stone and glass commercial building exterior"
+          "ar": "غرفة اجتماعات بقواطع زجاجية وإطلالة بانورامية على غرب عمّان",
+          "en": "Glass-partitioned architectural boardroom overlooking West Amman"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-07-3.webp",
         "alt": {
-          "ar": "زاوية ضيافة ومطبخ للموظفين",
-          "en": "Staff coffee bar and kitchen pantry"
+          "ar": "واجهة مبنى مكاتب تصميمي محاط بحديقة هادئة",
+          "en": "Cantilevered contemporary studio building set beside landscaped greenery"
         }
       }
     ]
@@ -447,33 +537,48 @@
     "yearBuilt": 2025,
     "featured": true,
     "createdAt": "2026-11-28",
-    "coordinates": { "lat": 31.9918, "lng": 35.8195 },
+    "coordinates": {
+      "lat": 31.9918,
+      "lng": 35.8195
+    },
     "features": [
-      { "ar": "مساحة أرض دونم كامل (1,000 م²)", "en": "Full 1,000 m² landscaped estate plot" },
-      { "ar": "مسبح خارجي متدرج وتراس حجري", "en": "Infinity-edge lap pool & travertine deck" },
-      { "ar": "نظام منزل ذكي ومصعد خاص", "en": "KNX home automation & private lift" },
-      { "ar": "غرفة سائق وجناح خدمات منفصل", "en": "Separate staff wing & driver quarters" }
+      {
+        "ar": "مساحة أرض دونم كامل (1,000 م²)",
+        "en": "Full 1,000 m² landscaped estate plot"
+      },
+      {
+        "ar": "مسبح خارجي متدرج وتراس حجري",
+        "en": "Infinity-edge lap pool & travertine deck"
+      },
+      {
+        "ar": "نظام منزل ذكي ومصعد خاص",
+        "en": "KNX home automation & private lift"
+      },
+      {
+        "ar": "غرفة سائق وجناح خدمات منفصل",
+        "en": "Separate staff wing & driver quarters"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/villa-dabouq-estate.webp",
+        "src": "/images/listings/lst-08-1.webp",
         "alt": {
-          "ar": "فيلا حجرية فاخرة في دابوق مع مسبح وحدائق زيتون",
-          "en": "Hillside limestone villa in Dabouq with infinity pool and olive garden"
+          "ar": "قصر وفيلا حجرية على تلة مرتفعة محاطة بأشجار الصنوبر في دابوق",
+          "en": "Elevated Dabouq stone villa estate framed by olive and cypress trees"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-08-2.webp",
         "alt": {
-          "ar": "غرفة معيشة رئيسية بإطلالة مفتوحة وتصميم حجري",
-          "en": "Grand living salon with floor-to-ceiling steel framing"
+          "ar": "ترّاس مسبح لا متناهي وإطلالات مفتوحة للفيلا عند الغسق",
+          "en": "Modern villa terrace with infinity swimming pool overlooking the hills at twilight"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-08-3.webp",
         "alt": {
-          "ar": "تراس خارجي واسع يطل على تلال دابوق",
-          "en": "Sunset limestone terrace overlooking Dabouq ridge"
+          "ar": "صالة طعام معمارية أنيقة بإضاءة طبيعية وخطوط تصميم هادئة",
+          "en": "Contemporary architectural dining room with tall windows and minimalist table"
         }
       }
     ]
@@ -507,32 +612,44 @@
     "yearBuilt": 2020,
     "featured": false,
     "createdAt": "2026-11-08",
-    "coordinates": { "lat": 31.9875, "lng": 35.8262 },
+    "coordinates": {
+      "lat": 31.9875,
+      "lng": 35.8262
+    },
     "features": [
-      { "ar": "تأثيث متكامل مع أجهزة أوروبية", "en": "Fully furnished with European appliances" },
-      { "ar": "حديقة ناضجة ونظام ري أوتوماتيكي", "en": "Mature garden with automated irrigation" },
-      { "ar": "غرفة حراسة ومولد كهرباء احتياطي", "en": "Gatehouse & standby generator" }
+      {
+        "ar": "تأثيث متكامل مع أجهزة أوروبية",
+        "en": "Fully furnished with European appliances"
+      },
+      {
+        "ar": "حديقة ناضجة ونظام ري أوتوماتيكي",
+        "en": "Mature garden with automated irrigation"
+      },
+      {
+        "ar": "غرفة حراسة ومولد كهرباء احتياطي",
+        "en": "Gatehouse & standby generator"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "src": "/images/listings/lst-09-1.webp",
         "alt": {
-          "ar": "حديقة وفناء حجري مظلل للفيلا",
-          "en": "Shaded stone pergola and garden patio"
+          "ar": "فيلا مستقلة بمدخل وبوابة وحديقة معرّشة وجلسة خارجية في دابوق",
+          "en": "Gated Dabouq garden villa featuring landscaped lawn and shaded stone pergola"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-09-2.webp",
         "alt": {
-          "ar": "جناح نوم رئيسي مفروش بإطلالة على الحديقة",
-          "en": "Furnished primary suite looking onto greenery"
+          "ar": "صالون وغرفة طعام مفروشة بالكامل تفتح على الحديقة الخلفية",
+          "en": "Furnished family lounge and dining room opening directly onto mature greenery"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-09-3.webp",
         "alt": {
-          "ar": "مطبخ واسع مجهز بالكامل",
-          "en": "Fully equipped modern culinary space"
+          "ar": "جلسة حديقة خارجية مشمسة متصلة بغرفة المعيشة",
+          "en": "Glass-walled villa extension opening onto sunlit garden patio seating"
         }
       }
     ]
@@ -566,32 +683,44 @@
     "yearBuilt": 2024,
     "featured": false,
     "createdAt": "2026-11-19",
-    "coordinates": { "lat": 31.9936, "lng": 35.8294 },
+    "coordinates": {
+      "lat": 31.9936,
+      "lng": 35.8294
+    },
     "features": [
-      { "ar": "مدخل مستقل وحديقة خاصة 160 م²", "en": "Private street entry & 160 m² garden" },
-      { "ar": "مبنى من 4 شقق فقط", "en": "Low-density 4-residence building" },
-      { "ar": "موقفان وخزان ماء مستقل", "en": "Two parking spots & dedicated cistern" }
+      {
+        "ar": "مدخل مستقل وحديقة خاصة 160 م²",
+        "en": "Private street entry & 160 m² garden"
+      },
+      {
+        "ar": "مبنى من 4 شقق فقط",
+        "en": "Low-density 4-residence building"
+      },
+      {
+        "ar": "موقفان وخزان ماء مستقل",
+        "en": "Two parking spots & dedicated cistern"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-abdoun-exterior.webp",
+        "src": "/images/listings/lst-10-1.webp",
         "alt": {
-          "ar": "مبنى حجري منخفض الكثافة في دابوق",
-          "en": "Low-density white limestone building in Dabouq"
+          "ar": "عمارة حجرية هادئة محاطة بأشجار السرو في غرب عمّان",
+          "en": "Quiet dressed-stone residential apartment building surrounded by evergreen trees"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-10-2.webp",
         "alt": {
-          "ar": "صالة معيشة رحبة متصلة بالحديقة",
-          "en": "Garden-level salon with expansive glass doors"
+          "ar": "غرفة معيشة دافئة مفتوحة على ترّاس خارجي واسع",
+          "en": "Sunlit apartment living suite opening onto a private balcony"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-10-3.webp",
         "alt": {
-          "ar": "مطبخ عملي بتشطيبات حجرية وخشبية",
-          "en": "Kitchen featuring walnut millwork and stone counter"
+          "ar": "مطبخ حديث مفتوح بجزيرة إفطار وإطلالة مباشرة على الحديقة",
+          "en": "Bright open white island kitchen connected to a wooded terrace deck"
         }
       }
     ]
@@ -625,32 +754,44 @@
     "yearBuilt": null,
     "featured": false,
     "createdAt": "2026-10-30",
-    "coordinates": { "lat": 31.9949, "lng": 35.8168 },
+    "coordinates": {
+      "lat": 31.9949,
+      "lng": 35.8168
+    },
     "features": [
-      { "ar": "تنظيم سكن (أ) خاص للفلل", "en": "Zone-A private villa zoning" },
-      { "ar": "واجهة عريضة 32 متراً على الشارع", "en": "32-meter paved street frontage" },
-      { "ar": "إطلالة غربية مفتوحة غير قابلة للإغلاق", "en": "Protected western hillside vista" }
+      {
+        "ar": "تنظيم سكن (أ) خاص للفلل",
+        "en": "Zone-A private villa zoning"
+      },
+      {
+        "ar": "واجهة عريضة 32 متراً على الشارع",
+        "en": "32-meter paved street frontage"
+      },
+      {
+        "ar": "إطلالة غربية مفتوحة غير قابلة للإغلاق",
+        "en": "Protected western hillside vista"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/land-dabouq-hillside.webp",
+        "src": "/images/listings/lst-11-1.webp",
         "alt": {
-          "ar": "قطعة أرض جبلية مشجرة بالزيتون في دابوق",
-          "en": "Elevated hillside plot with dry-stone wall and olive trees in Dabouq"
+          "ar": "قطعة أرض مرتفعة في دابوق بسلاسل حجرية وأشجار زيتون قائمة",
+          "en": "Elevated hillside residential plot in Dabouq with olive grove and limestone walls"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-11-2.webp",
         "alt": {
-          "ar": "أفق تلال غرب عمّان كما يبدو من الموقع",
-          "en": "Western Amman limestone hills horizon view"
+          "ar": "تضاريس مرتفعة مفتوحة تطل على الامتداد العمراني لعمّان",
+          "en": "High elevated ridge parcel looking out across the Amman residential skyline"
         }
       },
       {
-        "src": "/images/listings/land-khalda-plot.webp",
+        "src": "/images/listings/lst-11-3.webp",
         "alt": {
-          "ar": "الحدود الهندسية والطرق المخدومة حول الأرض",
-          "en": "Surveyed parcel perimeter along paved street"
+          "ar": "سفح مدرّج طبيعياً بسلاسل حجرية ملائم للبناء السكني المتدرج",
+          "en": "Stone-terraced Mediterranean hillside contours suited for stepped villa architecture"
         }
       }
     ]
@@ -684,35 +825,44 @@
     "yearBuilt": 2023,
     "featured": false,
     "createdAt": "2026-11-16",
-    "coordinates": { "lat": 32.0024, "lng": 35.8492 },
+    "coordinates": {
+      "lat": 32.0024,
+      "lng": 35.8492
+    },
     "features": [
-      { "ar": "4 غرف نوم منها غرفتان ماستر", "en": "4 bedrooms including 2 en-suite" },
+      {
+        "ar": "4 غرف نوم منها غرفتان ماستر",
+        "en": "4 bedrooms including 2 en-suite"
+      },
       {
         "ar": "صالة ضيوف منفصلة عن معيشة العائلة",
         "en": "Separated formal & family living spaces"
       },
-      { "ar": "سخان شمسي وتأسيس تكييف كامل", "en": "Solar hot water & pre-piped AC" }
+      {
+        "ar": "سخان شمسي وتأسيس تكييف كامل",
+        "en": "Solar hot water & pre-piped AC"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-12-1.webp",
         "alt": {
-          "ar": "مبنى سكني عائلي حديث في خلدا",
-          "en": "Contemporary family apartment building in Khalda"
+          "ar": "عمارة سكنية حديثة من الحجر الأبيض والزجاج في خلدا",
+          "en": "Contemporary limestone apartment building with corner glass balconies in Khalda"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-12-2.webp",
         "alt": {
-          "ar": "غرفة معيشة عائلية بإضاءة طبيعية",
-          "en": "Spacious daylight family living area"
+          "ar": "صالة ضيوف عائلية واسعة بأرضيات رخامية وشرفة ممتدة في خلدا",
+          "en": "Expansive marble-floored family reception and dining space with wrap-around balcony"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-12-3.webp",
         "alt": {
-          "ar": "تراس خارجي واسع بإطلالة مفتوحة على غرب عمّان",
-          "en": "Open-air travertine terrace overlooking West Amman"
+          "ar": "غرفة نوم رئيسية هادئة بتشطيبات ناعمة وأثاث متناسق",
+          "en": "Quiet tailored primary bedroom suite with upholstered headboard"
         }
       }
     ]
@@ -746,10 +896,19 @@
     "yearBuilt": 2020,
     "featured": false,
     "createdAt": "2026-10-22",
-    "coordinates": { "lat": 31.9991, "lng": 35.8442 },
+    "coordinates": {
+      "lat": 31.9991,
+      "lng": 35.8442
+    },
     "features": [
-      { "ar": "مطبخ خشبي راكب بتصميم حديث", "en": "Fitted wood kitchen cabinetry included" },
-      { "ar": "تدفئة غاز ومكيفات سبيلت في الصالة", "en": "Gas heating & salon split AC units" },
+      {
+        "ar": "مطبخ خشبي راكب بتصميم حديث",
+        "en": "Fitted wood kitchen cabinetry included"
+      },
+      {
+        "ar": "تدفئة غاز ومكيفات سبيلت في الصالة",
+        "en": "Gas heating & salon split AC units"
+      },
       {
         "ar": "قريبة من المدارس والمخابز والخدمات",
         "en": "Close to schools and neighborhood retail"
@@ -757,24 +916,24 @@
     ],
     "images": [
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-13-1.webp",
         "alt": {
-          "ar": "مطبخ راكب بتشطيبات عملية",
-          "en": "Fitted apartment kitchen with modern counters"
+          "ar": "واجهة سكنية هادئة بشرفات مظللة في حي خلدا السكني",
+          "en": "Contemporary sunlit multi-unit apartment building with private timber balconies"
         }
       },
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-13-2.webp",
         "alt": {
-          "ar": "مبنى سكني من الحجر الأبيض في حي هادئ",
-          "en": "Clean white limestone residential facade"
+          "ar": "غرفة معيشة فسيحة بأرضيات رخام بيج فاتح وجلسة عائلية",
+          "en": "Living room with cream marble flooring and neutral seating"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-13-3.webp",
         "alt": {
-          "ar": "مساحة المعيشة قبل التأثيث",
-          "en": "Bright main living room ready for custom furnishing"
+          "ar": "مطبخ عملي نظيف بخزائن بيضاء ومساحة عمل واسعة",
+          "en": "Clean white U-shaped apartment kitchen with integrated stainless appliances"
         }
       }
     ]
@@ -808,10 +967,19 @@
     "yearBuilt": null,
     "featured": false,
     "createdAt": "2026-10-14",
-    "coordinates": { "lat": 32.0046, "lng": 35.8511 },
+    "coordinates": {
+      "lat": 32.0046,
+      "lng": 35.8511
+    },
     "features": [
-      { "ar": "تنظيم سكن (ب) بأحكام مرنة", "en": "Class-B residential zoning" },
-      { "ar": "أرض مستوية توفر في كلفة البناء", "en": "Level grade minimizing foundation cost" },
+      {
+        "ar": "تنظيم سكن (ب) بأحكام مرنة",
+        "en": "Class-B residential zoning"
+      },
+      {
+        "ar": "أرض مستوية توفر في كلفة البناء",
+        "en": "Level grade minimizing foundation cost"
+      },
       {
         "ar": "قريبة من شارع وصفي التل والطرق الرئيسية",
         "en": "Quick access to Wasfi Al-Tall corridor"
@@ -819,24 +987,24 @@
     ],
     "images": [
       {
-        "src": "/images/listings/land-khalda-plot.webp",
+        "src": "/images/listings/lst-14-1.webp",
         "alt": {
-          "ar": "أرض سكنية مستوية ومسوّرة بالحجر في خلدا",
-          "en": "Graded level urban plot in Khalda with stone perimeter wall"
+          "ar": "أرض سكنية مستوية التضاريس في خلدا جاهزة للبناء والتطوير",
+          "en": "Level cleared urban Zone-B plot bordered by limestone walls in Khalda"
         }
       },
       {
-        "src": "/images/listings/land-dabouq-hillside.webp",
+        "src": "/images/listings/lst-14-2.webp",
         "alt": {
-          "ar": "الحدود المحيطة والمناطق المجاورة للأرض",
-          "en": "Adjacent green boundary and neighborhood skyline"
+          "ar": "ارض طبيعية مشمسة ومفتوحة تصلح لتصميم مبنى سكني أو فيلات",
+          "en": "Open sunny sloping highland parcel with clear unobstructed exposure"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-14-3.webp",
         "alt": {
-          "ar": "مشهد عام للأحياء السكنية في غرب عمّان",
-          "en": "Surrounding residential fabric in West Amman"
+          "ar": "تلال متوسطية خضراء محيطة بالمنطقة السكنية الهادئة",
+          "en": "Rolling olive and cypress slopes framing the surrounding neighborhood"
         }
       }
     ]
@@ -870,35 +1038,44 @@
     "yearBuilt": 1968,
     "featured": true,
     "createdAt": "2026-11-22",
-    "coordinates": { "lat": 31.9516, "lng": 35.9182 },
+    "coordinates": {
+      "lat": 31.9516,
+      "lng": 35.9182
+    },
     "features": [
       {
         "ar": "أسقف عالية 3.6 م وجدران حجرية سميكة",
         "en": "3.6m ceilings & thick heritage masonry"
       },
-      { "ar": "تجديد شامل للتمديدات عام 2024", "en": "Full electrical & plumbing renewal (2024)" },
-      { "ar": "شرفة مقوّسة على شارع هادئ", "en": "Arched veranda facing quiet tree-lined street" }
+      {
+        "ar": "تجديد شامل للتمديدات عام 2024",
+        "en": "Full electrical & plumbing renewal (2024)"
+      },
+      {
+        "ar": "شرفة مقوّسة على شارع هادئ",
+        "en": "Arched veranda facing quiet tree-lined street"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-jabal-amman.webp",
+        "src": "/images/listings/lst-15-1.webp",
         "alt": {
-          "ar": "واجهة منزل حجري تراثي بأقواس في جبل عمّان",
-          "en": "Restored heritage white stone facade with arched veranda in Jabal Amman"
+          "ar": "عمارة تراثية مجددة في جبل عمّان بنوافذ مقوّسة وحجر عتيق",
+          "en": "Restored heritage limestone apartment facade with arched windows in Jabal Amman"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-15-2.webp",
         "alt": {
-          "ar": "غرفة جلوس رحبة بإضاءة نهارية عالية",
-          "en": "High-ceiling living space filled with natural morning sun"
+          "ar": "مدخل وأدراج حجرية مظللة بالياسمين والأشجار في جبل عمّان",
+          "en": "Classic sunlit limestone steps and shaded foliage entry in Jabal Amman"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-15-3.webp",
         "alt": {
-          "ar": "مطبخ حديث مندمج بتفاصيل حجرية",
-          "en": "Updated minimalist kitchen tailored to heritage proportions"
+          "ar": "زاوية طعام دافئة بأرضيات خشبية ونوافذ عالية التهوية",
+          "en": "Sunlit dining nook with timber flooring and tall sash windows"
         }
       }
     ]
@@ -932,32 +1109,44 @@
     "yearBuilt": 1974,
     "featured": false,
     "createdAt": "2026-11-10",
-    "coordinates": { "lat": 31.9533, "lng": 35.9125 },
+    "coordinates": {
+      "lat": 31.9533,
+      "lng": 35.9125
+    },
     "features": [
-      { "ar": "حوش وحديقة خاصة مسوّرة بالكامل", "en": "Private walled citrus courtyard" },
-      { "ar": "أثاث منتقى يجمع التراث والحداثة", "en": "Curated modern & heritage furnishing" },
-      { "ar": "تدفئة مركزية وعزل زجاجي مزدوج", "en": "Central heating & acoustic glazing" }
+      {
+        "ar": "حوش وحديقة خاصة مسوّرة بالكامل",
+        "en": "Private walled citrus courtyard"
+      },
+      {
+        "ar": "أثاث منتقى يجمع التراث والحداثة",
+        "en": "Curated modern & heritage furnishing"
+      },
+      {
+        "ar": "تدفئة مركزية وعزل زجاجي مزدوج",
+        "en": "Central heating & acoustic glazing"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-jabal-amman.webp",
+        "src": "/images/listings/lst-16-1.webp",
         "alt": {
-          "ar": "الواجهة الحجرية للمنزل المستقل في جبل عمّان",
-          "en": "Independent limestone house facade in Jabal Amman"
+          "ar": "قاعة معيشة حجرية بعقد معماري تقليدي ونافذة مقوّسة بإطلالات حديقة",
+          "en": "Vaulted stone heritage living hall with arched steel-frame garden window"
         }
       },
       {
-        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "src": "/images/listings/lst-16-2.webp",
         "alt": {
-          "ar": "الفناء الخاص المظلل المحاط بالجدران الحجرية",
-          "en": "Walled stone courtyard patio"
+          "ar": "فناء داخلي تراثي مظلّل بأقواس الحجر وأشجار الحمضيات في جبل عمّان",
+          "en": "Shaded heritage limestone courtyard shaded by citrus trees in Jabal Amman"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-16-3.webp",
         "alt": {
-          "ar": "غرفة النوم الرئيسية بإطلالة على الشرفة",
-          "en": "Quiet primary suite with timber detailing"
+          "ar": "واجهة بيت عمّاني عريق بحجر وردي وتفاصيل أقواس تراثية",
+          "en": "Warm rose-limestone historic Amman mansion facade with carved stone arches"
         }
       }
     ]
@@ -991,32 +1180,44 @@
     "yearBuilt": 2019,
     "featured": false,
     "createdAt": "2026-10-12",
-    "coordinates": { "lat": 31.9548, "lng": 35.9102 },
+    "coordinates": {
+      "lat": 31.9548,
+      "lng": 35.9102
+    },
     "features": [
-      { "ar": "مدخل خاص منفصل عن المبنى", "en": "Independent private street entrance" },
-      { "ar": "تراس عمل هادئ محاط بالأشجار", "en": "Shaded outdoor work terrace" },
-      { "ar": "مرخص إدارياً ومخدوم بألياف ضوئية", "en": "Commercial office licensing & fiber ready" }
+      {
+        "ar": "مدخل خاص منفصل عن المبنى",
+        "en": "Independent private street entrance"
+      },
+      {
+        "ar": "تراس عمل هادئ محاط بالأشجار",
+        "en": "Shaded outdoor work terrace"
+      },
+      {
+        "ar": "مرخص إدارياً ومخدوم بألياف ضوئية",
+        "en": "Commercial office licensing & fiber ready"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-17-1.webp",
         "alt": {
-          "ar": "مساحة عمل هادئة بإضاءة طبيعية",
-          "en": "Sunlit architectural office interior"
+          "ar": "فيلا ومكتب استشاري مستقل بواجهة حجرية ونوافذ حديدية في جبل عمّان",
+          "en": "Converted independent limestone consultancy studio building in Jabal Amman"
         }
       },
       {
-        "src": "/images/listings/apt-jabal-amman.webp",
+        "src": "/images/listings/lst-17-2.webp",
         "alt": {
-          "ar": "المبنى الحجري في محيط جبل عمّان",
-          "en": "Restored limestone frontage in Jabal Amman"
+          "ar": "جناح معماري هادئ بمدخل حديقة خاص للأعمال الإبداعية",
+          "en": "Architectural courtyard studio wing set beneath quiet shaded trees"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-17-3.webp",
         "alt": {
-          "ar": "التراس الخارجي الملحق بالمكتب",
-          "en": "Private outdoor terrace for team breaks"
+          "ar": "قاعة اجتماعات استشارية بطاولة خشب طبيعي وكراسي تنفيذية",
+          "en": "Dedicated consultancy meeting suite with solid timber conference table"
         }
       }
     ]
@@ -1050,36 +1251,48 @@
     "yearBuilt": 2024,
     "featured": true,
     "createdAt": "2026-11-26",
-    "coordinates": { "lat": 31.9708, "lng": 35.9016 },
+    "coordinates": {
+      "lat": 31.9708,
+      "lng": 35.9016
+    },
     "features": [
       {
         "ar": "طابق كامل مستقل مع مصاعد عالية السرعة",
         "en": "Full private floorplate with 4 express lifts"
       },
-      { "ar": "8 مواقف سيارات في الكراج السفلي", "en": "8 deeded underground parking spaces" },
-      { "ar": "أرضيات مرتفعة وتمديدات تكييف مركزي", "en": "Raised access flooring & VRV HVAC" },
-      { "ar": "نظام أمن وتحكم دخول إلكتروني", "en": "24/7 lobby security & access turnstiles" }
+      {
+        "ar": "8 مواقف سيارات في الكراج السفلي",
+        "en": "8 deeded underground parking spaces"
+      },
+      {
+        "ar": "أرضيات مرتفعة وتمديدات تكييف مركزي",
+        "en": "Raised access flooring & VRV HVAC"
+      },
+      {
+        "ar": "نظام أمن وتحكم دخول إلكتروني",
+        "en": "24/7 lobby security & access turnstiles"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-shmeisani-tower.webp",
+        "src": "/images/listings/lst-18-1.webp",
         "alt": {
-          "ar": "برج مكاتب حديث من الحجر والزجاج في الشميساني",
-          "en": "Grade-A stone and glass commercial tower in Shmeisani"
+          "ar": "برج مكاتب حديث من الحجر والزجاج في مركز الشميساني التجاري",
+          "en": "Glass and limestone Grade-A commercial office tower in Shmeisani"
         }
       },
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-18-2.webp",
         "alt": {
-          "ar": "المساحة المكتبية الداخلية مع قاعات زجاجية",
-          "en": "Executive floor interior with acoustic glass meeting rooms"
+          "ar": "بهو استقبال تنفيذي واسع بأرضيات حجرية وقواطع زجاجية",
+          "en": "Sleek modern corporate reception lobby leading to glass office wings"
         }
       },
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-18-3.webp",
         "alt": {
-          "ar": "مدخل المجمع الإداري والمنطقة المحيطة",
-          "en": "Commercial plaza frontage and corporate drop-off"
+          "ar": "قاعة مجلس إدارة رئيسية فاخرة مجهزة للاجتماعات التنفيذية",
+          "en": "Grand executive boardroom with formal seating and acoustic wall paneling"
         }
       }
     ]
@@ -1113,35 +1326,44 @@
     "yearBuilt": 2022,
     "featured": false,
     "createdAt": "2026-11-11",
-    "coordinates": { "lat": 31.9685, "lng": 35.8998 },
+    "coordinates": {
+      "lat": 31.9685,
+      "lng": 35.8998
+    },
     "features": [
       {
         "ar": "جاهز بالتأثيث المكتبي والشبكة",
         "en": "Furnished with workstations & fiber cabling"
       },
-      { "ar": "5 مواقف مخصصة في الطوابق السفلية", "en": "5 dedicated basement parking spots" },
-      { "ar": "نظام إطفاء وإنذار معتمد", "en": "Certified fire suppression & building management" }
+      {
+        "ar": "5 مواقف مخصصة في الطوابق السفلية",
+        "en": "5 dedicated basement parking spots"
+      },
+      {
+        "ar": "نظام إطفاء وإنذار معتمد",
+        "en": "Certified fire suppression & building management"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-19-1.webp",
         "alt": {
-          "ar": "غرفة اجتماعات زجاجية داخل المكتب في الشميساني",
-          "en": "Glass executive boardroom inside Shmeisani suite"
+          "ar": "واجهة زجاجية حديثة لبرج شركات في قلب الشميساني",
+          "en": "Contemporary curtain-wall glass commercial facade in the financial district"
         }
       },
       {
-        "src": "/images/listings/office-shmeisani-tower.webp",
+        "src": "/images/listings/lst-19-2.webp",
         "alt": {
-          "ar": "المبنى الإداري في الشميساني",
-          "en": "Corporate tower facade in Shmeisani"
+          "ar": "غرفة اجتماعات مؤسسية مضاءة طبيعياً بقواطع زجاجية عازلة للصوت",
+          "en": "Daylit corporate conference room enclosed with acoustic glass walls"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-19-3.webp",
         "alt": {
-          "ar": "مطبخ ومرفق ضيافة داخلي للموظفين",
-          "en": "Dedicated pantry & hospitality zone"
+          "ar": "بهو معماري زجاجي مزدوج الارتفاع يربط طوابق المكاتب",
+          "en": "Curved steel-and-glass architectural atrium connecting upper office suites"
         }
       }
     ]
@@ -1175,35 +1397,44 @@
     "yearBuilt": 2021,
     "featured": false,
     "createdAt": "2026-10-08",
-    "coordinates": { "lat": 31.9722, "lng": 35.9041 },
+    "coordinates": {
+      "lat": 31.9722,
+      "lng": 35.9041
+    },
     "features": [
       {
         "ar": "إطلالة شارع وتمديدات كهرباء وأرضيات حديثة",
         "en": "Street exposure & updated power/data floor boxes"
       },
-      { "ar": "موقفان خاصان في الكراج", "en": "Two covered parking spaces" },
-      { "ar": "صيانة وأمن مشترك للمبنى", "en": "24/7 lobby security & facility maintenance" }
+      {
+        "ar": "موقفان خاصان في الكراج",
+        "en": "Two covered parking spaces"
+      },
+      {
+        "ar": "صيانة وأمن مشترك للمبنى",
+        "en": "24/7 lobby security & facility maintenance"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-20-1.webp",
         "alt": {
-          "ar": "واجهة مبنى المكاتب",
-          "en": "Modern stone commercial facade"
+          "ar": "مبنى مكاتب زجاجي معاصر يوفّر طوابق مرنة في الشميساني",
+          "en": "Modern angular glazed commercial office tower suited for boutique practices"
         }
       },
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-20-2.webp",
         "alt": {
-          "ar": "تقسيم المكتب الداخلي والإضاءة الطبيعية",
-          "en": "Partitioned office interior with daylight"
+          "ar": "واجهات زجاجية عريضة تسمح بدخول إضاءة نهارية متوازنة للمكاتب",
+          "en": "Continuous perimeter office glazing delivering balanced natural daylight"
         }
       },
       {
-        "src": "/images/listings/office-shmeisani-tower.webp",
+        "src": "/images/listings/lst-20-3.webp",
         "alt": {
-          "ar": "منظر عام للمجمع في الشميساني",
-          "en": "Corporate building exterior in Shmeisani"
+          "ar": "فناء داخلي مشترك ومضاء طبيعياً ضمن المبنى الإداري",
+          "en": "Sunlit multi-story commercial courtyard atrium inside the office building"
         }
       }
     ]
@@ -1237,10 +1468,19 @@
     "yearBuilt": 2023,
     "featured": false,
     "createdAt": "2026-11-14",
-    "coordinates": { "lat": 31.9951, "lng": 35.8726 },
+    "coordinates": {
+      "lat": 31.9951,
+      "lng": 35.8726
+    },
     "features": [
-      { "ar": "روف خاص بمساحة 65 م²", "en": "65 m² private roof terrace" },
-      { "ar": "بناء حديث بعزل حراري وتدفئة", "en": "Insulated stone facade & independent heating" },
+      {
+        "ar": "روف خاص بمساحة 65 م²",
+        "en": "65 m² private roof terrace"
+      },
+      {
+        "ar": "بناء حديث بعزل حراري وتدفئة",
+        "en": "Insulated stone facade & independent heating"
+      },
       {
         "ar": "سهولة وصول إلى شارع المدينة المنورة",
         "en": "Minutes from Al-Madina Al-Munawwara St"
@@ -1248,24 +1488,24 @@
     ],
     "images": [
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-21-1.webp",
         "alt": {
-          "ar": "تراس الروف الواسع بإطلالة على تلاع العلي",
-          "en": "Private top-floor limestone terrace overlooking Amman"
+          "ar": "واجهة سكنية بيضاء حديثة بشرفات متدرجة وهندسة معمارية نظيفة",
+          "en": "Crisp stepped white geometric apartment terraces overlooking the neighborhood"
         }
       },
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-21-2.webp",
         "alt": {
-          "ar": "مبنى سكني من الحجر الأبيض في تلاع العلي",
-          "en": "Modern limestone residential building"
+          "ar": "صالة جلوس عصرية بسقف مرتفع ودرج داخلي وتصميم مشرق",
+          "en": "High-ceiling contemporary apartment living hall with built-in wall shelving"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-21-3.webp",
         "alt": {
-          "ar": "غرفة المعيشة الرئيسية المتصلة بالروف",
-          "en": "Main living hall opening to terrace"
+          "ar": "حمّام رئيسي واسع بتشطيبات رخامية بيضاء وإضاءة نهارية",
+          "en": "Sunlit marble primary bathroom suite with twin vanity sinks"
         }
       }
     ]
@@ -1299,32 +1539,44 @@
     "yearBuilt": 2021,
     "featured": false,
     "createdAt": "2026-10-25",
-    "coordinates": { "lat": 31.9978, "lng": 35.8764 },
+    "coordinates": {
+      "lat": 31.9978,
+      "lng": 35.8764
+    },
     "features": [
-      { "ar": "أثاث حديث جاهز للسكن", "en": "Clean contemporary furnishings included" },
-      { "ar": "مصعد وموقف خاص للسيارة", "en": "Elevator & private parking slot" },
-      { "ar": "قريبة من الجامعات والمراكز الطبية", "en": "Near universities and medical centers" }
+      {
+        "ar": "أثاث حديث جاهز للسكن",
+        "en": "Clean contemporary furnishings included"
+      },
+      {
+        "ar": "مصعد وموقف خاص للسيارة",
+        "en": "Elevator & private parking slot"
+      },
+      {
+        "ar": "قريبة من الجامعات والمراكز الطبية",
+        "en": "Near universities and medical centers"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-22-1.webp",
         "alt": {
-          "ar": "غرفة نوم مفروشة بإضاءة نهارية",
-          "en": "Daylit furnished bedroom"
+          "ar": "عمارة زاوية أنيقة بواجهات فاتحة ونوافذ متصلة في تلاع العلي",
+          "en": "Corner white stone residential apartment building on a leafy street"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-22-2.webp",
         "alt": {
-          "ar": "مطبخ مجهز بأدوات حديثة",
-          "en": "Equipped modern kitchen"
+          "ar": "غرفة معيشة مفروشة مشرقة تضم مساحة عمل هادئة قرب النافذة",
+          "en": "Bright furnished apartment lounge with dedicated study desk beside wide windows"
         }
       },
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-22-3.webp",
         "alt": {
-          "ar": "واجهة البناء الحجري الهادئ",
-          "en": "Neat white stone residential facade"
+          "ar": "مطبخ حديث أنيق بخزائن مدمجة وتجهيزات كاملة للسكن الفوري",
+          "en": "Ready-to-move-in minimalist kitchen with warm lighting and fitted cabinetry"
         }
       }
     ]
@@ -1358,35 +1610,44 @@
     "yearBuilt": 2023,
     "featured": false,
     "createdAt": "2026-10-15",
-    "coordinates": { "lat": 31.9932, "lng": 35.8701 },
+    "coordinates": {
+      "lat": 31.9932,
+      "lng": 35.8701
+    },
     "features": [
       {
         "ar": "صالح للمكاتب أو العيادات التخصصية",
         "en": "Zoned for offices or specialist clinics"
       },
-      { "ar": "3 مواقف سيارات ومصاعد واسعة", "en": "3 parking bays & wide service lifts" },
-      { "ar": "واجهة زجاجية عالية الرؤية", "en": "High-visibility corner glass frontage" }
+      {
+        "ar": "3 مواقف سيارات ومصاعد واسعة",
+        "en": "3 parking bays & wide service lifts"
+      },
+      {
+        "ar": "واجهة زجاجية عالية الرؤية",
+        "en": "High-visibility corner glass frontage"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-23-1.webp",
         "alt": {
-          "ar": "مجمع تجاري حديث بواجهات حجرية وزجاجية",
-          "en": "Contemporary commercial building facade"
+          "ar": "مجمع تجاري ومكتبي بواجهة حجرية وزجاجية على شارع رئيسي",
+          "en": "Commercial stone-and-glass street-facing office building along an active avenue"
         }
       },
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-23-2.webp",
         "alt": {
-          "ar": "المساحة الداخلية القابلة للتقسيم المرن",
-          "en": "Flexible office interior ready for fit-out"
+          "ar": "واجهة زجاجية وحجرية حديثة بمظلة معمارية مائلة في عمّان",
+          "en": "Contemporary sloped limestone and glass corporate pavilion in Amman"
         }
       },
       {
-        "src": "/images/listings/office-shmeisani-tower.webp",
+        "src": "/images/listings/lst-23-3.webp",
         "alt": {
-          "ar": "منظور جانبي للشارع التجاري والمبنى",
-          "en": "Side elevation along commercial corridor"
+          "ar": "ممر خارجي مشجّر يربط المداخل التجارية ومرافق الموظفين",
+          "en": "Landscaped pedestrian plaza fronting street-level offices and retail"
         }
       }
     ]
@@ -1420,32 +1681,44 @@
     "yearBuilt": 2024,
     "featured": true,
     "createdAt": "2026-11-20",
-    "coordinates": { "lat": 31.9631, "lng": 35.8749 },
+    "coordinates": {
+      "lat": 31.9631,
+      "lng": 35.8749
+    },
     "features": [
-      { "ar": "3 غرف ماستر وتشطيب حجر رخامي", "en": "3 en-suite bedrooms & honed stone finishes" },
-      { "ar": "موقع هادئ بين الدوارين الخامس والسادس", "en": "Quiet pocket near 5th–6th Circles" },
-      { "ar": "موقفان ومستودع خاص", "en": "2 parking bays & private storage" }
+      {
+        "ar": "3 غرف ماستر وتشطيب حجر رخامي",
+        "en": "3 en-suite bedrooms & honed stone finishes"
+      },
+      {
+        "ar": "موقع هادئ بين الدوارين الخامس والسادس",
+        "en": "Quiet pocket near 5th–6th Circles"
+      },
+      {
+        "ar": "موقفان ومستودع خاص",
+        "en": "2 parking bays & private storage"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-abdoun-exterior.webp",
+        "src": "/images/listings/lst-24-1.webp",
         "alt": {
-          "ar": "واجهة مبنى سكني راقٍ في أم أذينة",
-          "en": "Refined limestone apartment building in Um Uthaina"
+          "ar": "مبنى سكني فاخر من الحجر الأردني الأبيض بأقواس معمارية وأشجار نخيل في أم أذينة",
+          "en": "Jordanian white dressed-stone apartment residence with arched detailing and palms"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-24-2.webp",
         "alt": {
-          "ar": "صالة معيشة مضاءة بأرضيات حجرية",
-          "en": "Sunlit living salon with limestone flooring"
+          "ar": "صالة طعام رسمية هادئة بألوان محايدة وإضاءة دافئة",
+          "en": "Formal apartment dining salon dressed in warm neutral upholstery"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-24-3.webp",
         "alt": {
-          "ar": "مطبخ معاصر بجزيرة حجرية",
-          "en": "Minimalist island kitchen"
+          "ar": "حمّام جناح النوم الرئيسي بسطح غرانيت وحوض استحمام وإطلالة غرفة النوم",
+          "en": "Master bathroom vanity in dark granite alongside deep soaking tub"
         }
       }
     ]
@@ -1479,32 +1752,44 @@
     "yearBuilt": 2023,
     "featured": false,
     "createdAt": "2026-11-02",
-    "coordinates": { "lat": 31.9648, "lng": 35.8774 },
+    "coordinates": {
+      "lat": 31.9648,
+      "lng": 35.8774
+    },
     "features": [
-      { "ar": "تشطيبات خشبية عازلة للصوت", "en": "Acoustic timber slat wall systems" },
-      { "ar": "3 مواقف خاصة في الكراج", "en": "3 underground parking bays" },
-      { "ar": "قريب من الدوار الخامس وشارع مكة", "en": "Immediate access to 5th Circle" }
+      {
+        "ar": "تشطيبات خشبية عازلة للصوت",
+        "en": "Acoustic timber slat wall systems"
+      },
+      {
+        "ar": "3 مواقف خاصة في الكراج",
+        "en": "3 underground parking bays"
+      },
+      {
+        "ar": "قريب من الدوار الخامس وشارع مكة",
+        "en": "Immediate access to 5th Circle"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-25-1.webp",
         "alt": {
-          "ar": "المبنى التجاري الأنيق في أم أذينة",
-          "en": "Contemporary stone and glass commercial building in Um Uthaina"
+          "ar": "مبنى مكاتب بوتيك من الحجر الأبيض في حي هادئ بأم أذينة",
+          "en": "Low-rise dressed limestone boutique office building in Um Uthaina"
         }
       },
       {
-        "src": "/images/listings/office-interior-suite.webp",
+        "src": "/images/listings/lst-25-2.webp",
         "alt": {
-          "ar": "التصميم الداخلي للمكتب وقاعة الاجتماعات",
-          "en": "Executive office interior with meeting room"
+          "ar": "واجهة مكتب مشمسة بألوان رملية دافئة وسط الحي المكتبي",
+          "en": "Sun-washed beige architectural elevation in a central corporate block"
         }
       },
       {
-        "src": "/images/listings/office-shmeisani-tower.webp",
+        "src": "/images/listings/lst-25-3.webp",
         "alt": {
-          "ar": "مدخل المبنى التجاري والمرافق المحيطة",
-          "en": "Building lobby frontage and surrounding street"
+          "ar": "هندسة واجهة شبكية بيضاء عصرية لمكاتب الشركات والوكالات",
+          "en": "Clean architectural grid facade suited to design agencies and consultancies"
         }
       }
     ]
@@ -1538,32 +1823,44 @@
     "yearBuilt": null,
     "featured": false,
     "createdAt": "2026-10-10",
-    "coordinates": { "lat": 31.9614, "lng": 35.8721 },
+    "coordinates": {
+      "lat": 31.9614,
+      "lng": 35.8721
+    },
     "features": [
-      { "ar": "موقع محوري قرب الدوار السادس", "en": "Prime location off 6th Circle" },
-      { "ar": "تنظيم يسمح بمكاتب ومبنى إداري", "en": "Commercial-office zoning eligibility" },
-      { "ar": "واجهة مرئية وسهولة مداخل ومخارج", "en": "Wide frontage with effortless ingress" }
+      {
+        "ar": "موقع محوري قرب الدوار السادس",
+        "en": "Prime location off 6th Circle"
+      },
+      {
+        "ar": "تنظيم يسمح بمكاتب ومبنى إداري",
+        "en": "Commercial-office zoning eligibility"
+      },
+      {
+        "ar": "واجهة مرئية وسهولة مداخل ومخارج",
+        "en": "Wide frontage with effortless ingress"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/land-khalda-plot.webp",
+        "src": "/images/listings/lst-26-1.webp",
         "alt": {
-          "ar": "قطعة أرض تجارية مستوية داخل النسيج الحضري",
-          "en": "Level urban parcel framed by perimeter stone walls"
+          "ar": "نسيج عمراني ومباني حجرية محيطة بموقع الاستثمار متعدد الاستخدامات",
+          "en": "Central Amman stone urban fabric and surrounding access corridors"
         }
       },
       {
-        "src": "/images/listings/office-um-uthaina.webp",
+        "src": "/images/listings/lst-26-2.webp",
         "alt": {
-          "ar": "الطابع المعماري التجاري المجاور في أم أذينة",
-          "en": "Neighboring commercial architecture in Um Uthaina"
+          "ar": "إطلالة مرتفعة على الحركة المحيطة والمباني التجارية السكنية في عمّان",
+          "en": "Elevated urban context overlooking Amman street network and hillside plots"
         }
       },
       {
-        "src": "/images/listings/int-terrace-penthouse.webp",
+        "src": "/images/listings/lst-26-3.webp",
         "alt": {
-          "ar": "النسيج العمراني المحيط في عمّان",
-          "en": "Urban context across Amman hills"
+          "ar": "مجمعات مكتبية وتجارية حجرية مجاورة للقطعة الاستثمارية",
+          "en": "Neighboring mixed-use limestone and glass office development bordering the site"
         }
       }
     ]
@@ -1597,10 +1894,19 @@
     "yearBuilt": 2023,
     "featured": true,
     "createdAt": "2026-11-25",
-    "coordinates": { "lat": 29.4098, "lng": 34.9742 },
+    "coordinates": {
+      "lat": 29.4098,
+      "lng": 34.9742
+    },
     "features": [
-      { "ar": "إطلالة مباشرة على المرسى والبحر الأحمر", "en": "Direct Red Sea & marina frontage" },
-      { "ar": "مسبح خاص وتراس شواء مظلل", "en": "Private plunge pool & shaded dining deck" },
+      {
+        "ar": "إطلالة مباشرة على المرسى والبحر الأحمر",
+        "en": "Direct Red Sea & marina frontage"
+      },
+      {
+        "ar": "مسبح خاص وتراس شواء مظلل",
+        "en": "Private plunge pool & shaded dining deck"
+      },
       {
         "ar": "مفروشة بالكامل بتجهيز مقاوم للرطوبة",
         "en": "Turnkey furnished with coastal finishes"
@@ -1608,24 +1914,24 @@
     ],
     "images": [
       {
-        "src": "/images/listings/villa-dabouq-estate.webp",
+        "src": "/images/listings/lst-27-1.webp",
         "alt": {
-          "ar": "فيلا ساحلية بيضاء مع مسبح وتراسات خارجية في تالا باي العقبة",
-          "en": "White stone waterfront villa with pool deck in Tala Bay, Aqaba"
+          "ar": "مسبح لا متناهي وإطلالة غروب ساحرة مباشرة على مياه خليج العقبة وجباله",
+          "en": "Waterfront infinity pool and palms overlooking Gulf of Aqaba at sunset"
         }
       },
       {
-        "src": "/images/listings/land-aqaba-coastal.webp",
+        "src": "/images/listings/lst-27-2.webp",
         "alt": {
-          "ar": "إطلالة خليج العقبة والبحر الأحمر وجبال الجنوب",
-          "en": "View across Aqaba Bay, Red Sea waters, and coastal mountains"
+          "ar": "مطبخ وصالة مفتوحة بواجهات زجاجية كاملة تطل مباشرة على البحر",
+          "en": "Open waterfront kitchen and dining salon wrapped in sea-facing glass"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-27-3.webp",
         "alt": {
-          "ar": "غرفة معيشة هادئة ومبردة بنوافذ بانورامية",
-          "en": "Bright cool living space with panoramic sliders"
+          "ar": "جناح نوم رئيسي فسيح يفتح عبر أبواب فرنسية على التراس والحديقة الساحلية",
+          "en": "Spacious coastal villa primary suite with louvered shutters opening to the patio"
         }
       }
     ]
@@ -1659,35 +1965,44 @@
     "yearBuilt": null,
     "featured": false,
     "createdAt": "2026-10-18",
-    "coordinates": { "lat": 29.4372, "lng": 34.9831 },
+    "coordinates": {
+      "lat": 29.4372,
+      "lng": 34.9831
+    },
     "features": [
       {
         "ar": "ضمن منطقة العقبة الاقتصادية الخاصة",
         "en": "Aqaba Special Economic Zone advantages"
       },
-      { "ar": "إطلالة بحرية بانورامية غير محجوبة", "en": "Unobstructed Red Sea bay panorama" },
-      { "ar": "وصول مباشر من الشارع الساحلي", "en": "Direct coastal highway frontage" }
+      {
+        "ar": "إطلالة بحرية بانورامية غير محجوبة",
+        "en": "Unobstructed Red Sea bay panorama"
+      },
+      {
+        "ar": "وصول مباشر من الشارع الساحلي",
+        "en": "Direct coastal highway frontage"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/land-aqaba-coastal.webp",
+        "src": "/images/listings/lst-28-1.webp",
         "alt": {
-          "ar": "أرض ساحلية مطلة على البحر الأحمر وجبال العقبة",
-          "en": "Coastal land parcel overlooking Red Sea bay and Aqaba mountains"
+          "ar": "قطعة أرض ساحلية مرتفعة تطل مباشرة على البحر الأحمر وجبال العقبة",
+          "en": "Cleared elevated coastal ridge parcel overlooking the Red Sea bay in Aqaba"
         }
       },
       {
-        "src": "/images/listings/villa-dabouq-estate.webp",
+        "src": "/images/listings/lst-28-2.webp",
         "alt": {
-          "ar": "نموذج العمارة الساحلية المجاورة في العقبة",
-          "en": "Neighboring waterfront development style in Aqaba"
+          "ar": "إطلالة الجبال الوردية والواجهة الساحلية للمدينة في العقبة",
+          "en": "Aqaba city shoreline set beneath rugged Red Sea granite mountains"
         }
       },
       {
-        "src": "/images/listings/land-dabouq-hillside.webp",
+        "src": "/images/listings/lst-28-3.webp",
         "alt": {
-          "ar": "التدرج الطبيعي للأرض والمحيط الجبلي",
-          "en": "Natural desert-limestone terrain contour"
+          "ar": "إطلالة ساحل خليج العقبة الصافي والمرتفعات البحرية المقابلة للموقع",
+          "en": "Clear coastal shoreline view across the waters and mountain backdrop of Aqaba"
         }
       }
     ]
@@ -1721,32 +2036,44 @@
     "yearBuilt": 2024,
     "featured": false,
     "createdAt": "2026-11-17",
-    "coordinates": { "lat": 32.5368, "lng": 35.8594 },
+    "coordinates": {
+      "lat": 32.5368,
+      "lng": 35.8594
+    },
     "features": [
-      { "ar": "حجر أردني معزول وزجاج مزدوج", "en": "Insulated stone cladding & double glazing" },
-      { "ar": "مصعد حديث وموقف خاص", "en": "Modern elevator & allocated parking" },
-      { "ar": "خزان ماء إضافي وسخان شمسي", "en": "Extra water storage & solar heater" }
+      {
+        "ar": "حجر أردني معزول وزجاج مزدوج",
+        "en": "Insulated stone cladding & double glazing"
+      },
+      {
+        "ar": "مصعد حديث وموقف خاص",
+        "en": "Modern elevator & allocated parking"
+      },
+      {
+        "ar": "خزان ماء إضافي وسخان شمسي",
+        "en": "Extra water storage & solar heater"
+      }
     ],
     "images": [
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-29-1.webp",
         "alt": {
-          "ar": "عمارة سكنية حديثة من الحجر الأبيض في إربد",
-          "en": "Modern white limestone apartment building in Irbid"
+          "ar": "مبنى سكني من أربعة طوابق محاط بالأشجار في شرق إربد",
+          "en": "Clean four-story sunlit corner apartment building framed by palm and shade trees"
         }
       },
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-29-2.webp",
         "alt": {
-          "ar": "صالة معيشة مضاءة بتشطيب نظيف",
-          "en": "Bright main living room with clean finishes"
+          "ar": "صالة معيشة وطعام رحبة بأرضيات مبلطة ومدخل واسع مضاء طبيعياً",
+          "en": "Spacious open tiled living and dining hall with stairway and bright natural light"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-29-3.webp",
         "alt": {
-          "ar": "مطبخ واسع جاهز للاستخدام",
-          "en": "Well-proportioned contemporary kitchen"
+          "ar": "مطبخ عملي دافئ بتشطيبات خشب طبيعي وسطح كوارتز ونافذة مضيئة",
+          "en": "Warm modern timber-slat kitchen with quartz countertop and bright side window"
         }
       }
     ]
@@ -1780,13 +2107,19 @@
     "yearBuilt": 2022,
     "featured": false,
     "createdAt": "2026-11-04",
-    "coordinates": { "lat": 32.5391, "lng": 35.8548 },
+    "coordinates": {
+      "lat": 32.5391,
+      "lng": 35.8548
+    },
     "features": [
       {
         "ar": "أثاث كامل مع مكتب للدراسة والعمل",
         "en": "Complete furnishing including study desk"
       },
-      { "ar": "ألياف ضوئية ومكيف حار/بارد", "en": "Fiber-ready & inverter climate control" },
+      {
+        "ar": "ألياف ضوئية ومكيف حار/بارد",
+        "en": "Fiber-ready & inverter climate control"
+      },
       {
         "ar": "مبنى هادئ مخصص للعائلات والأكاديميين",
         "en": "Quiet residential building near campus"
@@ -1794,24 +2127,24 @@
     ],
     "images": [
       {
-        "src": "/images/listings/int-living-limestone.webp",
+        "src": "/images/listings/lst-30-1.webp",
         "alt": {
-          "ar": "غرفة نوم مستقلة ومرتبة بإضاءة نهارية",
-          "en": "Neat furnished bedroom with natural daylight"
+          "ar": "واجهة سكنية بيضاء مرتبة وقريبة من شارع الجامعة في إربد",
+          "en": "Crisp minimalist white apartment block near residential transit corridors"
         }
       },
       {
-        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "src": "/images/listings/lst-30-2.webp",
         "alt": {
-          "ar": "واجهة المبنى السكني في إربد",
-          "en": "Residential stone facade in Irbid"
+          "ar": "زاوية جلوس هادئة ومفروشة بالكامل قرب نافذة مشرقة",
+          "en": "Quiet sunlit sitting corner with crisp white sofa and natural daylight"
         }
       },
       {
-        "src": "/images/listings/int-kitchen-modern.webp",
+        "src": "/images/listings/lst-30-3.webp",
         "alt": {
-          "ar": "مطبخ حديث مدمج ومجهز",
-          "en": "Equipped compact kitchen"
+          "ar": "غرفة نوم مفروشة بإضاءة دافئة ومكتب جانبي هادئ",
+          "en": "Tailored furnished bedroom suite with clean linens and wide daylight window"
         }
       }
     ]

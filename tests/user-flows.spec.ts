@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { expect, test } from '@playwright/test';
 
 test.describe('Al-Safh Realty core user flows', () => {
@@ -225,6 +227,68 @@ test.describe('Al-Safh Realty core user flows', () => {
       await expect(
         page.locator('main .animate-hero-glide, main .animate-editorial').first(),
       ).toBeVisible();
+    }
+  });
+
+  test('landing credibility metrics appear above search form and advisory section precedes featured listings', async ({
+    page,
+  }) => {
+    for (const locale of ['ar', 'en']) {
+      await page.goto(`/${locale}/`);
+
+      const metricsBar = page.getByTestId('landing-metrics-bar');
+      const heroForm = page.locator('main section form').first();
+      const advisorySection = page.getByTestId('advisory-metrics-section');
+      const featuredHeading = page.locator('#featured-heading');
+
+      await expect(metricsBar).toBeVisible();
+      await expect(advisorySection).toBeVisible();
+      await expect(featuredHeading).toBeVisible();
+
+      const metricsBox = await metricsBar.boundingBox();
+      const formBox = await heroForm.boundingBox();
+      const advisoryBox = await advisorySection.boundingBox();
+      const featuredBox = await featuredHeading.boundingBox();
+
+      expect(metricsBox).not.toBeNull();
+      expect(formBox).not.toBeNull();
+      expect(advisoryBox).not.toBeNull();
+      expect(featuredBox).not.toBeNull();
+
+      expect(metricsBox!.y).toBeLessThan(formBox!.y);
+      expect(advisoryBox!.y).toBeLessThan(featuredBox!.y);
+    }
+  });
+
+  test('all 30 listings and 10 neighborhoods use distinct local images without reuse', async () => {
+    const listingsPath = path.resolve(process.cwd(), 'src/data/listings.json');
+    const neighborhoodsPath = path.resolve(process.cwd(), 'src/data/neighborhoods.ts');
+    const listings = JSON.parse(fs.readFileSync(listingsPath, 'utf8')) as Array<{
+      id: string;
+      images: Array<{ src: string }>;
+    }>;
+    const neighborhoodsRaw = fs.readFileSync(neighborhoodsPath, 'utf8');
+    const neighborhoodImgs = [...neighborhoodsRaw.matchAll(/image:\s*'([^']+)'/g)]
+      .map((m) => m[1])
+      .filter((src): src is string => Boolean(src));
+
+    expect(listings).toHaveLength(30);
+    expect(neighborhoodImgs).toHaveLength(10);
+
+    const listingImgSrcs: string[] = [];
+    for (const listing of listings) {
+      expect(listing.images.length).toBeGreaterThanOrEqual(3);
+      for (const img of listing.images) {
+        listingImgSrcs.push(img.src);
+      }
+    }
+
+    const allSrcs = [...listingImgSrcs, ...neighborhoodImgs];
+    expect(new Set(allSrcs).size).toBe(allSrcs.length);
+
+    for (const src of allSrcs) {
+      const diskPath = path.resolve(process.cwd(), 'public', src.replace(/^\//, ''));
+      expect(fs.existsSync(diskPath), `Missing image asset: ${diskPath}`).toBe(true);
     }
   });
 });
