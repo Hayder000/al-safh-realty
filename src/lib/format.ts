@@ -1,7 +1,7 @@
 import type { AppLocale } from '@/i18n/routing';
 
 export const DEFAULT_SITE_URL = 'https://al-safh.pages.dev';
-export const DEFAULT_WHATSAPP_NUMBER = '962790000140';
+export const DEFAULT_WHATSAPP_NUMBER = '962700000000';
 
 export function getSiteUrl(): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();

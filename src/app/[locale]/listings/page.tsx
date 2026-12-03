@@ -34,12 +34,14 @@ export default async function ListingsPage({ params }: { params: Promise<{ local
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-          <div className="h-10 w-48 animate-pulse rounded-[6px] bg-[var(--bg-muted)]" />
+        <div className="mx-auto min-h-[840px] max-w-7xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+          <div className="h-16 w-64 animate-pulse rounded-[6px] bg-[var(--bg-muted)]" />
           <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
-              <div className="h-80 rounded-[8px] bg-[var(--bg-muted)]" />
-              <div className="h-80 rounded-[8px] bg-[var(--bg-muted)]" />
+              <div className="h-96 rounded-[8px] bg-[var(--bg-muted)]" />
+              <div className="h-96 rounded-[8px] bg-[var(--bg-muted)]" />
+              <div className="h-96 rounded-[8px] bg-[var(--bg-muted)]" />
+              <div className="h-96 rounded-[8px] bg-[var(--bg-muted)]" />
             </div>
             <div className="h-[480px] rounded-[8px] bg-[var(--bg-muted)] lg:col-span-5" />
           </div>

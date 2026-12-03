@@ -89,7 +89,7 @@ export function FilterFields({
                 aria-pressed={active}
                 onClick={() => onChange({ purpose })}
                 className={cn(
-                  'smooth-interactive min-h-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold sm:text-sm',
+                  'smooth-interactive min-h-[44px] min-w-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold whitespace-nowrap sm:text-sm',
                   active
                     ? 'bg-[var(--accent-primary)] text-white'
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]',
@@ -232,7 +232,7 @@ export function FilterFields({
                 aria-pressed={active}
                 onClick={() => onChange({ beds: bed })}
                 className={cn(
-                  'smooth-interactive min-h-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold tabular-nums sm:text-sm',
+                  'smooth-interactive min-h-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold whitespace-nowrap tabular-nums sm:text-sm',
                   active
                     ? 'bg-[var(--accent-primary)] text-white'
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]',
@@ -263,7 +263,7 @@ export function FilterFields({
                 aria-pressed={active}
                 onClick={() => onChange({ furnished: furn })}
                 className={cn(
-                  'smooth-interactive min-h-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold sm:text-sm',
+                  'smooth-interactive min-h-[44px] min-w-[44px] flex-1 rounded-[4px] px-2 text-xs font-semibold whitespace-nowrap sm:text-sm',
                   active
                     ? 'bg-[var(--accent-primary)] text-white'
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]',

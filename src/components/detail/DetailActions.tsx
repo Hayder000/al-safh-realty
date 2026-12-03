@@ -61,7 +61,7 @@ export function DetailActions({ listing }: DetailActionsProps) {
       </Button>
 
       <Button asChild variant="outline" size="lg" className="w-full">
-        <Link href={`/contact?listing=${listing.slug}`}>{tDetail('contactPageCta')}</Link>
+        <Link href={`/contact/?listing=${listing.slug}`}>{tDetail('contactPageCta')}</Link>
       </Button>
 
       <div className="grid grid-cols-2 gap-2.5 pt-1">

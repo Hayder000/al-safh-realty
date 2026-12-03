@@ -5,7 +5,7 @@
     "tagline": "عقارات سكنية وتجارية وأراضٍ مختارة في عمّان والمدن الرئيسية",
     "city": "عمّان، الأردن",
     "address": "شارع الأميرة بسمة، عبدون، عمّان",
-    "phoneDisplay": "+962 7 9000 0140",
+    "phoneDisplay": "+962 70 000 0000",
     "email": "advisory@alsafh-demo.example"
   },
   "meta": {
@@ -238,7 +238,7 @@
     "nameLabel": "الاسم الكامل",
     "namePlaceholder": "مثال: رامي الخصاونة",
     "phoneLabel": "رقم الهاتف (+962)",
-    "phonePlaceholder": "+962 79 000 0000",
+    "phonePlaceholder": "+962 70 000 0000",
     "purposeLabel": "نوع الطلب",
     "purposeOptions": {
       "viewing": "حجز معاينة ميدانية",
@@ -265,6 +265,7 @@
     "corridorsTitle": "مناطق رئيسية",
     "contactTitle": "التواصل",
     "copyright": "© {year} السفح العقارية — نموذج عرض تجريبي للسوق الأردني.",
+    "credit": "المصمم و المطور: حيدروف",
     "dataCredit": "الخرائط بواسطة MapLibre GL JS و OpenFreeMap (© OpenStreetMap)."
   },
   "notFound": {

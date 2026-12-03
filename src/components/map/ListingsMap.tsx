@@ -3,7 +3,7 @@
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import { AttributionControl, LngLatBounds, MapLibreMap, Marker } from 'maplibre-gl';
+import { AttributionControl, LngLatBounds, MapLibreMap, Marker, setWorkerUrl } from 'maplibre-gl';
 import { LocateFixed, Minus, Plus, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { NEIGHBORHOOD_MAP } from '@/data/neighborhoods';
@@ -79,6 +79,8 @@ export default function ListingsMap({
     if (!container) return;
     const markers = markersRef.current;
 
+    setWorkerUrl('/workers/maplibre-gl-worker.mjs');
+
     const map = new MapLibreMap({
       container,
       style: OPENFREEMAP_POSITRON,
@@ -95,11 +97,14 @@ export default function ListingsMap({
     );
 
     map.on('load', () => {
+      setTileNotice(false);
       setMapReady(true);
     });
 
     map.on('error', () => {
-      setTileNotice(true);
+      if (!map.isStyleLoaded()) {
+        setTileNotice(true);
+      }
       setMapReady(true);
     });
 
@@ -256,7 +261,7 @@ export default function ListingsMap({
       ) : null}
 
       {tileNotice ? (
-        <div className="pointer-events-none absolute inset-x-3 top-3 z-20 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 px-3 py-2 text-xs text-[var(--text-secondary)] shadow-sm">
+        <div className="pointer-events-none absolute start-3 end-16 top-3 z-20 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 px-3 py-2 text-xs text-[var(--text-secondary)] shadow-sm">
           {tMap('unavailable')}
         </div>
       ) : null}
@@ -341,8 +346,8 @@ export default function ListingsMap({
                 {formatNumber(selectedListing.areaSqm, locale)} {tProp('sqmUnit')}
               </span>
               <Link
-                href={`/listings/${selectedListing.slug}`}
-                className="inline-flex min-h-[44px] items-center font-semibold text-[var(--accent-primary)] hover:underline"
+                href={`/listings/${selectedListing.slug}/`}
+                className="inline-flex min-h-[46px] min-w-[46px] items-center font-semibold text-[var(--accent-primary)] hover:underline"
               >
                 {tMap('openDetail')}
               </Link>

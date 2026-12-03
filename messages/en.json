@@ -5,7 +5,7 @@
     "tagline": "Curated residential, commercial, and land brokerage across Amman and key corridors",
     "city": "Amman, Jordan",
     "address": "Princess Basma St, Abdoun, Amman",
-    "phoneDisplay": "+962 7 9000 0140",
+    "phoneDisplay": "+962 70 000 0000",
     "email": "advisory@alsafh-demo.example"
   },
   "meta": {
@@ -238,7 +238,7 @@
     "nameLabel": "Full name",
     "namePlaceholder": "e.g. Rami Al-Khasawneh",
     "phoneLabel": "Phone number (+962)",
-    "phonePlaceholder": "+962 79 000 0000",
+    "phonePlaceholder": "+962 70 000 0000",
     "purposeLabel": "Inquiry type",
     "purposeOptions": {
       "viewing": "Private site viewing",
@@ -265,6 +265,7 @@
     "corridorsTitle": "Key corridors",
     "contactTitle": "Contact",
     "copyright": "© {year} Al-Safh Realty — Portfolio demonstration for Jordan.",
+    "credit": "Made by Hayderov",
     "dataCredit": "Maps powered by MapLibre GL JS & OpenFreeMap (© OpenStreetMap)."
   },
   "notFound": {

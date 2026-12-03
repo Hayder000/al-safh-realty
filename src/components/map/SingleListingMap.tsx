@@ -2,7 +2,7 @@
 
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useRef, useState } from 'react';
-import { AttributionControl, MapLibreMap, Marker } from 'maplibre-gl';
+import { AttributionControl, MapLibreMap, Marker, setWorkerUrl } from 'maplibre-gl';
 import { Minus, Plus } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
@@ -25,6 +25,8 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
     const container = containerRef.current;
     if (!container) return;
 
+    setWorkerUrl('/workers/maplibre-gl-worker.mjs');
+
     const map = new MapLibreMap({
       container,
       style: OPENFREEMAP_POSITRON,
@@ -41,6 +43,7 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
     );
 
     const pin = document.createElement('div');
+    pin.setAttribute('role', 'img');
     pin.setAttribute('aria-label', label);
     pin.style.width = '22px';
     pin.style.height = '22px';
@@ -51,9 +54,14 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
 
     const marker = new Marker({ element: pin, anchor: 'center' }).setLngLat([lng, lat]).addTo(map);
 
-    map.on('load', () => setMapReady(true));
+    map.on('load', () => {
+      setTileNotice(false);
+      setMapReady(true);
+    });
     map.on('error', () => {
-      setTileNotice(true);
+      if (!map.isStyleLoaded()) {
+        setTileNotice(true);
+      }
       setMapReady(true);
     });
 
@@ -81,7 +89,7 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
       ) : null}
 
       {tileNotice ? (
-        <div className="pointer-events-none absolute inset-x-3 top-3 z-20 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 px-3 py-2 text-xs text-[var(--text-secondary)]">
+        <div className="pointer-events-none absolute start-3 end-16 top-3 z-20 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 px-3 py-2 text-xs text-[var(--text-secondary)] shadow-sm">
           {tMap('unavailable')}
         </div>
       ) : null}

@@ -4,7 +4,9 @@
   "private": true,
   "description": "Bilingual (Arabic/English) static real estate portal for Amman, Aqaba, and Irbid built with Next.js App Router, Tailwind CSS v4, next-intl, and MapLibre GL JS.",
   "scripts": {
+    "predev": "node scripts/sync-map-worker.mjs",
     "dev": "next dev --turbopack",
+    "prebuild": "node scripts/sync-map-worker.mjs",
     "build": "next build",
     "start": "npx serve out -l 3000",
     "lint": "eslint .",
@@ -40,6 +42,7 @@
     "eslint-config-next": "^16.5.0",
     "prettier": "^3.8.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
+    "serve": "^14.2.8",
     "sharp": "^0.34.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.0"

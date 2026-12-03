@@ -36,18 +36,18 @@ export function Header() {
   const navLinks = [
     { href: '/', label: t('home'), active: pathname === '/' },
     {
-      href: '/listings',
+      href: '/listings/',
       label: t('listings'),
       active: pathname.startsWith('/listings'),
     },
     {
-      href: '/saved',
+      href: '/saved/',
       label: t('saved'),
       active: pathname.startsWith('/saved'),
       badge: count,
     },
     {
-      href: '/contact',
+      href: '/contact/',
       label: t('contact'),
       active: pathname.startsWith('/contact'),
     },
@@ -158,7 +158,7 @@ export function Header() {
               <div className="mt-auto border-t border-[var(--border-rule)] pt-4">
                 <p className="text-xs text-[var(--text-secondary)]">{tBrand('address')}</p>
                 <a
-                  href="tel:+962790000140"
+                  href="tel:+962700000000"
                   className="mt-2 inline-flex min-h-[44px] items-center text-sm font-medium text-[var(--accent-primary)]"
                 >
                   <bdi dir="ltr">{tBrand('phoneDisplay')}</bdi>

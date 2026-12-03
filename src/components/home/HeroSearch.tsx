@@ -34,7 +34,7 @@ export function HeroSearch() {
       type,
       neighborhood,
     });
-    router.push(query ? `/listings?${query}` : '/listings');
+    router.push(query ? `/listings/?${query}` : '/listings/');
   };
 
   const purposes: Array<PropertyPurpose | 'all'> = ['sale', 'rent', 'all'];
@@ -66,7 +66,7 @@ export function HeroSearch() {
               onClick={() => setPurpose(item)}
               aria-pressed={active}
               className={cn(
-                'smooth-interactive min-h-[44px] flex-1 rounded-[5px] px-4 py-2 text-sm font-semibold sm:flex-initial',
+                'smooth-interactive min-h-[46px] min-w-[46px] flex-1 rounded-[5px] px-3 py-2 text-sm font-semibold whitespace-nowrap sm:flex-initial sm:px-4',
                 active
                   ? 'bg-[var(--accent-primary)] text-white shadow-sm'
                   : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]',

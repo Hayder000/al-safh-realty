@@ -20,13 +20,14 @@ function LanguageSwitcherInner({ className }: LanguageSwitcherProps) {
   const t = useTranslations('nav');
 
   const query = searchParams.toString();
-  const href = query ? `${pathname}?${query}` : pathname;
+  const basePath = pathname === '/' ? '/' : pathname.endsWith('/') ? pathname : `${pathname}/`;
+  const href = query ? `${basePath}?${query}` : basePath;
 
   return (
     <Link
       href={href}
       locale={targetLocale}
-      aria-label={t('switchLanguageAria')}
+      aria-label={`${t('switchLanguage')} — ${t('switchLanguageAria')}`}
       className={cn(
         'smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3.5 py-2 text-sm font-medium text-[var(--text-primary)] hover:border-[#b7c0b8] hover:bg-[var(--bg-muted)]',
         className,

@@ -32,7 +32,7 @@ export async function FeaturedSection({ listings, locale }: FeaturedSectionProps
         </div>
 
         <Link
-          href="/listings"
+          href="/listings/"
           className="smooth-interactive inline-flex min-h-[44px] shrink-0 items-center gap-2 self-start rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] sm:self-auto"
         >
           <span>{t('viewAll')}</span>

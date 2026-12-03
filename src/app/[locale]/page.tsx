@@ -4,7 +4,7 @@ import { hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { routing, type AppLocale } from '@/i18n/routing';
-import { formatJod, formatNumber } from '@/lib/format';
+import { formatJod, formatNumber, getSiteUrl } from '@/lib/format';
 import {
   getAllListings,
   getFeaturedListings,
@@ -51,9 +51,28 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   const heroLead = featured[0] ?? allListings[0];
   const heroSecondary = featured.slice(1, 3);
+  const tBrand = await getTranslations({ locale: resolved, namespace: 'brand' });
+  const baseUrl = getSiteUrl();
+  const agentJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'RealEstateAgent',
+    name: tBrand('name'),
+    url: `${baseUrl}/${resolved}/`,
+    telephone: '+962-70-000-0000',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: tBrand('address'),
+      addressLocality: 'Amman',
+      addressCountry: 'JO',
+    },
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(agentJsonLd) }}
+      />
       <section className="border-b border-[var(--border-rule)] bg-[var(--bg-canvas)]">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
@@ -104,7 +123,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             {heroLead ? (
               <div className="animate-editorial-delay-1 flex flex-col gap-3 lg:col-span-5">
                 <Link
-                  href={`/listings/${heroLead.slug}`}
+                  href={`/listings/${heroLead.slug}/`}
                   className="card-hover-frame group relative block overflow-hidden rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)]"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]">
@@ -112,9 +131,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                       <Image
                         src={heroLead.images[0].src}
                         alt={getLocalizedText(heroLead.images[0].alt, resolved)}
-                        width={1280}
-                        height={720}
+                        width={960}
+                        height={540}
                         priority
+                        fetchPriority="high"
                         className="card-hover-media h-full w-full object-cover"
                       />
                     ) : null}
@@ -143,7 +163,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   {heroSecondary.map((item) => (
                     <Link
                       key={item.id}
-                      href={`/listings/${item.slug}`}
+                      href={`/listings/${item.slug}/`}
                       className="card-hover-frame group overflow-hidden rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)]"
                     >
                       <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]">

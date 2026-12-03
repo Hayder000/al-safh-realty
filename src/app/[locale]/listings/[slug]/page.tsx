@@ -147,7 +147,7 @@ export default async function ListingDetailPage({
       ? [
           {
             label: tDetail('yearBuilt'),
-            value: formatNumber(listing.yearBuilt, resolved),
+            value: String(listing.yearBuilt),
             numeric: true,
           },
         ]
@@ -201,8 +201,8 @@ export default async function ListingDetailPage({
         </Link>
         <ChevronRight className="h-3.5 w-3.5 shrink-0 rtl:rotate-180" aria-hidden="true" />
         <Link
-          href="/listings"
-          className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
+          href="/listings/"
+          className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
         >
           {tDetail('breadcrumbsListings')}
         </Link>

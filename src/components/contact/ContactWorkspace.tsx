@@ -1,28 +1,25 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { useSearchParams } from 'next/navigation';
 import { CheckCircle2, ChevronDown, Clock, MapPin, MessageCircle, Phone, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
-import { Link, usePathname, useRouter } from '@/i18n/navigation';
+import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
 import { buildWhatsAppUrl, formatJod, getSiteUrl } from '@/lib/format';
 import { getListingBySlug } from '@/lib/listings/repository';
 import { getLocalizedText } from '@/lib/listings/types';
+import { useClientQueryParam } from '@/lib/use-query-param';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export function ContactWorkspace() {
   const locale = useLocale() as AppLocale;
-  const searchParams = useSearchParams();
-  const pathname = usePathname();
-  const router = useRouter();
+  const [listingSlug, setListingSlug] = useClientQueryParam('listing');
 
   const t = useTranslations('contact');
   const tBrand = useTranslations('brand');
   const tDetail = useTranslations('detail');
 
-  const listingSlug = searchParams.get('listing')?.trim() ?? '';
   const attachedListing = listingSlug ? getListingBySlug(listingSlug) : undefined;
 
   const canonicalUrl = attachedListing
@@ -84,7 +81,10 @@ export function ContactWorkspace() {
           <div className="min-w-0">
             <Badge variant="solid">{t('prefilledBadge')}</Badge>
             <p className="mt-1.5 font-semibold text-[var(--text-primary)]">
-              <Link href={`/listings/${attachedListing.slug}`} className="hover:underline">
+              <Link
+                href={`/listings/${attachedListing.slug}/`}
+                className="inline-flex min-h-[44px] items-center hover:underline"
+              >
                 {getLocalizedText(attachedListing.title, locale)}
               </Link>
             </p>
@@ -98,7 +98,7 @@ export function ContactWorkspace() {
             size="sm"
             onClick={() => {
               setCustomMessage(null);
-              router.replace(pathname, { scroll: false });
+              setListingSlug(null);
             }}
           >
             <X className="h-4 w-4" aria-hidden="true" />
@@ -153,7 +153,7 @@ export function ContactWorkspace() {
                   {t('callDirectly')}
                 </h3>
                 <a
-                  href="tel:+962790000140"
+                  href="tel:+962700000000"
                   className="inline-flex min-h-[44px] items-center text-base font-bold text-[var(--accent-primary)] hover:underline"
                 >
                   <bdi dir="ltr">{tBrand('phoneDisplay')}</bdi>

@@ -72,13 +72,16 @@ export function ListingGallery({ images, title }: ListingGalleryProps) {
             <Image
               src={image.src}
               alt={getLocalizedText(image.alt, locale)}
-              width={1280}
-              height={720}
+              width={840}
+              height={473}
               priority={idx === 0}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              fetchPriority={idx === 0 ? 'high' : 'low'}
+              decoding={idx === 0 ? 'sync' : 'async'}
               className="h-full w-full object-cover"
             />
             <span className="absolute end-2.5 bottom-2.5 rounded-full bg-[#171a1d]/75 px-2.5 py-1 text-xs font-semibold text-white tabular-nums">
-              {t('galleryCount', { current: idx + 1, total })}
+              <bdi dir="ltr">{t('galleryCount', { current: idx + 1, total })}</bdi>
             </span>
           </button>
         ))}
@@ -91,10 +94,11 @@ export function ListingGallery({ images, title }: ListingGalleryProps) {
             key={current.src}
             src={current.src}
             alt={getLocalizedText(current.alt, locale)}
-            width={1280}
-            height={720}
+            width={840}
+            height={473}
             priority
-            className="animate-soft-fade h-full w-full object-cover"
+            fetchPriority="high"
+            className={cn('h-full w-full object-cover', activeIndex > 0 && 'animate-soft-fade')}
           />
           <button
             type="button"
@@ -104,7 +108,7 @@ export function ListingGallery({ images, title }: ListingGalleryProps) {
           >
             <Expand className="h-4 w-4" aria-hidden="true" />
             <span className="tabular-nums">
-              {t('galleryCount', { current: activeIndex + 1, total })}
+              <bdi dir="ltr">{t('galleryCount', { current: activeIndex + 1, total })}</bdi>
             </span>
           </button>
         </div>
@@ -148,7 +152,7 @@ export function ListingGallery({ images, title }: ListingGalleryProps) {
                 {title}
               </DialogTitle>
               <DialogDescription className="text-xs text-[var(--text-secondary)] tabular-nums">
-                {t('galleryCount', { current: activeIndex + 1, total })}
+                <bdi dir="ltr">{t('galleryCount', { current: activeIndex + 1, total })}</bdi>
               </DialogDescription>
             </div>
             <DialogClose asChild>

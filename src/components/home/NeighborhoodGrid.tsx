@@ -36,7 +36,7 @@ export async function NeighborhoodGrid({ neighborhoods, locale }: NeighborhoodGr
           {neighborhoods.map((hood) => (
             <Link
               key={hood.id}
-              href={`/listings?neighborhood=${hood.id}`}
+              href={`/listings/?neighborhood=${hood.id}`}
               className="card-hover-frame group flex flex-col overflow-hidden rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-canvas)]"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]">

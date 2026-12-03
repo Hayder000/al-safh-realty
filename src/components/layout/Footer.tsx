@@ -11,11 +11,11 @@ export function Footer() {
   const year = 2026;
 
   const corridorLinks = [
-    { href: '/listings?neighborhood=abdoun', labelAr: 'عبدون', labelEn: 'Abdoun' },
-    { href: '/listings?neighborhood=dabouq', labelAr: 'دابوق', labelEn: 'Dabouq' },
-    { href: '/listings?neighborhood=sweifieh', labelAr: 'الصويفية', labelEn: 'Sweifieh' },
-    { href: '/listings?neighborhood=jabal-amman', labelAr: 'جبل عمّان', labelEn: 'Jabal Amman' },
-    { href: '/listings?neighborhood=aqaba-tala', labelAr: 'العقبة', labelEn: 'Aqaba' },
+    { href: '/listings/?neighborhood=abdoun', labelAr: 'عبدون', labelEn: 'Abdoun' },
+    { href: '/listings/?neighborhood=dabouq', labelAr: 'دابوق', labelEn: 'Dabouq' },
+    { href: '/listings/?neighborhood=sweifieh', labelAr: 'الصويفية', labelEn: 'Sweifieh' },
+    { href: '/listings/?neighborhood=jabal-amman', labelAr: 'جبل عمّان', labelEn: 'Jabal Amman' },
+    { href: '/listings/?neighborhood=aqaba-tala', labelAr: 'العقبة', labelEn: 'Aqaba' },
   ];
 
   const isArabic = locale === 'ar';
@@ -38,31 +38,31 @@ export function Footer() {
               <li>
                 <Link
                   href="/"
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
+                  className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('home')}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/listings"
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
+                  href="/listings/"
+                  className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('listings')}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/saved"
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
+                  href="/saved/"
+                  className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('saved')}
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/contact"
-                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
+                  href="/contact/"
+                  className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('contact')}
                 </Link>
@@ -79,7 +79,7 @@ export function Footer() {
                 <li key={corridor.href}>
                   <Link
                     href={corridor.href}
-                    className="inline-flex min-h-[44px] items-center hover:text-[var(--accent-primary)]"
+                    className="inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)]"
                   >
                     {isArabic ? corridor.labelAr : corridor.labelEn}
                   </Link>
@@ -94,7 +94,7 @@ export function Footer() {
             </h2>
             <div className="mt-3 flex flex-col gap-1.5 text-sm">
               <a
-                href="tel:+962790000140"
+                href="tel:+962700000000"
                 className="inline-flex min-h-[44px] items-center font-medium text-[var(--text-primary)] hover:text-[var(--accent-primary)]"
               >
                 <bdi dir="ltr">{tBrand('phoneDisplay')}</bdi>
@@ -112,8 +112,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col gap-2 border-t border-[var(--border-rule)] pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-2 border-t border-[var(--border-rule)] pt-6 text-xs sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
           <p>{t('copyright', { year })}</p>
+          <p className="font-medium text-[var(--text-primary)]">{t('credit')}</p>
           <p>{t('dataCredit')}</p>
         </div>
       </div>

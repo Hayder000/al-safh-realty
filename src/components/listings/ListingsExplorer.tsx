@@ -61,7 +61,8 @@ export function ListingsExplorer() {
   const commitFilters = useCallback(
     (next: ListingFilterState) => {
       const query = serializeFiltersToQuery(next);
-      router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+      const basePath = pathname.endsWith('/') ? pathname : `${pathname}/`;
+      router.replace(query ? `${basePath}?${query}` : basePath, { scroll: false });
     },
     [pathname, router],
   );
@@ -355,6 +356,7 @@ export function ListingsExplorer() {
                 <ListingCard
                   key={listing.id}
                   listing={listing}
+                  headingLevel="h2"
                   priority={idx < 2}
                   isHighlighted={highlightedId === listing.id || effectiveSelectedId === listing.id}
                   onHoverChange={setHighlightedId}

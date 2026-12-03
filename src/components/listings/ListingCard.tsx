@@ -15,6 +15,7 @@ import { Badge } from '@/components/ui/badge';
 interface ListingCardProps {
   listing: Listing;
   priority?: boolean;
+  headingLevel?: 'h2' | 'h3';
   isHighlighted?: boolean;
   onHoverChange?: (listingId: string | null) => void;
   onLocate?: (listing: Listing) => void;
@@ -23,10 +24,12 @@ interface ListingCardProps {
 export function ListingCard({
   listing,
   priority = false,
+  headingLevel = 'h3',
   isHighlighted = false,
   onHoverChange,
   onLocate,
 }: ListingCardProps) {
+  const Heading = headingLevel;
   const locale = useLocale() as AppLocale;
   const t = useTranslations('property');
   const { isSaved, toggleSaved } = useSavedListings();
@@ -64,7 +67,7 @@ export function ListingCard({
     >
       <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]">
         {cover ? (
-          <Link href={`/listings/${listing.slug}`} className="block h-full w-full">
+          <Link href={`/listings/${listing.slug}/`} className="block h-full w-full">
             <Image
               src={cover.src}
               alt={getLocalizedText(cover.alt, locale)}
@@ -150,14 +153,14 @@ export function ListingCard({
           ) : null}
         </div>
 
-        <h3 className="mt-2 line-clamp-2 text-base leading-snug font-semibold text-[var(--text-primary)]">
+        <Heading className="mt-2 line-clamp-2 text-base leading-snug font-semibold text-[var(--text-primary)]">
           <Link
-            href={`/listings/${listing.slug}`}
+            href={`/listings/${listing.slug}/`}
             className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)] focus-visible:underline"
           >
             {title}
           </Link>
-        </h3>
+        </Heading>
 
         <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-[var(--text-secondary)]">
           {getLocalizedText(listing.summary, locale)}
@@ -196,7 +199,7 @@ export function ListingCard({
 
           <div className="mt-3 flex items-center justify-between gap-2">
             <Link
-              href={`/listings/${listing.slug}`}
+              href={`/listings/${listing.slug}/`}
               className="smooth-interactive inline-flex min-h-[44px] items-center rounded-[6px] px-2.5 text-sm font-semibold text-[var(--accent-primary)] hover:bg-[var(--accent-soft)]"
             >
               {t('viewDetails')}

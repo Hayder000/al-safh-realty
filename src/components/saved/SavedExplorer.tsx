@@ -115,17 +115,17 @@ export function SavedExplorer() {
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Button asChild>
-              <Link href="/listings?purpose=sale">{t('browseSale')}</Link>
+              <Link href="/listings/?purpose=sale">{t('browseSale')}</Link>
             </Button>
             <Button variant="outline" asChild>
-              <Link href="/listings?purpose=rent">{t('browseRent')}</Link>
+              <Link href="/listings/?purpose=rent">{t('browseRent')}</Link>
             </Button>
           </div>
         </div>
       ) : (
         <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {savedListings.map((listing) => (
-            <ListingCard key={listing.id} listing={listing} />
+            <ListingCard key={listing.id} listing={listing} headingLevel="h2" />
           ))}
         </div>
       )}
