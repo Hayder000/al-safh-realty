@@ -160,6 +160,9 @@ test.describe('Al-Safh Realty core user flows', () => {
   }) => {
     await page.goto('/en/listings/abdoun-stone-terrace-apartment/');
 
+    await expect(page.locator('#calc-price')).toHaveCount(0);
+    await expect(page.getByTestId('calculator-locked-price')).toContainText('345,000');
+
     const monthlyBefore = await page.getByTestId('calculator-monthly-output').innerText();
     await page.getByRole('button', { name: '30%' }).click();
     const monthlyAfter = await page.getByTestId('calculator-monthly-output').innerText();
@@ -190,5 +193,23 @@ test.describe('Al-Safh Realty core user flows', () => {
     await page.goto('/ar/listings/abdoun-furnished-diplomatic-duplex/');
     await expect(page.locator('h1')).toBeVisible();
     await expect(page.getByTestId('mortgage-calculator')).toHaveCount(0);
+  });
+
+  test('mobile side menu glides open and closes smoothly', async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'Mobile navigation drawer is only rendered on mobile viewports');
+    await page.goto('/en/');
+
+    await page.getByRole('button', { name: 'Open menu' }).click();
+    const drawer = page.getByRole('dialog');
+    await expect(drawer).toBeVisible();
+    await expect(drawer).toHaveAttribute('data-state', 'open');
+
+    const animDurationSec = await drawer.evaluate((el) =>
+      Number.parseFloat(getComputedStyle(el).animationDuration),
+    );
+    expect(animDurationSec).toBeGreaterThanOrEqual(0.6);
+
+    await page.getByRole('button', { name: 'Close menu' }).click();
+    await expect(drawer).toBeHidden({ timeout: 2500 });
   });
 });

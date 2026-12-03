@@ -196,7 +196,7 @@ export default function ListingsMap({
         onSelectRef.current(listing.id);
         map.easeTo({
           center: [listing.coordinates.lng, listing.coordinates.lat],
-          duration: 850,
+          duration: 1000,
         });
       });
 
@@ -222,14 +222,14 @@ export default function ListingsMap({
         map.easeTo({
           center: [listings[0].coordinates.lng, listings[0].coordinates.lat],
           zoom: 13.5,
-          duration: 900,
+          duration: 1050,
         });
       } else {
         const bounds = new LngLatBounds();
         for (const item of listings) {
           bounds.extend([item.coordinates.lng, item.coordinates.lat]);
         }
-        map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 900 });
+        map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 1050 });
       }
     }
   }, [listings, locale, tProp]);
@@ -271,7 +271,7 @@ export default function ListingsMap({
     map.flyTo({
       center: [target.coordinates.lng, target.coordinates.lat],
       zoom: Math.max(map.getZoom(), 13.4),
-      duration: 1050,
+      duration: 1200,
       essential: true,
     });
   }, [focusTrigger, listings]);
@@ -283,7 +283,7 @@ export default function ListingsMap({
     for (const item of listings) {
       bounds.extend([item.coordinates.lng, item.coordinates.lat]);
     }
-    map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 850 });
+    map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 1000 });
   };
 
   return (
@@ -311,7 +311,7 @@ export default function ListingsMap({
       <div className="absolute end-3 top-3 z-20 flex flex-col gap-1.5">
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomIn({ duration: 580 })}
+          onClick={() => mapRef.current?.zoomIn({ duration: 680 })}
           aria-label={tMap('zoomIn')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >
@@ -319,7 +319,7 @@ export default function ListingsMap({
         </button>
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomOut({ duration: 580 })}
+          onClick={() => mapRef.current?.zoomOut({ duration: 680 })}
           aria-label={tMap('zoomOut')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >

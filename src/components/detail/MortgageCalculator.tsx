@@ -18,13 +18,12 @@ export function MortgageCalculator({ priceJod }: MortgageCalculatorProps) {
   const locale = useLocale() as AppLocale;
   const t = useTranslations('calculator');
 
-  const [propertyValue, setPropertyValue] = useState(priceJod);
   const [downPaymentPct, setDownPaymentPct] = useState(20);
   const [interestRate, setInterestRate] = useState(6.25);
   const [termYears, setTermYears] = useState(20);
 
   const math = useMemo(() => {
-    const safePrice = Math.max(0, propertyValue);
+    const safePrice = Math.max(0, priceJod);
     const downPaymentJod = safePrice * (downPaymentPct / 100);
     const principal = Math.max(0, safePrice - downPaymentJod);
     const months = termYears * 12;
@@ -56,7 +55,7 @@ export function MortgageCalculator({ priceJod }: MortgageCalculatorProps) {
       totalInterest,
       totalRepayment,
     };
-  }, [downPaymentPct, interestRate, propertyValue, termYears]);
+  }, [downPaymentPct, interestRate, priceJod, termYears]);
 
   const principalSharePct =
     math.totalRepayment > 0 ? Math.round((math.principal / math.totalRepayment) * 100) : 100;
@@ -75,26 +74,16 @@ export function MortgageCalculator({ priceJod }: MortgageCalculatorProps) {
 
       <div className="mt-5 grid grid-cols-1 gap-6 lg:grid-cols-12">
         <div className="space-y-4 lg:col-span-7">
-          <div>
-            <label
-              htmlFor="calc-price"
-              className="mb-1.5 block text-xs font-medium text-[var(--text-secondary)]"
-            >
+          <div className="flex min-h-[48px] items-center justify-between gap-3 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-canvas)] px-4 py-3">
+            <span className="text-xs font-medium text-[var(--text-secondary)]">
               {t('propertyPrice')} (JOD)
-            </label>
-            <input
-              id="calc-price"
-              type="number"
-              inputMode="numeric"
-              min={10000}
-              step={5000}
-              value={propertyValue}
-              onChange={(e) => {
-                const parsed = Number.parseFloat(e.target.value);
-                setPropertyValue(Number.isFinite(parsed) ? Math.max(0, parsed) : 0);
-              }}
-              className="min-h-[46px] w-full rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-canvas)] px-3.5 text-base font-semibold text-[var(--text-primary)] tabular-nums focus:border-[var(--accent-primary)]"
-            />
+            </span>
+            <span
+              data-testid="calculator-locked-price"
+              className="text-base font-bold text-[var(--text-primary)] tabular-nums"
+            >
+              {formatJod(priceJod, locale)}
+            </span>
           </div>
 
           <div>

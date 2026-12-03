@@ -142,86 +142,184 @@ button {
   }
 }
 
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
 @keyframes drawerRise {
   from {
-    opacity: 0;
-    transform: translateY(28px);
+    transform: translate3d(0, 100%, 0);
   }
   to {
-    opacity: 1;
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0);
   }
 }
 
-@keyframes sideDrawerRtl {
+@keyframes drawerLower {
   from {
-    opacity: 0;
-    transform: translateX(-24px);
+    transform: translate3d(0, 0, 0);
   }
   to {
-    opacity: 1;
-    transform: translateX(0);
+    transform: translate3d(0, 100%, 0);
   }
 }
 
-@keyframes sideDrawerLtr {
+@keyframes sideDrawerRtlIn {
+  from {
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sideDrawerRtlOut {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+@keyframes sideDrawerLtrIn {
+  from {
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sideDrawerLtrOut {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+@keyframes modalIn {
   from {
     opacity: 0;
-    transform: translateX(24px);
+    transform: translate3d(0, 16px, 0) scale(0.975);
   }
   to {
     opacity: 1;
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes modalOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.98);
   }
 }
 
 .animate-hero-glide {
-  animation: heroGlide 820ms var(--ease-editorial) both;
+  animation: heroGlide 900ms var(--ease-editorial) both;
 }
 
 .animate-editorial {
-  animation: editorialEnter 760ms var(--ease-editorial) both;
+  animation: editorialEnter 820ms var(--ease-editorial) both;
 }
 
 .animate-editorial-delay-1 {
-  animation: editorialEnter 780ms var(--ease-editorial) 120ms both;
+  animation: editorialEnter 860ms var(--ease-editorial) 140ms both;
 }
 
 .animate-editorial-delay-2 {
-  animation: editorialEnter 820ms var(--ease-editorial) 240ms both;
+  animation: editorialEnter 900ms var(--ease-editorial) 280ms both;
 }
 
 .animate-soft-fade {
-  animation: softFadeIn 500ms var(--ease-gentle) both;
+  animation: softFadeIn 620ms var(--ease-gentle) both;
 }
 
-.animate-drawer-rise {
-  animation: drawerRise 580ms var(--ease-editorial) both;
+.dialog-overlay[data-state='open'] {
+  animation: overlayFadeIn 580ms var(--ease-gentle) forwards;
 }
 
-html[dir='rtl'] .animate-side-drawer {
-  animation: sideDrawerRtl 560ms var(--ease-editorial) both;
+.dialog-overlay[data-state='closed'] {
+  pointer-events: none;
+  animation: overlayFadeOut 460ms var(--ease-gentle) forwards;
 }
 
-html[dir='ltr'] .animate-side-drawer {
-  animation: sideDrawerLtr 560ms var(--ease-editorial) both;
+.dialog-modal[data-state='open'] {
+  will-change: transform, opacity;
+  animation: modalIn 620ms var(--ease-editorial) forwards;
+}
+
+.dialog-modal[data-state='closed'] {
+  pointer-events: none;
+  animation: modalOut 420ms var(--ease-gentle) forwards;
+}
+
+.bottom-sheet[data-state='open'] {
+  will-change: transform;
+  animation: drawerRise 680ms var(--ease-editorial) forwards;
+}
+
+.bottom-sheet[data-state='closed'] {
+  pointer-events: none;
+  animation: drawerLower 500ms var(--ease-gentle) forwards;
+}
+
+html[dir='rtl'] .side-drawer[data-state='open'] {
+  will-change: transform;
+  animation: sideDrawerRtlIn 680ms var(--ease-editorial) forwards;
+}
+
+html[dir='rtl'] .side-drawer[data-state='closed'] {
+  pointer-events: none;
+  animation: sideDrawerRtlOut 500ms var(--ease-gentle) forwards;
+}
+
+html[dir='ltr'] .side-drawer[data-state='open'] {
+  will-change: transform;
+  animation: sideDrawerLtrIn 680ms var(--ease-editorial) forwards;
+}
+
+html[dir='ltr'] .side-drawer[data-state='closed'] {
+  pointer-events: none;
+  animation: sideDrawerLtrOut 500ms var(--ease-gentle) forwards;
 }
 
 .smooth-interactive {
   transition-property: transform, opacity, background-color, border-color, color, box-shadow;
-  transition-duration: 440ms;
+  transition-duration: 520ms;
   transition-timing-function: var(--ease-editorial);
 }
 
 .card-hover-frame {
   transition:
-    transform 620ms var(--ease-editorial),
-    border-color 480ms var(--ease-editorial),
-    box-shadow 620ms var(--ease-editorial);
+    transform 700ms var(--ease-editorial),
+    border-color 540ms var(--ease-editorial),
+    box-shadow 700ms var(--ease-editorial);
 }
 
 .card-hover-media {
-  transition: transform 980ms var(--ease-editorial);
+  transition: transform 1100ms var(--ease-editorial);
 }
 
 @media (hover: hover) {

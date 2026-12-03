@@ -123,7 +123,7 @@ export function Header() {
                   <button
                     type="button"
                     aria-label={t('closeMenu')}
-                    className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]"
+                    className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]"
                   >
                     <X className="h-5 w-5" aria-hidden="true" />
                   </button>

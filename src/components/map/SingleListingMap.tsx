@@ -97,7 +97,7 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
       <div className="absolute end-3 top-3 z-20 flex flex-col gap-1.5">
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomIn({ duration: 580 })}
+          onClick={() => mapRef.current?.zoomIn({ duration: 680 })}
           aria-label={tMap('zoomIn')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >
@@ -105,7 +105,7 @@ export default function SingleListingMap({ lat, lng, label }: SingleListingMapPr
         </button>
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomOut({ duration: 580 })}
+          onClick={() => mapRef.current?.zoomOut({ duration: 680 })}
           aria-label={tMap('zoomOut')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >
