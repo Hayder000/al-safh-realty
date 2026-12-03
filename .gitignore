@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build & static export
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment & local secrets
+.env
+.env*.local
+*.local.txt
+
+# Generated map worker copied at predev/prebuild
+public/workers/
+
+# Testing artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+

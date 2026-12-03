@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+public/workers/
+pnpm-lock.yaml
+test-results/
+playwright-report/
+*.example.ts
+

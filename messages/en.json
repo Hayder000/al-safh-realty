@@ -1,0 +1,276 @@
+{
+  "brand": {
+    "name": "Al-Safh Realty",
+    "shortName": "Al-Safh",
+    "tagline": "Curated residential, commercial, and land brokerage across Amman and key corridors",
+    "city": "Amman, Jordan",
+    "address": "Princess Basma St, Abdoun, Amman",
+    "phoneDisplay": "+962 7 9000 0140",
+    "email": "advisory@alsafh-demo.example"
+  },
+  "meta": {
+    "homeTitle": "Al-Safh Realty | Curated Properties for Sale & Rent in Amman, Jordan",
+    "homeDescription": "Explore apartments, villas, Grade-A offices, and land across Abdoun, Dabouq, Sweifieh, Jabal Amman, Khalda, Aqaba, and Irbid with synchronized MapLibre search and JOD financing tools.",
+    "listingsTitle": "Property Explorer | Al-Safh Realty",
+    "listingsDescription": "Filter and explore 30 curated properties across Amman, Aqaba, and Irbid with synchronized map markers and clear JOD pricing.",
+    "savedTitle": "Saved Properties | Al-Safh Realty",
+    "savedDescription": "Your saved property shortlist for side-by-side comparison and direct WhatsApp inquiry.",
+    "contactTitle": "Contact & Inquiry | Al-Safh Realty",
+    "contactDescription": "Reach Al-Safh advisory via WhatsApp, phone, or our demo viewing request form."
+  },
+  "demo": {
+    "badge": "Demo Mode",
+    "banner": "Portfolio demonstration for a fictional Amman brokerage; all listings, JOD figures, and contact channels are synthetic sample data."
+  },
+  "nav": {
+    "skipToContent": "Skip to main content",
+    "home": "Home",
+    "listings": "Listings",
+    "saved": "Saved",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "العربية",
+    "switchLanguageAria": "Switch language to Arabic",
+    "savedCountLabel": "Saved properties: {count}"
+  },
+  "home": {
+    "heroTitle": "Curated properties across Amman's limestone hills and corridors",
+    "heroSubtitle": "Data-forward residential, office, and land brokerage grounded in transparent JOD pricing across Amman, Aqaba, and Irbid.",
+    "quickSearch": {
+      "label": "Quick property search",
+      "purposeLabel": "Purpose",
+      "typeLabel": "Property type",
+      "neighborhoodLabel": "Neighborhood",
+      "allTypes": "All property types",
+      "allNeighborhoods": "All neighborhoods",
+      "searchAction": "View listings"
+    },
+    "metrics": {
+      "curatedCount": "Verified-spec listings",
+      "corridorsCount": "Key Jordanian corridors",
+      "currencyLabel": "Clear JOD pricing & stats",
+      "mapLabel": "Synced map exploration"
+    },
+    "featured": {
+      "title": "Featured listings this week",
+      "subtitle": "Selected limestone apartments, hillside villas, Grade-A offices, and zoned land parcels.",
+      "viewAll": "Browse all listings"
+    },
+    "neighborhoods": {
+      "title": "Amman neighborhoods & regional corridors",
+      "subtitle": "Live snapshot of available inventory and average asking rate per square meter for sale listings.",
+      "listingsCount": "{count, plural, zero {No listings} one {1 listing} other {# listings}}",
+      "avgPerSqm": "Avg. sale rate",
+      "exploreArea": "Explore area",
+      "onDemand": "By inquiry"
+    },
+    "advisory": {
+      "title": "Clear metrics before every viewing",
+      "subtitle": "Structured area ratios, floor positioning, and indicative JOD financing built into every dossier.",
+      "point1Title": "Structured specifications",
+      "point1Body": "Every listing details net area in m², floor level, furnishing status, and neighborhood coordinates.",
+      "point2Title": "Synchronized map workspace",
+      "point2Body": "Hover cards to highlight price pins on the map, or browse cleanly via mobile list/map toggle.",
+      "point3Title": "Direct WhatsApp handover",
+      "point3Body": "Send a pre-filled inquiry with the property title, reference code, and direct link in one tap."
+    }
+  },
+  "property": {
+    "purposes": {
+      "all": "All",
+      "sale": "For Sale",
+      "rent": "For Rent"
+    },
+    "types": {
+      "all": "All types",
+      "apartment": "Apartment",
+      "villa": "Villa",
+      "office": "Office",
+      "land": "Land"
+    },
+    "cities": {
+      "amman": "Amman",
+      "aqaba": "Aqaba",
+      "irbid": "Irbid"
+    },
+    "furnished": {
+      "any": "Any",
+      "yes": "Furnished",
+      "no": "Unfurnished",
+      "na": "N/A"
+    },
+    "perMonth": "/ month",
+    "perSqm": "JOD / m²",
+    "sqmUnit": "m²",
+    "bedsShort": "{count} beds",
+    "bathsShort": "{count} baths",
+    "floorLabel": "Floor",
+    "groundFloor": "Ground",
+    "floorNumber": "Floor {floor}",
+    "save": "Save property",
+    "saved": "Saved",
+    "viewDetails": "View property",
+    "locateOnMap": "Locate on map",
+    "featuredBadge": "Featured"
+  },
+  "filters": {
+    "title": "Filter properties",
+    "openFilters": "Filters",
+    "activeCount": "{count} active",
+    "applyFilters": "Show {count} results",
+    "reset": "Reset all",
+    "purpose": "Purpose",
+    "type": "Property type",
+    "neighborhood": "Neighborhood",
+    "allNeighborhoods": "All neighborhoods",
+    "priceRange": "Price range (JOD)",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "bedrooms": "Bedrooms",
+    "anyBeds": "Any",
+    "bedsPlus": "4+",
+    "areaRange": "Area (m²)",
+    "minArea": "Min area",
+    "maxArea": "Max area",
+    "furnished": "Furnishing",
+    "searchKeyword": "Search title or reference...",
+    "sortLabel": "Sort by",
+    "sortOptions": {
+      "featured": "Featured first",
+      "price-asc": "Price: Low to High",
+      "price-desc": "Price: High to Low",
+      "area-desc": "Largest area first",
+      "newest": "Newest added"
+    },
+    "resultsCount": "{count, plural, zero {No matching listings} one {1 property found} other {# properties found}}",
+    "shareSearch": "Share search",
+    "linkCopied": "Search URL copied",
+    "viewMode": {
+      "list": "List",
+      "map": "Map"
+    },
+    "emptyTitle": "No properties match your current filters",
+    "emptySubtitle": "Try broadening your JOD price or area bounds, or clear individual active filters below.",
+    "clearOneFilter": "Remove {filter}"
+  },
+  "map": {
+    "loading": "Loading interactive map...",
+    "unavailable": "External map tiles are currently unreachable. You can continue browsing all listings from the list view.",
+    "openDetail": "Open dossier",
+    "closePreview": "Close preview",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetView": "Reset framing",
+    "attribution": "Map data © OpenStreetMap via OpenFreeMap"
+  },
+  "detail": {
+    "breadcrumbsHome": "Home",
+    "breadcrumbsListings": "Listings",
+    "refLabel": "Reference",
+    "copyLink": "Copy link",
+    "copied": "Copied",
+    "galleryCount": "{current} / {total}",
+    "openGallery": "Expand image",
+    "closeGallery": "Close gallery",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "specsTitle": "Key specifications",
+    "descriptionTitle": "Architectural overview",
+    "featuresTitle": "Features & building systems",
+    "locationTitle": "Neighborhood map placement",
+    "locationNote": "Marker indicates approximate neighborhood placement to protect owner privacy.",
+    "similarTitle": "Similar properties",
+    "yearBuilt": "Year built",
+    "cityLabel": "City",
+    "areaLabel": "Built / plot area",
+    "bedroomsLabel": "Bedrooms",
+    "bathroomsLabel": "Bathrooms",
+    "furnishedLabel": "Furnishing",
+    "purposeLabel": "Listing type",
+    "typeLabel": "Asset class",
+    "whatsappCta": "Inquire via WhatsApp",
+    "contactPageCta": "Request a viewing",
+    "whatsappTemplate": "Hello Al-Safh team, I would like to inquire about: {title} (Ref: {ref}) listed at {price}. Link: {url}"
+  },
+  "calculator": {
+    "title": "JOD Mortgage Estimator",
+    "rentTabMortgage": "Reference purchase mortgage calculator",
+    "rentSummaryTitle": "Estimated annual lease breakdown",
+    "annualRent": "Annual lease total",
+    "securityDeposit": "Suggested refundable deposit (1 month)",
+    "monthlyRent": "Monthly rent",
+    "estimateNotice": "Estimate only — not a bank offer or credit commitment. Actual financing terms depend on Jordanian lender underwriting.",
+    "propertyPrice": "Property value",
+    "downPayment": "Down payment",
+    "interestRate": "Annual rate (%)",
+    "loanTerm": "Loan term (years)",
+    "yearsUnit": "{years} yrs",
+    "estimatedMonthly": "Estimated monthly payment",
+    "loanAmount": "Loan principal",
+    "totalInterest": "Estimated total interest",
+    "totalRepayment": "Estimated total repayment"
+  },
+  "saved": {
+    "title": "Saved listings",
+    "subtitle": "Shortlisted properties are saved locally in this browser for quick comparison or one-tap WhatsApp sharing.",
+    "count": "{count, plural, zero {No saved properties} one {1 saved property} other {# saved properties}}",
+    "clearAll": "Clear shortlist",
+    "sendShortlistWhatsapp": "Send shortlist on WhatsApp",
+    "shortlistTemplate": "Hello Al-Safh team, I would like details on these shortlisted properties:\n{items}",
+    "emptyTitle": "Your shortlist is empty",
+    "emptySubtitle": "Tap the save icon on any apartment, villa, office, or plot to compare JOD pricing and specifications here.",
+    "browseSale": "Browse properties for sale",
+    "browseRent": "Browse rentals"
+  },
+  "contact": {
+    "title": "Contact Al-Safh Advisory",
+    "subtitle": "WhatsApp is our primary channel for immediate viewing coordination, or test the local demo request form below.",
+    "prefilledBadge": "Inquiring about property",
+    "clearListingRef": "Detach property",
+    "whatsappDirectTitle": "Direct WhatsApp inquiry",
+    "whatsappDirectSubtitle": "Opens with a pre-filled message containing the property title and direct link.",
+    "whatsappMessagePreview": "WhatsApp message preview",
+    "whatsappButton": "Open WhatsApp chat",
+    "whatsappGenericTemplate": "Hello Al-Safh team, I would like to inquire about available properties in Amman.",
+    "formTitle": "Viewing request form (Demo Mode)",
+    "formDemoNotice": "Demo mode: validation runs locally in your browser and no personal information is sent to any server.",
+    "nameLabel": "Full name",
+    "namePlaceholder": "e.g. Rami Al-Khasawneh",
+    "phoneLabel": "Phone number (+962)",
+    "phonePlaceholder": "+962 79 000 0000",
+    "purposeLabel": "Inquiry type",
+    "purposeOptions": {
+      "viewing": "Private site viewing",
+      "valuation": "Advisory & valuation",
+      "corporate": "Corporate office leasing"
+    },
+    "messageLabel": "Message",
+    "messagePlaceholder": "Preferred viewing dates or specific criteria...",
+    "messagePrefilled": "I would like to schedule a viewing or receive additional details for: {title} ({ref}) — {url}",
+    "submitButton": "Submit demo request",
+    "validationError": "Please enter your name, a valid phone number, and a brief message.",
+    "successTitle": "Demo request recorded locally",
+    "successBody": "In production, an Abdoun advisor would confirm your viewing time. You can also continue directly via WhatsApp.",
+    "sendAnother": "Submit another inquiry",
+    "officeHoursTitle": "Office hours",
+    "officeHours": "Sat – Thu: 9:30 AM – 6:30 PM",
+    "officeLocationTitle": "Main office",
+    "callDirectly": "Call office directly"
+  },
+  "footer": {
+    "aboutTitle": "About Al-Safh",
+    "aboutBody": "A fictional Amman real estate brokerage demonstration built around crisp architectural specs, synchronized map exploration, and transparent JOD metrics.",
+    "exploreTitle": "Explore",
+    "corridorsTitle": "Key corridors",
+    "contactTitle": "Contact",
+    "copyright": "© {year} Al-Safh Realty — Portfolio demonstration for Jordan.",
+    "dataCredit": "Maps powered by MapLibre GL JS & OpenFreeMap (© OpenStreetMap)."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The requested property dossier or route is unavailable.",
+    "backHome": "Back to home",
+    "browseListings": "Browse listings"
+  }
+}

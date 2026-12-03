@@ -1,0 +1,173 @@
+'use client';
+
+import { useState } from 'react';
+import { Bookmark, Menu, X } from 'lucide-react';
+import { useTranslations } from 'next-intl';
+import { Link, usePathname } from '@/i18n/navigation';
+import { useSavedListings } from '@/lib/storage/saved-listings';
+import { cn } from '@/lib/utils';
+import {
+  Dialog,
+  DialogClose,
+  DialogDescription,
+  DialogTitle,
+  DialogTrigger,
+  SideDrawerContent,
+} from '@/components/ui/dialog';
+import { LanguageSwitcher } from './LanguageSwitcher';
+
+function BrandMark() {
+  return (
+    <svg viewBox="0 0 28 28" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+      <rect x="2" y="18" width="24" height="7" rx="1" fill="#171A1D" />
+      <rect x="6" y="10" width="16" height="6" rx="1" fill="#525C63" />
+      <rect x="10" y="3" width="12" height="5" rx="1" fill="#0E5A5A" />
+    </svg>
+  );
+}
+
+export function Header() {
+  const t = useTranslations('nav');
+  const tBrand = useTranslations('brand');
+  const pathname = usePathname();
+  const { count } = useSavedListings();
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const navLinks = [
+    { href: '/', label: t('home'), active: pathname === '/' },
+    {
+      href: '/listings',
+      label: t('listings'),
+      active: pathname.startsWith('/listings'),
+    },
+    {
+      href: '/saved',
+      label: t('saved'),
+      active: pathname.startsWith('/saved'),
+      badge: count,
+    },
+    {
+      href: '/contact',
+      label: t('contact'),
+      active: pathname.startsWith('/contact'),
+    },
+  ];
+
+  return (
+    <header className="glass-surface pt-safe sticky top-0 z-40 border-b border-[var(--border-rule)]">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+        <Link
+          href="/"
+          className="smooth-interactive inline-flex min-h-[44px] items-center gap-2.5 rounded-[6px] px-1 py-1 text-[var(--text-primary)] hover:opacity-85"
+        >
+          <BrandMark />
+          <span className="flex flex-col leading-tight">
+            <span className="text-base font-bold tracking-tight text-[var(--text-primary)]">
+              {tBrand('name')}
+            </span>
+            <span className="text-[11px] font-medium text-[var(--text-secondary)]">
+              {tBrand('city')}
+            </span>
+          </span>
+        </Link>
+
+        <nav aria-label={t('home')} className="hidden items-center gap-1 md:flex">
+          {navLinks.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-current={item.active ? 'page' : undefined}
+              className={cn(
+                'smooth-interactive inline-flex min-h-[44px] items-center gap-2 rounded-[6px] px-3.5 py-2 text-sm font-medium',
+                item.active
+                  ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                  : 'text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
+              )}
+            >
+              {item.href === '/saved' ? (
+                <Bookmark className="h-4 w-4 shrink-0" aria-hidden="true" />
+              ) : null}
+              <span>{item.label}</span>
+              {typeof item.badge === 'number' && item.badge > 0 ? (
+                <span
+                  aria-label={t('savedCountLabel', { count: item.badge })}
+                  className="inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-[var(--accent-primary)] px-1.5 text-[11px] font-semibold text-white tabular-nums"
+                >
+                  {item.badge}
+                </span>
+              ) : null}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2">
+          <LanguageSwitcher />
+
+          <Dialog open={menuOpen} onOpenChange={setMenuOpen}>
+            <DialogTrigger asChild>
+              <button
+                type="button"
+                aria-label={t('openMenu')}
+                className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-muted)] md:hidden"
+              >
+                <Menu className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </DialogTrigger>
+            <SideDrawerContent>
+              <div className="flex items-center justify-between border-b border-[var(--border-rule)] pb-4">
+                <DialogTitle className="flex items-center gap-2.5 text-base font-bold text-[var(--text-primary)]">
+                  <BrandMark />
+                  <span>{tBrand('name')}</span>
+                </DialogTitle>
+                <DialogClose asChild>
+                  <button
+                    type="button"
+                    aria-label={t('closeMenu')}
+                    className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]"
+                  >
+                    <X className="h-5 w-5" aria-hidden="true" />
+                  </button>
+                </DialogClose>
+              </div>
+              <DialogDescription className="sr-only">{tBrand('tagline')}</DialogDescription>
+
+              <nav aria-label={t('home')} className="mt-5 flex flex-col gap-1.5">
+                {navLinks.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMenuOpen(false)}
+                    aria-current={item.active ? 'page' : undefined}
+                    className={cn(
+                      'smooth-interactive flex min-h-[48px] items-center justify-between rounded-[6px] px-4 py-3 text-base font-medium',
+                      item.active
+                        ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                        : 'text-[var(--text-primary)] hover:bg-[var(--bg-muted)]',
+                    )}
+                  >
+                    <span>{item.label}</span>
+                    {typeof item.badge === 'number' && item.badge > 0 ? (
+                      <span className="inline-flex h-6 min-w-[24px] items-center justify-center rounded-full bg-[var(--accent-primary)] px-2 text-xs font-semibold text-white tabular-nums">
+                        {item.badge}
+                      </span>
+                    ) : null}
+                  </Link>
+                ))}
+              </nav>
+
+              <div className="mt-auto border-t border-[var(--border-rule)] pt-4">
+                <p className="text-xs text-[var(--text-secondary)]">{tBrand('address')}</p>
+                <a
+                  href="tel:+962790000140"
+                  className="mt-2 inline-flex min-h-[44px] items-center text-sm font-medium text-[var(--accent-primary)]"
+                >
+                  <bdi dir="ltr">{tBrand('phoneDisplay')}</bdi>
+                </a>
+              </div>
+            </SideDrawerContent>
+          </Dialog>
+        </div>
+      </div>
+    </header>
+  );
+}
