@@ -77,10 +77,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7">
-              <h1 className="animate-editorial text-3xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl lg:text-[2.75rem] lg:leading-[1.18]">
+              <h1 className="animate-hero-glide text-3xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl lg:text-[2.75rem] lg:leading-[1.18]">
                 {t('heroTitle')}
               </h1>
-              <p className="animate-editorial mt-4 max-w-2xl text-base text-[var(--text-secondary)] sm:text-lg">
+              <p className="animate-hero-glide mt-4 max-w-2xl text-base text-[var(--text-secondary)] sm:text-lg">
                 {t('heroSubtitle')}
               </p>
 

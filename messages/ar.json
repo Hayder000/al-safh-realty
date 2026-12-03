@@ -162,7 +162,9 @@
     "zoomIn": "تكبير",
     "zoomOut": "تصغير",
     "resetView": "إعادة ضبط الإطار",
-    "attribution": "بيانات الخريطة © OpenStreetMap عبر OpenFreeMap"
+    "attribution": "بيانات الخريطة © OpenStreetMap عبر OpenFreeMap",
+    "legendSale": "الأخضر: للبيع (السعر الكلي د.أ)",
+    "legendRent": "البرونزي: للإيجار (الإيجار الشهري د.أ)"
   },
   "detail": {
     "breadcrumbsHome": "الرئيسية",

@@ -10,7 +10,7 @@ import { NEIGHBORHOOD_MAP } from '@/data/neighborhoods';
 import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
 import { formatJod, formatNumber } from '@/lib/format';
-import { getLocalizedText, type Listing } from '@/lib/listings/types';
+import { getLocalizedText, type Listing, type PropertyPurpose } from '@/lib/listings/types';
 import { cn } from '@/lib/utils';
 
 const OPENFREEMAP_POSITRON = 'https://tiles.openfreemap.org/styles/positron';
@@ -53,7 +53,19 @@ export default function ListingsMap({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const listingsRef = useRef<Listing[]>(listings);
-  const markersRef = useRef<Map<string, { marker: Marker; button: HTMLButtonElement }>>(new Map());
+  const onSelectRef = useRef(onSelectListing);
+  const onHoverRef = useRef(onHoverListing);
+  const markersRef = useRef<
+    Map<
+      string,
+      {
+        marker: Marker;
+        wrapper: HTMLDivElement;
+        button: HTMLButtonElement;
+        purpose: PropertyPurpose;
+      }
+    >
+  >(new Map());
 
   const [mapReady, setMapReady] = useState(false);
   const [tileNotice, setTileNotice] = useState(false);
@@ -63,6 +75,14 @@ export default function ListingsMap({
   useEffect(() => {
     listingsRef.current = listings;
   }, [listings]);
+
+  useEffect(() => {
+    onSelectRef.current = onSelectListing;
+  }, [onSelectListing]);
+
+  useEffect(() => {
+    onHoverRef.current = onHoverListing;
+  }, [onHoverListing]);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -150,35 +170,51 @@ export default function ListingsMap({
     markersRef.current.clear();
 
     for (const listing of listings) {
+      // Keep MapLibre's positioned marker root untouched; animate only the inner button.
+      const wrapper = document.createElement('div');
+      wrapper.className = 'flex items-center justify-center';
+
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.dataset.listingId = listing.id;
+      btn.dataset.purpose = listing.purpose;
       btn.dataset.testid = `map-marker-${listing.id}`;
       btn.setAttribute(
         'aria-label',
-        `${getLocalizedText(listing.title, locale)} - ${formatJod(listing.priceJod, locale)}`,
+        `${tProp(`purposes.${listing.purpose}`)}: ${getLocalizedText(listing.title, locale)} - ${formatJod(listing.priceJod, locale)}`,
       );
+      const isRent = listing.purpose === 'rent';
       btn.className =
-        'tabular-nums smooth-interactive inline-flex min-h-[34px] items-center justify-center rounded-full border border-[#0b4747]/20 bg-white px-2.5 py-1 text-xs font-bold text-[#171a1d] shadow-md transition-transform duration-300 ease-out hover:scale-105 cursor-pointer';
+        'tabular-nums inline-flex min-h-[34px] cursor-pointer items-center justify-center rounded-full border-2 border-white px-2.5 py-1 text-xs font-bold text-white shadow-md hover:scale-[1.06]';
+      btn.style.backgroundColor = isRent ? '#8f4c0c' : '#0e5a5a';
+      btn.style.transition =
+        'transform 520ms cubic-bezier(0.16, 1, 0.3, 1), background-color 420ms cubic-bezier(0.16, 1, 0.3, 1), color 420ms cubic-bezier(0.16, 1, 0.3, 1), border-color 420ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 520ms cubic-bezier(0.16, 1, 0.3, 1)';
       btn.textContent = formatCompactMarkerPrice(listing.priceJod);
 
       btn.addEventListener('click', (event) => {
         event.stopPropagation();
-        onSelectListing(listing.id);
+        onSelectRef.current(listing.id);
         map.easeTo({
           center: [listing.coordinates.lng, listing.coordinates.lat],
-          duration: 500,
+          duration: 850,
         });
       });
 
-      btn.addEventListener('mouseenter', () => onHoverListing(listing.id));
-      btn.addEventListener('mouseleave', () => onHoverListing(null));
+      btn.addEventListener('mouseenter', () => onHoverRef.current(listing.id));
+      btn.addEventListener('mouseleave', () => onHoverRef.current(null));
 
-      const marker = new Marker({ element: btn, anchor: 'center' })
+      wrapper.appendChild(btn);
+
+      const marker = new Marker({ element: wrapper, anchor: 'center' })
         .setLngLat([listing.coordinates.lng, listing.coordinates.lat])
         .addTo(map);
 
-      markersRef.current.set(listing.id, { marker, button: btn });
+      markersRef.current.set(listing.id, {
+        marker,
+        wrapper,
+        button: btn,
+        purpose: listing.purpose,
+      });
     }
 
     if (listings.length > 0) {
@@ -186,38 +222,44 @@ export default function ListingsMap({
         map.easeTo({
           center: [listings[0].coordinates.lng, listings[0].coordinates.lat],
           zoom: 13.5,
-          duration: 550,
+          duration: 900,
         });
       } else {
         const bounds = new LngLatBounds();
         for (const item of listings) {
           bounds.extend([item.coordinates.lng, item.coordinates.lat]);
         }
-        map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 600 });
+        map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 900 });
       }
     }
-  }, [listings, locale, onHoverListing, onSelectListing]);
+  }, [listings, locale, tProp]);
 
   useEffect(() => {
-    markersRef.current.forEach(({ button, marker }, id) => {
+    markersRef.current.forEach(({ wrapper, button, purpose }, id) => {
       const isSelected = selectedId === id;
       const isHighlighted = highlightedId === id;
       const active = isSelected || isHighlighted;
+      const isRent = purpose === 'rent';
 
-      button.style.backgroundColor = active ? '#0e5a5a' : '#ffffff';
-      button.style.color = active ? '#ffffff' : '#171a1d';
-      button.style.borderColor = active ? '#0e5a5a' : 'rgba(23, 26, 29, 0.22)';
+      button.style.backgroundColor = isRent
+        ? active
+          ? '#703b09'
+          : '#8f4c0c'
+        : active
+          ? '#094444'
+          : '#0e5a5a';
+      button.style.color = '#ffffff';
+      button.style.borderColor = '#ffffff';
       button.style.transform = isSelected
-        ? 'scale(1.16)'
+        ? 'scale(1.14)'
         : isHighlighted
-          ? 'scale(1.1)'
+          ? 'scale(1.08)'
           : 'scale(1)';
       button.style.boxShadow = active
-        ? '0 0 0 5px rgba(14, 90, 90, 0.22), 0 8px 20px rgba(23, 26, 29, 0.22)'
-        : '0 2px 8px rgba(23, 26, 29, 0.16)';
+        ? '0 0 0 2.5px #171a1d, 0 10px 24px rgba(23, 26, 29, 0.28)'
+        : '0 2px 8px rgba(23, 26, 29, 0.2)';
 
-      const el = marker.getElement();
-      el.style.zIndex = active ? '25' : '1';
+      wrapper.style.zIndex = active ? '25' : isRent ? '2' : '1';
     });
   }, [highlightedId, selectedId]);
 
@@ -229,7 +271,7 @@ export default function ListingsMap({
     map.flyTo({
       center: [target.coordinates.lng, target.coordinates.lat],
       zoom: Math.max(map.getZoom(), 13.4),
-      duration: 650,
+      duration: 1050,
       essential: true,
     });
   }, [focusTrigger, listings]);
@@ -241,7 +283,7 @@ export default function ListingsMap({
     for (const item of listings) {
       bounds.extend([item.coordinates.lng, item.coordinates.lat]);
     }
-    map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 550 });
+    map.fitBounds(bounds, { padding: 64, maxZoom: 14, duration: 850 });
   };
 
   return (
@@ -269,7 +311,7 @@ export default function ListingsMap({
       <div className="absolute end-3 top-3 z-20 flex flex-col gap-1.5">
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomIn({ duration: 280 })}
+          onClick={() => mapRef.current?.zoomIn({ duration: 580 })}
           aria-label={tMap('zoomIn')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >
@@ -277,7 +319,7 @@ export default function ListingsMap({
         </button>
         <button
           type="button"
-          onClick={() => mapRef.current?.zoomOut({ duration: 280 })}
+          onClick={() => mapRef.current?.zoomOut({ duration: 580 })}
           aria-label={tMap('zoomOut')}
           className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/95 text-[var(--text-primary)] shadow-sm hover:bg-[var(--bg-muted)]"
         >
@@ -318,7 +360,14 @@ export default function ListingsMap({
                 <p className="text-[11px] font-medium text-[var(--text-secondary)]">
                   {getLocalizedText(NEIGHBORHOOD_MAP[selectedListing.neighborhood].name, locale)}
                 </p>
-                <p className="text-base font-bold text-[var(--accent-primary)] tabular-nums">
+                <p
+                  className={cn(
+                    'text-base font-bold tabular-nums',
+                    selectedListing.purpose === 'rent'
+                      ? 'text-[var(--accent-rent)]'
+                      : 'text-[var(--accent-primary)]',
+                  )}
+                >
                   {formatJod(selectedListing.priceJod, locale)}
                   {selectedListing.purpose === 'rent' ? (
                     <span className="ms-1 text-[11px] font-normal text-[var(--text-secondary)]">

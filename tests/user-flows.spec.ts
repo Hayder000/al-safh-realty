@@ -68,8 +68,69 @@ test.describe('Al-Safh Realty core user flows', () => {
     const mapCanvas = page.getByTestId('listings-map-canvas');
     await expect(mapCanvas).toHaveAttribute('dir', 'ltr');
 
+    const legend = page.getByTestId('map-legend');
+    await expect(legend).toBeVisible();
+    await expect(legend).toContainText('للبيع');
+    await expect(legend).toContainText('للإيجار');
+
     const marker = page.getByTestId('map-marker-lst-01');
+    const secondMarker = page.getByTestId('map-marker-lst-02');
     await expect(marker).toBeVisible();
+    await expect(secondMarker).toBeVisible();
+    await expect(marker).toHaveAttribute('data-purpose', 'sale');
+    await expect(secondMarker).toHaveAttribute('data-purpose', 'rent');
+
+    const saleBg = await marker.evaluate((el) => getComputedStyle(el).backgroundColor);
+    const rentBg = await secondMarker.evaluate((el) => getComputedStyle(el).backgroundColor);
+    expect(saleBg).not.toEqual(rentBg);
+
+    if (!isMobile) {
+      // Wait for initial fitBounds ease to settle before sampling marker positions relative to canvas.
+      await page.waitForTimeout(1050);
+      const canvasBefore = await mapCanvas.boundingBox();
+      const firstBefore = await marker.boundingBox();
+      const secondBefore = await secondMarker.boundingBox();
+      expect(canvasBefore).not.toBeNull();
+      expect(firstBefore).not.toBeNull();
+      expect(secondBefore).not.toBeNull();
+
+      const relBefore1 = {
+        x: (firstBefore?.x ?? 0) - (canvasBefore?.x ?? 0),
+        y: (firstBefore?.y ?? 0) - (canvasBefore?.y ?? 0),
+      };
+      const relBefore2 = {
+        x: (secondBefore?.x ?? 0) - (canvasBefore?.x ?? 0),
+        y: (secondBefore?.y ?? 0) - (canvasBefore?.y ?? 0),
+      };
+      expect(relBefore1.x + relBefore1.y).toBeGreaterThan(20);
+      expect(relBefore2.x + relBefore2.y).toBeGreaterThan(20);
+
+      await page.getByTestId('listing-card-lst-01').hover();
+      await page.waitForTimeout(450);
+
+      const canvasAfter = await mapCanvas.boundingBox();
+      const firstAfter = await marker.boundingBox();
+      const secondAfter = await secondMarker.boundingBox();
+      expect(canvasAfter).not.toBeNull();
+      expect(firstAfter).not.toBeNull();
+      expect(secondAfter).not.toBeNull();
+
+      const relAfter1 = {
+        x: (firstAfter?.x ?? 0) - (canvasAfter?.x ?? 0),
+        y: (firstAfter?.y ?? 0) - (canvasAfter?.y ?? 0),
+      };
+      const relAfter2 = {
+        x: (secondAfter?.x ?? 0) - (canvasAfter?.x ?? 0),
+        y: (secondAfter?.y ?? 0) - (canvasAfter?.y ?? 0),
+      };
+
+      // Marker geographic positions inside the map canvas must never reset to (0,0) on card hover.
+      expect(Math.abs(relAfter2.x - relBefore2.x)).toBeLessThan(8);
+      expect(Math.abs(relAfter2.y - relBefore2.y)).toBeLessThan(8);
+      expect(Math.abs(relAfter1.x - relBefore1.x)).toBeLessThan(8);
+      expect(Math.abs(relAfter1.y - relBefore1.y)).toBeLessThan(8);
+    }
+
     await marker.click();
 
     const preview = page.getByTestId('map-preview-card');
@@ -119,5 +180,15 @@ test.describe('Al-Safh Realty core user flows', () => {
     await page.locator('#contact-phone').fill('+962700000000');
     await page.getByRole('button', { name: 'Submit demo request' }).click();
     await expect(page.getByTestId('contact-form-success')).toBeVisible();
+  });
+
+  test('rented listings omit loan and mortgage estimator UI', async ({ page }) => {
+    await page.goto('/en/listings/abdoun-furnished-diplomatic-duplex/');
+    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.getByTestId('mortgage-calculator')).toHaveCount(0);
+
+    await page.goto('/ar/listings/abdoun-furnished-diplomatic-duplex/');
+    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.getByTestId('mortgage-calculator')).toHaveCount(0);
   });
 });

@@ -35,8 +35,8 @@ A bilingual Arabic-first (RTL) and English (LTR) static real estate portal for a
 - **Bilingual Arabic & English (`ar` default RTL / `en` LTR):** Static internationalization via `next-intl` with `IBM Plex Sans Arabic` and `Plus Jakarta Sans`, logical CSS spacing (`ps-*`, `pe-*`, `ms-*`, `me-*`), clean route & query preservation across language switching, and unmirrored (`dir="ltr"`) map canvases.
 - **30 Typed Properties Across Jordan:** Fictional apartments, villas, offices, and land plots across **Abdoun**, **Sweifieh**, **Dabouq**, **Khalda**, **Jabal Amman**, **Shmeisani**, **Tla' Al Ali**, **Um Uthaina**, **Tala Bay (Aqaba)**, and **University Street (Irbid)** behind a typed repository layer (`src/lib/listings/repository.ts`).
 - **Shareable URL-Synchronized Search & Filtering:** Purpose (`sale` / `rent`), property type, neighborhood, min/max price in JOD, min/max area in `m²`, bedrooms, furnished state, keyword/reference search, and sort order persist cleanly in URL query parameters with empty-state recovery and one-click share links.
-- **Synchronized Split Map & Mobile Drawer:** Powered by **MapLibre GL JS** and **OpenFreeMap** (`positron` vector style — zero API key required). Hovering or focusing cards highlights the corresponding pin, clicking a pin opens a synchronized preview card, and mobile screens use a List/Map switcher with a bottom filter sheet (`overscroll-behavior: contain` and `safe-area-inset-*` support).
-- **Static Listing Detail Pages (`74` exported routes):** Pre-rendered HTML pages via `generateStaticParams` with a multi-photo lightbox, property specification table, viewport-lazy map (`IntersectionObserver`), interactive JOD mortgage estimator with clear estimate-only disclosure, similar properties, and `localStorage` shortlist saving (`al_safh_saved_v1`).
+- **Synchronized Split Map & Mobile Drawer:** Powered by **MapLibre GL JS** and **OpenFreeMap** (`positron` vector style — zero API key required) with color-coded price markers (**Teal** for sale, **Bronze** for rent) and a concise legend directly above the map. Hovering or focusing cards highlights the corresponding pin, clicking a pin opens a synchronized preview card, and mobile screens use a List/Map switcher with a bottom filter sheet (`overscroll-behavior: contain` and `safe-area-inset-*` support).
+- **Static Listing Detail Pages (`74` exported routes):** Pre-rendered HTML pages via `generateStaticParams` with a multi-photo lightbox, property specification table, viewport-lazy map (`IntersectionObserver`), interactive JOD mortgage estimator for sale properties with clear estimate-only disclosure, similar properties, and `localStorage` shortlist saving (`al_safh_saved_v1`).
 - **WhatsApp-First Contact Flow:** Pre-fills WhatsApp (`https://wa.me/962700000000`) and contact inquiries with the selected property title, reference code, and canonical URL using an unassigned `070` demonstration number so no real mobile subscriber is contacted.
 
 ---
@@ -92,7 +92,7 @@ Mobile Lighthouse audits against the static production export (`pnpm build && pn
 | -------------------------------- | ----------- | ------------- | -------------- | ------- |
 | `/ar/` (Home AR)                 | **100**     | **100**       | **100**        | **100** |
 | `/en/` (Home EN)                 | **100**     | **100**       | **100**        | **100** |
-| `/ar/saved/` (Saved Shortlist)   | **98**      | **100**       | **100**        | **100** |
+| `/ar/saved/` (Saved Shortlist)   | **99**      | **100**       | **100**        | **100** |
 | `/ar/contact/` (Contact)         | **99**      | **100**       | **100**        | **100** |
 | `/ar/listings/[slug]/` (Detail)  | **85**      | **100**       | **100**        | **100** |
 | `/ar/listings/` (Explorer + Map) | **55**      | **100**       | **100**        | **100** |

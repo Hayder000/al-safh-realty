@@ -47,6 +47,7 @@ export function ListingsExplorer() {
 
   const t = useTranslations('filters');
   const tProp = useTranslations('property');
+  const tMap = useTranslations('map');
 
   const filters = useMemo(() => parseFiltersFromSearchParams(searchParams), [searchParams]);
   const results = useMemo(() => filterAndSortListings(filters), [filters]);
@@ -368,15 +369,37 @@ export function ListingsExplorer() {
         </div>
 
         <div className={cn('lg:col-span-5', mobileView === 'map' ? 'block' : 'hidden lg:block')}>
-          <div className="h-[62svh] min-h-[360px] lg:sticky lg:top-20 lg:h-[calc(100svh-6.5rem)]">
-            <ListingsMap
-              listings={results}
-              highlightedId={highlightedId}
-              selectedId={effectiveSelectedId}
-              focusTrigger={focusTrigger}
-              onSelectListing={setSelectedId}
-              onHoverListing={setHighlightedId}
-            />
+          <div className="flex flex-col gap-2.5 lg:sticky lg:top-20 lg:h-[calc(100svh-6.5rem)]">
+            <div
+              data-testid="map-legend"
+              className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-medium text-[var(--text-secondary)]"
+            >
+              <span className="inline-flex items-center gap-2">
+                <span
+                  className="inline-block h-3 w-5 rounded-full border border-white bg-[var(--accent-primary)] shadow-xs"
+                  aria-hidden="true"
+                />
+                <span>{tMap('legendSale')}</span>
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span
+                  className="inline-block h-3 w-5 rounded-full border border-white bg-[var(--accent-rent)] shadow-xs"
+                  aria-hidden="true"
+                />
+                <span>{tMap('legendRent')}</span>
+              </span>
+            </div>
+
+            <div className="h-[58svh] min-h-[360px] shrink-0 lg:h-auto lg:min-h-0 lg:flex-1">
+              <ListingsMap
+                listings={results}
+                highlightedId={highlightedId}
+                selectedId={effectiveSelectedId}
+                focusTrigger={focusTrigger}
+                onSelectListing={setSelectedId}
+                onHoverListing={setHighlightedId}
+              />
+            </div>
           </div>
         </div>
       </div>

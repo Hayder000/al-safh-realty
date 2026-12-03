@@ -85,7 +85,7 @@ export function ListingCard({
               variant={listing.purpose === 'sale' ? 'solid' : 'neutral'}
               className={
                 listing.purpose === 'rent'
-                  ? 'border-transparent bg-[var(--text-primary)] text-white'
+                  ? 'border-transparent bg-[var(--accent-rent)] text-white'
                   : undefined
               }
             >

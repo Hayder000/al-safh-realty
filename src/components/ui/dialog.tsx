@@ -80,7 +80,7 @@ export function SideDrawerContent({
       <DialogOverlay />
       <DialogPrimitive.Content
         className={cn(
-          'animate-soft-fade pb-safe pt-safe fixed inset-y-0 end-0 z-50 flex w-[min(86vw,340px)] flex-col overflow-y-auto overscroll-contain border-s border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-2xl',
+          'animate-side-drawer pb-safe pt-safe fixed inset-y-0 end-0 z-50 flex w-[min(86vw,340px)] flex-col overflow-y-auto overscroll-contain border-s border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-2xl',
           className,
         )}
         {...props}

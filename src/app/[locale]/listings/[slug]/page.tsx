@@ -220,7 +220,7 @@ export default async function ListingDetailPage({
                 variant={listing.purpose === 'sale' ? 'solid' : 'neutral'}
                 className={
                   listing.purpose === 'rent'
-                    ? 'border-transparent bg-[var(--text-primary)] text-white'
+                    ? 'border-transparent bg-[var(--accent-rent)] text-white'
                     : undefined
                 }
               >
@@ -322,7 +322,7 @@ export default async function ListingDetailPage({
             />
           </section>
 
-          <MortgageCalculator priceJod={listing.priceJod} purpose={listing.purpose} />
+          {listing.purpose === 'sale' ? <MortgageCalculator priceJod={listing.priceJod} /> : null}
         </div>
 
         <aside className="lg:col-span-4">

@@ -162,7 +162,9 @@
     "zoomIn": "Zoom in",
     "zoomOut": "Zoom out",
     "resetView": "Reset framing",
-    "attribution": "Map data © OpenStreetMap via OpenFreeMap"
+    "attribution": "Map data © OpenStreetMap via OpenFreeMap",
+    "legendSale": "Teal: For Sale (total JOD)",
+    "legendRent": "Bronze: For Rent (monthly JOD)"
   },
   "detail": {
     "breadcrumbsHome": "Home",
