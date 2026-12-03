@@ -1,0 +1,1819 @@
+[
+  {
+    "id": "lst-01",
+    "refCode": "SF-AMM-01",
+    "slug": "abdoun-stone-terrace-apartment",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "abdoun",
+    "title": {
+      "ar": "شقة حجرية بتراس غربي في عبدون",
+      "en": "Limestone Terrace Apartment in Abdoun"
+    },
+    "summary": {
+      "ar": "شقة مشمسة بمساحة 245 م² مع تراس خاص وتشطيبات حجرية هادئة.",
+      "en": "Sunlit 245 m² residence with a wrap-around stone terrace and quiet street access."
+    },
+    "description": {
+      "ar": "تقع هذه الشقة في الطابق الثاني ضمن مبنى حديث مكسو بالحجر الأردني الأبيض على شارع سكني هادئ في عبدون. تضم صالة استقبال مفتوحة بإطلالة غربية، ومطبخاً عملياً بجزيرة وسطية، وثلاث غرف نوم إحداها ماستر، إلى جانب تدفئة أرضية وتكييف مركزي وموقفين مخصصين تحت المبنى.",
+      "en": "Set on the second floor of a low-density white limestone building on a quiet residential street in Abdoun, this residence pairs a west-facing reception hall with an expansive private terrace. Specifications include honed stone flooring, a contemporary island kitchen, underfloor heating, concealed VRV air conditioning, and two underground parking bays."
+    },
+    "priceJod": 345000,
+    "areaSqm": 245,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "floor": 2,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": true,
+    "createdAt": "2026-11-18",
+    "coordinates": { "lat": 31.9434, "lng": 35.8872 },
+    "features": [
+      { "ar": "تدفئة أرضية غازية", "en": "Hydronic underfloor heating" },
+      { "ar": "تكييف مركزي موفّر للطاقة", "en": "Concealed VRV climate system" },
+      { "ar": "موقفان خاصان وغرفة خادمة", "en": "Two covered parking bays & staff room" },
+      { "ar": "أباجورات كهربائية وزجاج مزدوج", "en": "Motorized shutters & double glazing" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-abdoun-exterior.webp",
+        "alt": {
+          "ar": "واجهة مبنى سكني من الحجر الأبيض في عبدون مع شرفات واسعة",
+          "en": "White limestone apartment facade in Abdoun with cantilevered terraces"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة معيشة واسعة بأرضيات حجرية ونوافذ بانورامية",
+          "en": "Bright minimalist living room with honed limestone floors"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ حديث بخزائن داكنة وجزيرة حجرية",
+          "en": "Contemporary kitchen with dark timber cabinetry and stone island"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-02",
+    "refCode": "SF-AMM-02",
+    "slug": "abdoun-furnished-diplomatic-duplex",
+    "purpose": "rent",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "abdoun",
+    "title": {
+      "ar": "دوبلكس مفروش بالكامل قرب الحي الدبلوماسي في عبدون",
+      "en": "Furnished Diplomatic Duplex in Abdoun"
+    },
+    "summary": {
+      "ar": "دوبلكس بمساحة 290 م² مؤثث بذوق معاصر وتراس مرتفع جاهز للسكن الفوري.",
+      "en": "Move-in ready 290 m² furnished duplex with elevated terrace near embassy row."
+    },
+    "description": {
+      "ar": "دوبلكس في الطابقين الثالث والرابع في عبدون الشمالي، مصمم للعائلات والدبلوماسيين الباحثين عن الخصوصية وسهولة الحركة. يشمل ثلاث غرف نوم واسعة، مكتباً منزلياً مضاءً طبيعياً، ومطبخاً مجهزاً بالكامل بالأجهزة المدمجة، مع حراسة على مدار الساعة.",
+      "en": "Positioned across the third and fourth floors in North Abdoun, this furnished duplex offers dual living zones, three generous bedrooms, a sunlit home study, and a fully equipped kitchen with integrated European appliances. 24-hour building concierge and private storage included."
+    },
+    "priceJod": 2150,
+    "areaSqm": 290,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "floor": 3,
+    "furnished": true,
+    "yearBuilt": 2022,
+    "featured": false,
+    "createdAt": "2026-11-12",
+    "coordinates": { "lat": 31.9469, "lng": 35.8914 },
+    "features": [
+      { "ar": "أثاث كامل بتجهيز فندقي", "en": "Turnkey contemporary furnishing" },
+      { "ar": "حراسة ومصعد خاص بالبطاقة", "en": "Keycard lift access & 24/7 security" },
+      { "ar": "مكتب منزلي بإضاءة طبيعية", "en": "Dedicated sunlit study room" },
+      { "ar": "تدفئة مركزية وتكييف متكامل", "en": "Central heating & multi-zone AC" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "تراس علوي مفروش يطل على تلال غرب عمّان",
+          "en": "Furnished upper terrace overlooking West Amman hills"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة جلوس مفروشة بألوان حجرية هادئة",
+          "en": "Furnished reception room with neutral limestone finishes"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ حديث مجهز بجزيرة حجرية وخزائن داكنة",
+          "en": "Equipped contemporary kitchen with honed stone island"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-03",
+    "refCode": "SF-AMM-03",
+    "slug": "abdoun-limestone-courtyard-villa",
+    "purpose": "sale",
+    "type": "villa",
+    "city": "amman",
+    "neighborhood": "abdoun",
+    "title": {
+      "ar": "فيلا مستقلة بفناء داخلي في عبدون",
+      "en": "Private Courtyard Villa in Abdoun"
+    },
+    "summary": {
+      "ar": "فيلا فاخرة بمساحة بناء 640 م² على أرض 780 م² مع بركة سباحة ومساحات خارجية.",
+      "en": "640 m² architectural residence on a 780 m² plot featuring a stone courtyard and lap pool."
+    },
+    "description": {
+      "ar": "تصميم معماري يرتكز على الخصوصية والفناء الداخلي المظلل في أرقى شوارع عبدون. تضم الفيلا خمس غرف نوم ماستر، طابق خدمات وتسوية مضاءة طبيعياً، مصعداً داخلياً، وحديقة حجرية مع بركة سباحة ومجلس خارجي.",
+      "en": "Designed around a sheltered limestone courtyard on one of Abdoun's quietest lanes, this standalone villa spans 640 m² across three levels. Features include five en-suite bedrooms, an internal elevator, garden-level reception suite, solar-heated lap pool, and sheltered pergola seating."
+    },
+    "priceJod": 1180000,
+    "areaSqm": 640,
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "floor": null,
+    "furnished": false,
+    "yearBuilt": 2024,
+    "featured": true,
+    "createdAt": "2026-11-24",
+    "coordinates": { "lat": 31.9412, "lng": 35.8851 },
+    "features": [
+      { "ar": "مصعد داخلي يخدم جميع الطوابق", "en": "Internal elevator across all levels" },
+      { "ar": "فناء خارجي مع بركة سباحة مدفّأة", "en": "Heated lap pool & limestone courtyard" },
+      { "ar": "منظومة طاقة شمسية وبئر ماء 45 م³", "en": "Solar array & 45 m³ water cistern" },
+      { "ar": "مرآب مغلق لأربع سيارات", "en": "Covered garage for four vehicles" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "alt": {
+          "ar": "فناء داخلي لفيلا حجرية مع مظلة وبركة مائية في عبدون",
+          "en": "Private carved limestone courtyard and pergola in Abdoun villa"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة استقبال رئيسية بارتفاع سقف مريح وإطلالة على الحديقة",
+          "en": "Main living pavilion opening onto private courtyard"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ رئيسي فاخر بتجهيزات حديثة",
+          "en": "Architectural show kitchen with honed stone finishes"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-04",
+    "refCode": "SF-AMM-04",
+    "slug": "abdoun-zoned-a-corner-plot",
+    "purpose": "sale",
+    "type": "land",
+    "city": "amman",
+    "neighborhood": "abdoun",
+    "title": {
+      "ar": "قطعة أرض زاوية سكن (أ) في عبدون",
+      "en": "Zone-A Corner Residential Plot in Abdoun"
+    },
+    "summary": {
+      "ar": "أرض مميزة بمساحة 920 م² على شارعين بإطلالة مرتفعة وتنظيم سكن (أ).",
+      "en": "920 m² elevated corner parcel on two paved streets with Zone-A zoning."
+    },
+    "description": {
+      "ar": "قطعة أرض نادرة في عبدون الجنوبي بواجهتين على شارعين بعرض 14م و12م، مستوية نسبياً وجاهزة للبناء لفيلا خاصة أو عمارة بوتيك وفق أحكام سكن (أ). جميع خدمات البنية التحتية من مياه وكهرباء وصرف صحي وألياف ضوئية متوفرة على حدود القطعة.",
+      "en": "Rare corner parcel in South Abdoun boasting wide frontages on two 14m and 12m municipal streets. Gently graded and suited for a flagship private villa or low-rise boutique residence under Class-A residential regulations, with full municipal utilities and fiber optic lines at the boundary."
+    },
+    "priceJod": 780000,
+    "areaSqm": 920,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "floor": null,
+    "furnished": null,
+    "yearBuilt": null,
+    "featured": false,
+    "createdAt": "2026-10-28",
+    "coordinates": { "lat": 31.9395, "lng": 35.8919 },
+    "features": [
+      { "ar": "تنظيم سكن (أ) بواجهتين زاوية", "en": "Class-A residential dual-frontage corner" },
+      { "ar": "سند تسجيل مستقل وخالٍ من القيود", "en": "Clean independent title deed" },
+      { "ar": "بنية تحتية كاملة وألياف ضوئية", "en": "All utilities & fiber optic at curb" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/land-dabouq-hillside.webp",
+        "alt": {
+          "ar": "أرض سكنية محاطة بسور حجري وإطلالة غرب عمّان",
+          "en": "Stone-walled residential parcel overlooking West Amman"
+        }
+      },
+      {
+        "src": "/images/listings/land-khalda-plot.webp",
+        "alt": {
+          "ar": "منظر واضح لحدود الأرض والطريق المعبد المجاور",
+          "en": "Graded corner plot boundary with paved street access"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "الإطلالة العامة على تلال عمّان المحيطة",
+          "en": "Surrounding limestone hills panorama in Amman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-05",
+    "refCode": "SF-AMM-05",
+    "slug": "sweifieh-contemporary-three-bed-sale",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "sweifieh",
+    "title": {
+      "ar": "شقة معاصرة قرب شوارع التسوق الهادئة في الصويفية",
+      "en": "Contemporary 3-Bedroom Residence in Sweifieh"
+    },
+    "summary": {
+      "ar": "شقة 195 م² في الطابق الثالث بتوزيع عملي وشرفة زجاجية واسعة.",
+      "en": "195 m² third-floor apartment combining central convenience with quiet living."
+    },
+    "description": {
+      "ar": "على مسافة خطوات من المرافق والمدارس في الصويفية، توفر هذه الشقة توزيعاً مدروساً يفصل منطقة الضيافة عن غرف النوم. تشمل ثلاث غرف نوم، غرفة غسيل مستقلة، مطبخاً مفتوحاً بألوان محايدة، وبناءً حديثاً بكود العزل الحراري والمائي.",
+      "en": "Tucked on a leafy cul-de-sac moments from Sweifieh dining and services, this 195 m² apartment separates formal living from three quiet bedrooms. Includes an independent laundry room, double-glazed aluminum joinery, thermal stone insulation, and private basement storage."
+    },
+    "priceJod": 218000,
+    "areaSqm": 195,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floor": 3,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": false,
+    "createdAt": "2026-11-15",
+    "coordinates": { "lat": 31.9542, "lng": 35.8604 },
+    "features": [
+      { "ar": "عزل حراري وصوتي متكامل", "en": "Full thermal & acoustic wall insulation" },
+      { "ar": "تدفئة غاز مستقلة لكل شقة", "en": "Independent gas boiler heating" },
+      { "ar": "غرفة غسيل ومستودع خاص", "en": "Dedicated utility room & storage locker" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "مبنى حديث في الصويفية بواجهات حجرية وزجاجية",
+          "en": "Modern limestone and glass mid-rise facade in Sweifieh"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة مفتوحة مضاءة بنوافذ ممتدة من الأرض للسقف",
+          "en": "Open reception room with floor-to-ceiling windows"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ مفتوح بتشطيبات خشبية وحجرية هادئة",
+          "en": "Open kitchen with dark walnut cabinetry and stone counter"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-06",
+    "refCode": "SF-AMM-06",
+    "slug": "sweifieh-furnished-two-bed-rent",
+    "purpose": "rent",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "sweifieh",
+    "title": {
+      "ar": "شقة غرفتين مفروشة بإطلالة مدينة في الصويفية",
+      "en": "Furnished Two-Bedroom Flat in Central Sweifieh"
+    },
+    "summary": {
+      "ar": "شقة أنيقة بمساحة 128 م² مفروشة بالكامل ومناسبة للموظفين والعائلات الصغيرة.",
+      "en": "Turnkey 128 m² furnished apartment ideal for executives or small households."
+    },
+    "description": {
+      "ar": "شقة في الطابق الرابع مع مصعد وموقف سيارات، مجهزة بأثاث عملي هادئ وإنترنت ألياف ضوئية جاهز، وشرفة خارجية تطل على الحي. قريبة جداً من شارع الوكالات والمراكز التجارية.",
+      "en": "Fourth-floor apartment featuring elevator access, private covered parking, fiber-optic readiness, and a shaded street balcony. Thoughtfully furnished for immediate occupancy near Wakalat Street and central West Amman transport links."
+    },
+    "priceJod": 980,
+    "areaSqm": 128,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 4,
+    "furnished": true,
+    "yearBuilt": 2021,
+    "featured": false,
+    "createdAt": "2026-11-05",
+    "coordinates": { "lat": 31.9565, "lng": 35.8648 },
+    "features": [
+      {
+        "ar": "أجهزة مطبخ كاملة وغسالة ونشافة",
+        "en": "Complete kitchen appliances & washer-dryer"
+      },
+      { "ar": "تمديدات ألياف ضوئية عالية السرعة", "en": "Fiber-optic internet ready" },
+      { "ar": "موقف خاص ومصعد حديث", "en": "Dedicated parking bay & elevator" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ مفتوح مع طاولة طعام حديثة",
+          "en": "Modern compact dining kitchen in Sweifieh flat"
+        }
+      },
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "الواجهة الخارجية للمبنى السكني في الصويفية",
+          "en": "Exterior architecture of the Sweifieh apartment building"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة نوم هادئة بإضاءة دافئة",
+          "en": "Quiet furnished bedroom with balcony light"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-07",
+    "refCode": "SF-AMM-07",
+    "slug": "sweifieh-boutique-office-rent",
+    "purpose": "rent",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "sweifieh",
+    "title": {
+      "ar": "مكتب شركات بوتيك بتشطيب حديث في الصويفية",
+      "en": "Boutique Architectural Office Floor in Sweifieh"
+    },
+    "summary": {
+      "ar": "مساحة مكتبية 210 م² مقسمة لقاعة اجتماعات وغرف عمل ومطبخ موظفين.",
+      "en": "210 m² commercial floor fitted with glass meeting partitions and server closet."
+    },
+    "description": {
+      "ar": "مكتب تجاري جاهز للتشغيل في مجمع إداري راقٍ في الصويفية، مناسب لشركات التصميم أو الاستشارات أو التقنية. يضم منطقة استقبال، قاعة اجتماعات زجاجية تتسع لـ 12 شخصاً، وخمس مساحات عمل مرنة، مع أربعة مواقف سيارات مخصصة.",
+      "en": "Fitted executive office suite inside a boutique commercial building in Sweifieh, tailored for design studios, consultancies, or tech teams. Includes a reception gallery, 12-seat glass boardroom, open-plan workstations, kitchen pantry, and four reserved parking bays."
+    },
+    "priceJod": 2100,
+    "areaSqm": 210,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "floor": 2,
+    "furnished": false,
+    "yearBuilt": 2022,
+    "featured": false,
+    "createdAt": "2026-10-19",
+    "coordinates": { "lat": 31.9531, "lng": 35.8655 },
+    "features": [
+      { "ar": "قواطع زجاجية عازلة للصوت", "en": "Acoustic frameless glass partitions" },
+      { "ar": "شبكة بيانات وغرفة خوادم مجهزة", "en": "Structured CAT6 cabling & server closet" },
+      { "ar": "4 مواقف سيارات ومصعدان", "en": "4 reserved parking bays & dual lifts" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "مكتب تنفيذي حديث بقواطع زجاجية وتفاصيل خشبية",
+          "en": "Contemporary office suite with glass boardroom partition"
+        }
+      },
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "واجهة المجمع التجاري الحديث",
+          "en": "Boutique stone and glass commercial building exterior"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "زاوية ضيافة ومطبخ للموظفين",
+          "en": "Staff coffee bar and kitchen pantry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-08",
+    "refCode": "SF-AMM-08",
+    "slug": "dabouq-limestone-estate-villa",
+    "purpose": "sale",
+    "type": "villa",
+    "city": "amman",
+    "neighborhood": "dabouq",
+    "title": {
+      "ar": "فيلا قصر حجرية بإطلالة بانورامية في دابوق",
+      "en": "Hillside Limestone Estate Villa in Dabouq"
+    },
+    "summary": {
+      "ar": "فيلا مميزة بمساحة بناء 820 م² على دونم أرض كامل مع مسبح وحدائق متدرجة.",
+      "en": "820 m² architectural estate set on a 1,000 m² terraced olive-garden plot."
+    },
+    "description": {
+      "ar": "تعتلي هذه الفيلا إحدى التلال الهادئة في دابوق وتجمع بين الحجر الأردني المنحوت والواجهات الزجاجية الممتدة نحو الغرب. تضم خمس أجنحة نوم، صالوناً رئيسياً مزدوج الارتفاع، طابقاً ترفيهياً يطل على المسبح، ومنظومة ذكية كاملة للإضاءة والتكييف.",
+      "en": "Commanding elevated western vistas in Dabouq, this landmark limestone residence combines hand-dressed local stone with broad architectural glazing across 820 m² of living space. Five private bedroom suites, double-height formal reception, poolside pavilion, and full smart-home automation."
+    },
+    "priceJod": 1450000,
+    "areaSqm": 820,
+    "bedrooms": 5,
+    "bathrooms": 7,
+    "floor": null,
+    "furnished": false,
+    "yearBuilt": 2025,
+    "featured": true,
+    "createdAt": "2026-11-28",
+    "coordinates": { "lat": 31.9918, "lng": 35.8195 },
+    "features": [
+      { "ar": "مساحة أرض دونم كامل (1,000 م²)", "en": "Full 1,000 m² landscaped estate plot" },
+      { "ar": "مسبح خارجي متدرج وتراس حجري", "en": "Infinity-edge lap pool & travertine deck" },
+      { "ar": "نظام منزل ذكي ومصعد خاص", "en": "KNX home automation & private lift" },
+      { "ar": "غرفة سائق وجناح خدمات منفصل", "en": "Separate staff wing & driver quarters" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/villa-dabouq-estate.webp",
+        "alt": {
+          "ar": "فيلا حجرية فاخرة في دابوق مع مسبح وحدائق زيتون",
+          "en": "Hillside limestone villa in Dabouq with infinity pool and olive garden"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة معيشة رئيسية بإطلالة مفتوحة وتصميم حجري",
+          "en": "Grand living salon with floor-to-ceiling steel framing"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "تراس خارجي واسع يطل على تلال دابوق",
+          "en": "Sunset limestone terrace overlooking Dabouq ridge"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-09",
+    "refCode": "SF-AMM-09",
+    "slug": "dabouq-furnished-villa-rent",
+    "purpose": "rent",
+    "type": "villa",
+    "city": "amman",
+    "neighborhood": "dabouq",
+    "title": {
+      "ar": "فيلا مفروشة بحديقة خاصة للإيجار طويل الأمد في دابوق",
+      "en": "Furnished Garden Villa for Long-Term Lease in Dabouq"
+    },
+    "summary": {
+      "ar": "فيلا 490 م² مؤثثة بالكامل مع حديقة ناضجة ومدخل سيارة خاص في منطقة هادئة.",
+      "en": "490 m² turnkey furnished residence surrounded by mature cypress gardens."
+    },
+    "description": {
+      "ar": "مناسبة لكبار التنفيذيين والبعثات في دابوق، تضم الفيلا أربع غرف نوم مع خزائن حائط، صالتي معيشة، مطبخاً متصلاً بتراس الحديقة، وتدفئة ديزل/غاز مزدوجة مع مولد احتياطي.",
+      "en": "Tailored for executive relocations and families seeking serene privacy in Dabouq. Features four fitted bedrooms, dual living rooms, an indoor-outdoor dining terrace overlooking mature gardens, and a backup power generator."
+    },
+    "priceJod": 4400,
+    "areaSqm": 490,
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "floor": null,
+    "furnished": true,
+    "yearBuilt": 2020,
+    "featured": false,
+    "createdAt": "2026-11-08",
+    "coordinates": { "lat": 31.9875, "lng": 35.8262 },
+    "features": [
+      { "ar": "تأثيث متكامل مع أجهزة أوروبية", "en": "Fully furnished with European appliances" },
+      { "ar": "حديقة ناضجة ونظام ري أوتوماتيكي", "en": "Mature garden with automated irrigation" },
+      { "ar": "غرفة حراسة ومولد كهرباء احتياطي", "en": "Gatehouse & standby generator" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "alt": {
+          "ar": "حديقة وفناء حجري مظلل للفيلا",
+          "en": "Shaded stone pergola and garden patio"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "جناح نوم رئيسي مفروش بإطلالة على الحديقة",
+          "en": "Furnished primary suite looking onto greenery"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ واسع مجهز بالكامل",
+          "en": "Fully equipped modern culinary space"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-10",
+    "refCode": "SF-AMM-10",
+    "slug": "dabouq-ground-garden-apartment",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "dabouq",
+    "title": {
+      "ar": "شقة طابق أرضي مع حديقة خاصة 160 م² في دابوق",
+      "en": "Ground-Floor Garden Apartment in Dabouq"
+    },
+    "summary": {
+      "ar": "مساحة داخلية 275 م² بمدخل مستقل وحديقة مزروعة وتجهيزات حديثة.",
+      "en": "275 m² private-entry residence with 160 m² landscaped private terrace garden."
+    },
+    "description": {
+      "ar": "تمنحك هذه الشقة الأرضية إحساس الفيلا ضمن مبنى سكني من 4 شقق فقط في دابوق. تشمل مدخلاً مستقلاً عن درج العمارة، ثلاث غرف نوم ماستر، صالة واسعة مفتوحة على الحديقة، وتدفئة تحت البلاط.",
+      "en": "Offering villa-like independence within an intimate 4-unit limestone building in Dabouq, this ground residence features a dedicated street entrance, 160 m² private garden, three en-suite bedrooms, and radiant underfloor heating throughout."
+    },
+    "priceJod": 385000,
+    "areaSqm": 275,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "floor": 0,
+    "furnished": false,
+    "yearBuilt": 2024,
+    "featured": false,
+    "createdAt": "2026-11-19",
+    "coordinates": { "lat": 31.9936, "lng": 35.8294 },
+    "features": [
+      { "ar": "مدخل مستقل وحديقة خاصة 160 م²", "en": "Private street entry & 160 m² garden" },
+      { "ar": "مبنى من 4 شقق فقط", "en": "Low-density 4-residence building" },
+      { "ar": "موقفان وخزان ماء مستقل", "en": "Two parking spots & dedicated cistern" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-abdoun-exterior.webp",
+        "alt": {
+          "ar": "مبنى حجري منخفض الكثافة في دابوق",
+          "en": "Low-density white limestone building in Dabouq"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة معيشة رحبة متصلة بالحديقة",
+          "en": "Garden-level salon with expansive glass doors"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ عملي بتشطيبات حجرية وخشبية",
+          "en": "Kitchen featuring walnut millwork and stone counter"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-11",
+    "refCode": "SF-AMM-11",
+    "slug": "dabouq-elevated-hillside-land",
+    "purpose": "sale",
+    "type": "land",
+    "city": "amman",
+    "neighborhood": "dabouq",
+    "title": {
+      "ar": "قطعة أرض مرتفعة مطلة في دابوق — حوض هادئ",
+      "en": "Elevated Hillside Residential Plot in Dabouq"
+    },
+    "summary": {
+      "ar": "أرض بمساحة 1,250 م² مطلة على الغرب والحدائق الملكية، مناسبة لفيلا خاصة.",
+      "en": "1,250 m² elevated parcel with unobstructed western orientation and stone boundary."
+    },
+    "description": {
+      "ar": "أرض مطلة بامتياز في أعلى نقاط دابوق، محاطة بفلل قائمة وطريق معبد مخدوم بالكامل. ميلانها اللطيف يتيح تصميم تسوية مفتوحة مع حديقة ومسبح بإطلالة غير محجوبة.",
+      "en": "Commanding one of Dabouq's highest residential ridges, this 1,250 m² parcel sits among established private estates. Its gentle natural grade allows an architect to carve a sunlit garden-level lower floor without heavy excavation."
+    },
+    "priceJod": 940000,
+    "areaSqm": 1250,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "floor": null,
+    "furnished": null,
+    "yearBuilt": null,
+    "featured": false,
+    "createdAt": "2026-10-30",
+    "coordinates": { "lat": 31.9949, "lng": 35.8168 },
+    "features": [
+      { "ar": "تنظيم سكن (أ) خاص للفلل", "en": "Zone-A private villa zoning" },
+      { "ar": "واجهة عريضة 32 متراً على الشارع", "en": "32-meter paved street frontage" },
+      { "ar": "إطلالة غربية مفتوحة غير قابلة للإغلاق", "en": "Protected western hillside vista" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/land-dabouq-hillside.webp",
+        "alt": {
+          "ar": "قطعة أرض جبلية مشجرة بالزيتون في دابوق",
+          "en": "Elevated hillside plot with dry-stone wall and olive trees in Dabouq"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "أفق تلال غرب عمّان كما يبدو من الموقع",
+          "en": "Western Amman limestone hills horizon view"
+        }
+      },
+      {
+        "src": "/images/listings/land-khalda-plot.webp",
+        "alt": {
+          "ar": "الحدود الهندسية والطرق المخدومة حول الأرض",
+          "en": "Surveyed parcel perimeter along paved street"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-12",
+    "refCode": "SF-AMM-12",
+    "slug": "khalda-family-four-bed-apartment",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "khalda",
+    "title": {
+      "ar": "شقة عائلية أربع غرف نوم بتشطيب فاخر في خلدا",
+      "en": "Spacious 4-Bedroom Family Apartment in Khalda"
+    },
+    "summary": {
+      "ar": "مساحة 235 م² في الطابق الثاني قرب المدارس الدولية والخدمات اليومية.",
+      "en": "235 m² second-floor home steps from international schools and West Amman arteries."
+    },
+    "description": {
+      "ar": "صُممت للعائلات التي تحتاج أربع غرف نوم فعلية مع صالتين واسعتين وشرفة مريحة في حي هادئ في خلدا. تتميز بنظام طاقة شمسية لسخان المياه، ألمنيوم مقطع خاص عازل، وتشطيبات متقنة.",
+      "en": "Planned for larger households needing four true bedrooms, separate guest and family salons, and practical storage. Includes solar water heating, thermal-break aluminum glazing, guest powder room, and covered parking."
+    },
+    "priceJod": 212000,
+    "areaSqm": 235,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "floor": 2,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": false,
+    "createdAt": "2026-11-16",
+    "coordinates": { "lat": 32.0024, "lng": 35.8492 },
+    "features": [
+      { "ar": "4 غرف نوم منها غرفتان ماستر", "en": "4 bedrooms including 2 en-suite" },
+      {
+        "ar": "صالة ضيوف منفصلة عن معيشة العائلة",
+        "en": "Separated formal & family living spaces"
+      },
+      { "ar": "سخان شمسي وتأسيس تكييف كامل", "en": "Solar hot water & pre-piped AC" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "مبنى سكني عائلي حديث في خلدا",
+          "en": "Contemporary family apartment building in Khalda"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة معيشة عائلية بإضاءة طبيعية",
+          "en": "Spacious daylight family living area"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "تراس خارجي واسع بإطلالة مفتوحة على غرب عمّان",
+          "en": "Open-air travertine terrace overlooking West Amman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-13",
+    "refCode": "SF-AMM-13",
+    "slug": "khalda-unfurnished-three-bed-rent",
+    "purpose": "rent",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "khalda",
+    "title": {
+      "ar": "شقة ثلاث غرف غير مفروشة بإطلالة هادئة في خلدا",
+      "en": "Unfurnished 3-Bedroom Residence in Khalda"
+    },
+    "summary": {
+      "ar": "شقة 180 م² غير مفروشة بحالة ممتازة ومطبخ راكب وتدفئة غاز مستقلة.",
+      "en": "180 m² unfurnished apartment with fitted kitchen cabinetry and independent gas heating."
+    },
+    "description": {
+      "ar": "خيار ممتاز للعائلات التي تفضل تأثيث منزلها الخاص في منطقة مخدومة وهادئة في خلدا. الشقة في الطابق الأول، مع مطبخ خشبي راكب بالكامل، ثلاث غرف نوم، وثلاثة حمامات، ومصعد وموقف خاص.",
+      "en": "Ideal for families bringing their own furnishings into a quiet, well-served street in Khalda. Features fitted kitchen cabinetry, three well-proportioned bedrooms, independent gas radiator heating, elevator, and covered parking."
+    },
+    "priceJod": 820,
+    "areaSqm": 180,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floor": 1,
+    "furnished": false,
+    "yearBuilt": 2020,
+    "featured": false,
+    "createdAt": "2026-10-22",
+    "coordinates": { "lat": 31.9991, "lng": 35.8442 },
+    "features": [
+      { "ar": "مطبخ خشبي راكب بتصميم حديث", "en": "Fitted wood kitchen cabinetry included" },
+      { "ar": "تدفئة غاز ومكيفات سبيلت في الصالة", "en": "Gas heating & salon split AC units" },
+      {
+        "ar": "قريبة من المدارس والمخابز والخدمات",
+        "en": "Close to schools and neighborhood retail"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ راكب بتشطيبات عملية",
+          "en": "Fitted apartment kitchen with modern counters"
+        }
+      },
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "مبنى سكني من الحجر الأبيض في حي هادئ",
+          "en": "Clean white limestone residential facade"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "مساحة المعيشة قبل التأثيث",
+          "en": "Bright main living room ready for custom furnishing"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-14",
+    "refCode": "SF-AMM-14",
+    "slug": "khalda-graded-development-plot",
+    "purpose": "sale",
+    "type": "land",
+    "city": "amman",
+    "neighborhood": "khalda",
+    "title": {
+      "ar": "أرض مستوية سكن (ب) جاهزة للتطوير في خلدا",
+      "en": "Level Zone-B Urban Development Plot in Khalda"
+    },
+    "summary": {
+      "ar": "قطعة 750 م² مستوية تماماً على شارع معبد ومحيط سكني مكتمل.",
+      "en": "Level 750 m² residential plot suited for a boutique apartment block or twin villa."
+    },
+    "description": {
+      "ar": "أرض مميزة في خلدا تقع ضمن محيط عمراني مكتمل وهادئ، مثالية لمستثمر إسكاني أو لبناء فيلا متلاصقة بفضل استوائها التام الذي يقلص تكاليف الحفر والأساسات.",
+      "en": "Well-proportioned 750 m² urban parcel set within a fully developed pocket of Khalda. Dead-level topography reduces excavation costs and suits either an upscale family home or a four-floor boutique residential building under Zone-B rules."
+    },
+    "priceJod": 465000,
+    "areaSqm": 750,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "floor": null,
+    "furnished": null,
+    "yearBuilt": null,
+    "featured": false,
+    "createdAt": "2026-10-14",
+    "coordinates": { "lat": 32.0046, "lng": 35.8511 },
+    "features": [
+      { "ar": "تنظيم سكن (ب) بأحكام مرنة", "en": "Class-B residential zoning" },
+      { "ar": "أرض مستوية توفر في كلفة البناء", "en": "Level grade minimizing foundation cost" },
+      {
+        "ar": "قريبة من شارع وصفي التل والطرق الرئيسية",
+        "en": "Quick access to Wasfi Al-Tall corridor"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/land-khalda-plot.webp",
+        "alt": {
+          "ar": "أرض سكنية مستوية ومسوّرة بالحجر في خلدا",
+          "en": "Graded level urban plot in Khalda with stone perimeter wall"
+        }
+      },
+      {
+        "src": "/images/listings/land-dabouq-hillside.webp",
+        "alt": {
+          "ar": "الحدود المحيطة والمناطق المجاورة للأرض",
+          "en": "Adjacent green boundary and neighborhood skyline"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "مشهد عام للأحياء السكنية في غرب عمّان",
+          "en": "Surrounding residential fabric in West Amman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-15",
+    "refCode": "SF-AMM-15",
+    "slug": "jabal-amman-restored-heritage-apartment",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "jabal-amman",
+    "title": {
+      "ar": "شقة تراثية مجددة بأقواس حجرية في جبل عمّان",
+      "en": "Restored Heritage Limestone Apartment in Jabal Amman"
+    },
+    "summary": {
+      "ar": "مساحة 170 م² بسقوف عالية وشرفة حجرية مقوسة قرب الدوار الأول.",
+      "en": "170 m² high-ceiling residence with arched stone veranda near the 1st Circle."
+    },
+    "description": {
+      "ar": "تجمع هذه الشقة بين روح عمّان الكلاسيكية في الخمسينيات وتجديد هندسي كامل للبنية التحتية الكهربائية والصحية. تتميز بأسقف بارتفاع 3.6م، بلاط معاصر متناغم، وشرفة هادئة تطل على الحدائق القديمة في جبل عمّان.",
+      "en": "Blending mid-century Amman character with full modern engineering upgrades, this 170 m² residence near First Circle boasts 3.6-meter ceilings, thick hand-dressed stone walls, an arched veranda overlooking heritage gardens, and concealed climate systems."
+    },
+    "priceJod": 248000,
+    "areaSqm": 170,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 1,
+    "furnished": false,
+    "yearBuilt": 1968,
+    "featured": true,
+    "createdAt": "2026-11-22",
+    "coordinates": { "lat": 31.9516, "lng": 35.9182 },
+    "features": [
+      {
+        "ar": "أسقف عالية 3.6 م وجدران حجرية سميكة",
+        "en": "3.6m ceilings & thick heritage masonry"
+      },
+      { "ar": "تجديد شامل للتمديدات عام 2024", "en": "Full electrical & plumbing renewal (2024)" },
+      { "ar": "شرفة مقوّسة على شارع هادئ", "en": "Arched veranda facing quiet tree-lined street" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-jabal-amman.webp",
+        "alt": {
+          "ar": "واجهة منزل حجري تراثي بأقواس في جبل عمّان",
+          "en": "Restored heritage white stone facade with arched veranda in Jabal Amman"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة جلوس رحبة بإضاءة نهارية عالية",
+          "en": "High-ceiling living space filled with natural morning sun"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ حديث مندمج بتفاصيل حجرية",
+          "en": "Updated minimalist kitchen tailored to heritage proportions"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-16",
+    "refCode": "SF-AMM-16",
+    "slug": "jabal-amman-restored-townhouse-rent",
+    "purpose": "rent",
+    "type": "villa",
+    "city": "amman",
+    "neighborhood": "jabal-amman",
+    "title": {
+      "ar": "دار حجرية مستقلة مجددة بين الدوار الثاني والثالث — جبل عمّان",
+      "en": "Restored Independent Stone Residence in Jabal Amman"
+    },
+    "summary": {
+      "ar": "مسكن مستقل 340 م² مفروش بتصميم معماري دافئ وحديقة فناء خاصة.",
+      "en": "340 m² standalone historic stone residence with walled garden terrace."
+    },
+    "description": {
+      "ar": "منزل مستقل نادر للإيجار بين الدوارين الثاني والثالث في جبل عمّان، جُدّد بعناية ليحافظ على البلاط الملون والأقواس مع إضافة مطبخ حديث وتدفئة مركزية وحوش خاص مظلل بأشجار الليمون.",
+      "en": "A rare standalone rental residence tucked between 2nd and 3rd Circles, thoughtfully restored with modern insulation, concealed climate comfort, a contemporary kitchen, and a private lemon-tree courtyard."
+    },
+    "priceJod": 3100,
+    "areaSqm": 340,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "floor": null,
+    "furnished": true,
+    "yearBuilt": 1974,
+    "featured": false,
+    "createdAt": "2026-11-10",
+    "coordinates": { "lat": 31.9533, "lng": 35.9125 },
+    "features": [
+      { "ar": "حوش وحديقة خاصة مسوّرة بالكامل", "en": "Private walled citrus courtyard" },
+      { "ar": "أثاث منتقى يجمع التراث والحداثة", "en": "Curated modern & heritage furnishing" },
+      { "ar": "تدفئة مركزية وعزل زجاجي مزدوج", "en": "Central heating & acoustic glazing" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-jabal-amman.webp",
+        "alt": {
+          "ar": "الواجهة الحجرية للمنزل المستقل في جبل عمّان",
+          "en": "Independent limestone house facade in Jabal Amman"
+        }
+      },
+      {
+        "src": "/images/listings/villa-abdoun-courtyard.webp",
+        "alt": {
+          "ar": "الفناء الخاص المظلل المحاط بالجدران الحجرية",
+          "en": "Walled stone courtyard patio"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة النوم الرئيسية بإطلالة على الشرفة",
+          "en": "Quiet primary suite with timber detailing"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-17",
+    "refCode": "SF-AMM-17",
+    "slug": "jabal-amman-creative-studio-office",
+    "purpose": "rent",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "jabal-amman",
+    "title": {
+      "ar": "مقر استشارات واستوديو معماري في جبل عمّان",
+      "en": "Boutique Studio & Consultancy Office in Jabal Amman"
+    },
+    "summary": {
+      "ar": "مساحة 155 م² في طابق أرضي مرتفع مع مدخل مستقل وتراس عمل هادئ.",
+      "en": "155 m² elevated ground office with private entry and shaded work terrace."
+    },
+    "description": {
+      "ar": "مثالي لمكاتب الهندسة المعمارية أو المنظمات الدولية أو مكاتب المحاماة قرب الدوار الثالث. يتمتع بمدخل خاص، قاعتين مفتوحتين، غرفة اجتماعات مطلة على الحديقة، وتشطيبات حديثة هادئة.",
+      "en": "Ideal for architecture practices, international NGOs, or boutique law firms near Third Circle. Offers independent street access, two sunlit studio bays, a garden-view meeting room, and quiet refined finishes."
+    },
+    "priceJod": 1450,
+    "areaSqm": 155,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "floor": 0,
+    "furnished": false,
+    "yearBuilt": 2019,
+    "featured": false,
+    "createdAt": "2026-10-12",
+    "coordinates": { "lat": 31.9548, "lng": 35.9102 },
+    "features": [
+      { "ar": "مدخل خاص منفصل عن المبنى", "en": "Independent private street entrance" },
+      { "ar": "تراس عمل هادئ محاط بالأشجار", "en": "Shaded outdoor work terrace" },
+      { "ar": "مرخص إدارياً ومخدوم بألياف ضوئية", "en": "Commercial office licensing & fiber ready" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "مساحة عمل هادئة بإضاءة طبيعية",
+          "en": "Sunlit architectural office interior"
+        }
+      },
+      {
+        "src": "/images/listings/apt-jabal-amman.webp",
+        "alt": {
+          "ar": "المبنى الحجري في محيط جبل عمّان",
+          "en": "Restored limestone frontage in Jabal Amman"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "التراس الخارجي الملحق بالمكتب",
+          "en": "Private outdoor terrace for team breaks"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-18",
+    "refCode": "SF-AMM-18",
+    "slug": "shmeisani-grade-a-full-floor-sale",
+    "purpose": "sale",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "shmeisani",
+    "title": {
+      "ar": "طابق مكتبي كامل فئة (أ) للبيع في الشميساني",
+      "en": "Full-Floor Grade-A Commercial Office in Shmeisani"
+    },
+    "summary": {
+      "ar": "مساحة 420 م² في برج أعمال حديث مع 8 مواقف ومزايا تشغيل متكاملة.",
+      "en": "420 m² full commercial floor with panoramic glazing and 8 underground parking spaces."
+    },
+    "description": {
+      "ar": "طابق إداري كامل في قلب الحي المالي بالشميساني، يوفر واجهة زجاجية بزاوية 360 درجة تقريباً وتقسيماً مرناً يلائم البنوك أو الشركات الإقليمية. المبنى مزود بأنظمة أمان حديثة، مولدات طوارئ، وأربعة مصاعد سريعة.",
+      "en": "A turnkey full commercial floor in Amman's primary financial district, delivering wrap-around natural daylight and flexible structural grid suited for regional headquarters or financial institutions. Features redundant backup power, 4 high-speed elevators, and 8 allocated parking bays."
+    },
+    "priceJod": 590000,
+    "areaSqm": 420,
+    "bedrooms": 0,
+    "bathrooms": 4,
+    "floor": 7,
+    "furnished": false,
+    "yearBuilt": 2024,
+    "featured": true,
+    "createdAt": "2026-11-26",
+    "coordinates": { "lat": 31.9708, "lng": 35.9016 },
+    "features": [
+      {
+        "ar": "طابق كامل مستقل مع مصاعد عالية السرعة",
+        "en": "Full private floorplate with 4 express lifts"
+      },
+      { "ar": "8 مواقف سيارات في الكراج السفلي", "en": "8 deeded underground parking spaces" },
+      { "ar": "أرضيات مرتفعة وتمديدات تكييف مركزي", "en": "Raised access flooring & VRV HVAC" },
+      { "ar": "نظام أمن وتحكم دخول إلكتروني", "en": "24/7 lobby security & access turnstiles" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-shmeisani-tower.webp",
+        "alt": {
+          "ar": "برج مكاتب حديث من الحجر والزجاج في الشميساني",
+          "en": "Grade-A stone and glass commercial tower in Shmeisani"
+        }
+      },
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "المساحة المكتبية الداخلية مع قاعات زجاجية",
+          "en": "Executive floor interior with acoustic glass meeting rooms"
+        }
+      },
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "مدخل المجمع الإداري والمنطقة المحيطة",
+          "en": "Commercial plaza frontage and corporate drop-off"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-19",
+    "refCode": "SF-AMM-19",
+    "slug": "shmeisani-executive-suite-rent",
+    "purpose": "rent",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "shmeisani",
+    "title": {
+      "ar": "جناح تنفيذي مجهز للإيجار في الشميساني",
+      "en": "Executive Corporate Office Suite in Shmeisani"
+    },
+    "summary": {
+      "ar": "مكتب 260 م² في الطابق الخامس مجهز بقواطع زجاجية ومكاتب إدارية.",
+      "en": "260 m² fifth-floor executive suite ready for immediate regional operations."
+    },
+    "description": {
+      "ar": "موقع استراتيجي على مقربة من البنوك والفنادق الرئيسية في الشميساني. يتميز الجناح بأرضيات تيرازو مصقولة، خمس غرف مدراء، قاعة اجتماعات رئيسية، ومنطقة عمل مفتوحة مع 5 مواقف سيارات.",
+      "en": "Located within walking distance of major banks and business hotels in Shmeisani, this fifth-floor office offers polished terrazzo floors, five private executive rooms, an acoustic boardroom, open staff bay, and five reserved parking spaces."
+    },
+    "priceJod": 2750,
+    "areaSqm": 260,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "floor": 5,
+    "furnished": true,
+    "yearBuilt": 2022,
+    "featured": false,
+    "createdAt": "2026-11-11",
+    "coordinates": { "lat": 31.9685, "lng": 35.8998 },
+    "features": [
+      {
+        "ar": "جاهز بالتأثيث المكتبي والشبكة",
+        "en": "Furnished with workstations & fiber cabling"
+      },
+      { "ar": "5 مواقف مخصصة في الطوابق السفلية", "en": "5 dedicated basement parking spots" },
+      { "ar": "نظام إطفاء وإنذار معتمد", "en": "Certified fire suppression & building management" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "غرفة اجتماعات زجاجية داخل المكتب في الشميساني",
+          "en": "Glass executive boardroom inside Shmeisani suite"
+        }
+      },
+      {
+        "src": "/images/listings/office-shmeisani-tower.webp",
+        "alt": {
+          "ar": "المبنى الإداري في الشميساني",
+          "en": "Corporate tower facade in Shmeisani"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ ومرفق ضيافة داخلي للموظفين",
+          "en": "Dedicated pantry & hospitality zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-20",
+    "refCode": "SF-AMM-20",
+    "slug": "shmeisani-compact-advisory-office",
+    "purpose": "rent",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "shmeisani",
+    "title": {
+      "ar": "مكتب استشارات مرن بمساحة 120 م² في الشميساني",
+      "en": "Flexible 120 m² Consultancy Office in Shmeisani"
+    },
+    "summary": {
+      "ar": "وحدة مكتبية حديثة في الطابق الثالث مع موقفين وخدمات بناء كاملة.",
+      "en": "Clean 120 m² third-floor suite suited for legal, audit, or fintech teams."
+    },
+    "description": {
+      "ar": "مساحة مكتبية عملية ومضيئة في شارع تجاري رئيسي بالشميساني، تتكون من استقبال، قاعة اجتماعات، وثلاث غرف، مع خدمات صيانة وأمن مشمولة وموقفين في الكراج.",
+      "en": "Bright 120 m² office space positioned on a prominent commercial avenue in Shmeisani. Configured into reception, meeting room, and three enclosed offices with building maintenance and two garage bays included."
+    },
+    "priceJod": 1380,
+    "areaSqm": 120,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "floor": 3,
+    "furnished": false,
+    "yearBuilt": 2021,
+    "featured": false,
+    "createdAt": "2026-10-08",
+    "coordinates": { "lat": 31.9722, "lng": 35.9041 },
+    "features": [
+      {
+        "ar": "إطلالة شارع وتمديدات كهرباء وأرضيات حديثة",
+        "en": "Street exposure & updated power/data floor boxes"
+      },
+      { "ar": "موقفان خاصان في الكراج", "en": "Two covered parking spaces" },
+      { "ar": "صيانة وأمن مشترك للمبنى", "en": "24/7 lobby security & facility maintenance" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "واجهة مبنى المكاتب",
+          "en": "Modern stone commercial facade"
+        }
+      },
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "تقسيم المكتب الداخلي والإضاءة الطبيعية",
+          "en": "Partitioned office interior with daylight"
+        }
+      },
+      {
+        "src": "/images/listings/office-shmeisani-tower.webp",
+        "alt": {
+          "ar": "منظر عام للمجمع في الشميساني",
+          "en": "Corporate building exterior in Shmeisani"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-21",
+    "refCode": "SF-AMM-21",
+    "slug": "tla-al-ali-panoramic-apartment-sale",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "tla-al-ali",
+    "title": {
+      "ar": "شقة طابق رابع أخير مع روف مفتوح في تلاع العلي",
+      "en": "Top-Floor Residence with Open Roof Terrace in Tla' Al Ali"
+    },
+    "summary": {
+      "ar": "شقة 205 م² مع روف خاص بمساحة 65 م² وإطلالة واسعة على عمّان.",
+      "en": "205 m² fourth-floor home paired with a 65 m² private stone roof terrace."
+    },
+    "description": {
+      "ar": "تجمع هذه الشقة في تلاع العلي بين السعر المنطقي والمساحة الخارجية الواسعة، مع ثلاث غرف نوم، صالة كبيرة مطلة على التراس، ومطبخ واسع ومواقف مظللة.",
+      "en": "Combining strong per-square-meter value with generous outdoor living, this top-floor residence in Tla' Al Ali offers three bedrooms, a sunlit living salon opening onto a 65 m² private roof terrace, and covered parking."
+    },
+    "priceJod": 178000,
+    "areaSqm": 205,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floor": 4,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": false,
+    "createdAt": "2026-11-14",
+    "coordinates": { "lat": 31.9951, "lng": 35.8726 },
+    "features": [
+      { "ar": "روف خاص بمساحة 65 م²", "en": "65 m² private roof terrace" },
+      { "ar": "بناء حديث بعزل حراري وتدفئة", "en": "Insulated stone facade & independent heating" },
+      {
+        "ar": "سهولة وصول إلى شارع المدينة المنورة",
+        "en": "Minutes from Al-Madina Al-Munawwara St"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "تراس الروف الواسع بإطلالة على تلاع العلي",
+          "en": "Private top-floor limestone terrace overlooking Amman"
+        }
+      },
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "مبنى سكني من الحجر الأبيض في تلاع العلي",
+          "en": "Modern limestone residential building"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة المعيشة الرئيسية المتصلة بالروف",
+          "en": "Main living hall opening to terrace"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-22",
+    "refCode": "SF-AMM-22",
+    "slug": "tla-al-ali-furnished-two-bed-rent",
+    "purpose": "rent",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "tla-al-ali",
+    "title": {
+      "ar": "شقة غرفتين مفروشة بإطلالة هادئة في تلاع العلي",
+      "en": "Bright Furnished 2-Bedroom Apartment in Tla' Al Ali"
+    },
+    "summary": {
+      "ar": "شقة 115 م² مفروشة بأسلوب عملي حديث قرب الخدمات والمواصلات.",
+      "en": "Practical 115 m² furnished apartment close to retail, clinics, and transit."
+    },
+    "description": {
+      "ar": "شقة نظيفة ومرتبة في الطابق الثاني بتلاع العلي، تضم غرفتي نوم، حمامين، مطبخاً مفتوحاً مجهزاً، وتكييفاً حار/بارد مع شرفة هادئة وموقف سيارة.",
+      "en": "Well-kept second-floor furnished home in Tla' Al Ali featuring two bedrooms, two bathrooms, an equipped open kitchen, split inverter AC units, and dedicated parking."
+    },
+    "priceJod": 650,
+    "areaSqm": 115,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor": 2,
+    "furnished": true,
+    "yearBuilt": 2021,
+    "featured": false,
+    "createdAt": "2026-10-25",
+    "coordinates": { "lat": 31.9978, "lng": 35.8764 },
+    "features": [
+      { "ar": "أثاث حديث جاهز للسكن", "en": "Clean contemporary furnishings included" },
+      { "ar": "مصعد وموقف خاص للسيارة", "en": "Elevator & private parking slot" },
+      { "ar": "قريبة من الجامعات والمراكز الطبية", "en": "Near universities and medical centers" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة نوم مفروشة بإضاءة نهارية",
+          "en": "Daylit furnished bedroom"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ مجهز بأدوات حديثة",
+          "en": "Equipped modern kitchen"
+        }
+      },
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "واجهة البناء الحجري الهادئ",
+          "en": "Neat white stone residential facade"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-23",
+    "refCode": "SF-AMM-23",
+    "slug": "tla-al-ali-commercial-office-sale",
+    "purpose": "sale",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "tla-al-ali",
+    "title": {
+      "ar": "مكتب تجاري بواجهة رئيسية للبيع في تلاع العلي",
+      "en": "Main-Corridor Commercial Office Suite in Tla' Al Ali"
+    },
+    "summary": {
+      "ar": "مساحة 190 م² في مجمع تجاري حديث مناسبة للعيادات أو الشركات.",
+      "en": "190 m² commercial unit along a high-visibility business corridor."
+    },
+    "description": {
+      "ar": "وحدة تجارية مرخصة مكاتب وعيادات على شارع رئيسي نشط في تلاع العلي، بمصاعد واسعة صالحة للاستخدام الطبي أو الإداري، وإطلالة مفتوحة مع 3 مواقف مخصصة في الطابق السفلي.",
+      "en": "Licensed commercial office or clinic floor located on a high-exposure corridor in Tla' Al Ali. Features wide stretcher-compatible elevators, unobstructed corner glazing, and three deeded underground parking bays."
+    },
+    "priceJod": 245000,
+    "areaSqm": 190,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "floor": 3,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": false,
+    "createdAt": "2026-10-15",
+    "coordinates": { "lat": 31.9932, "lng": 35.8701 },
+    "features": [
+      {
+        "ar": "صالح للمكاتب أو العيادات التخصصية",
+        "en": "Zoned for offices or specialist clinics"
+      },
+      { "ar": "3 مواقف سيارات ومصاعد واسعة", "en": "3 parking bays & wide service lifts" },
+      { "ar": "واجهة زجاجية عالية الرؤية", "en": "High-visibility corner glass frontage" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "مجمع تجاري حديث بواجهات حجرية وزجاجية",
+          "en": "Contemporary commercial building facade"
+        }
+      },
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "المساحة الداخلية القابلة للتقسيم المرن",
+          "en": "Flexible office interior ready for fit-out"
+        }
+      },
+      {
+        "src": "/images/listings/office-shmeisani-tower.webp",
+        "alt": {
+          "ar": "منظور جانبي للشارع التجاري والمبنى",
+          "en": "Side elevation along commercial corridor"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-24",
+    "refCode": "SF-AMM-24",
+    "slug": "um-uthaina-stone-boutique-apartment",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "amman",
+    "neighborhood": "um-uthaina",
+    "title": {
+      "ar": "شقة بوتيك بثلاث غرف قرب الدوار الخامس في أم أذينة",
+      "en": "Boutique 3-Bedroom Limestone Residence in Um Uthaina"
+    },
+    "summary": {
+      "ar": "شقة 220 م² في الطابق الثاني بتصميم معماري هادئ وتشطيب فائق.",
+      "en": "220 m² refined apartment situated quietly between 5th and 6th Circles."
+    },
+    "description": {
+      "ar": "تقع ضمن مبنى حجري أنيق قليل الكثافة في أم أذينة، وتضم ثلاث غرف نوم ماستر، صالة واسعة متصلة بشرفة مظللة، مطبخاً مفتوحاً مع غرفة خادمة، وتدفئة تحت البلاط وتكييفاً مركزياً.",
+      "en": "Positioned inside an intimate limestone building between 5th and 6th Circles, this 220 m² residence combines three en-suite bedrooms with a sheltered terrace salon, staff room, hydronic floor heating, and concealed VRV cooling."
+    },
+    "priceJod": 295000,
+    "areaSqm": 220,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "floor": 2,
+    "furnished": false,
+    "yearBuilt": 2024,
+    "featured": true,
+    "createdAt": "2026-11-20",
+    "coordinates": { "lat": 31.9631, "lng": 35.8749 },
+    "features": [
+      { "ar": "3 غرف ماستر وتشطيب حجر رخامي", "en": "3 en-suite bedrooms & honed stone finishes" },
+      { "ar": "موقع هادئ بين الدوارين الخامس والسادس", "en": "Quiet pocket near 5th–6th Circles" },
+      { "ar": "موقفان ومستودع خاص", "en": "2 parking bays & private storage" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-abdoun-exterior.webp",
+        "alt": {
+          "ar": "واجهة مبنى سكني راقٍ في أم أذينة",
+          "en": "Refined limestone apartment building in Um Uthaina"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة معيشة مضاءة بأرضيات حجرية",
+          "en": "Sunlit living salon with limestone flooring"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ معاصر بجزيرة حجرية",
+          "en": "Minimalist island kitchen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-25",
+    "refCode": "SF-AMM-25",
+    "slug": "um-uthaina-executive-office-rent",
+    "purpose": "rent",
+    "type": "office",
+    "city": "amman",
+    "neighborhood": "um-uthaina",
+    "title": {
+      "ar": "مكتب شركات حديث بإطلالة شارع هادئة في أم أذينة",
+      "en": "Turnkey Boutique Office Suite in Um Uthaina"
+    },
+    "summary": {
+      "ar": "مكتب 175 م² في الطابق الأول مقسم باحترافية مع استقبال وقاعة اجتماعات.",
+      "en": "175 m² first-floor commercial office with bespoke joinery and glass meeting bay."
+    },
+    "description": {
+      "ar": "مكتب جاهز للشركات الاستشارية أو مكاتب المحاماة في أم أذينة على مقربة من الفنادق والمصارف. يتضمن تشطيبات خشبية عازلة للصوت، نظام دخول إلكتروني، وثلاثة مواقف سيارات.",
+      "en": "Designed for advisory firms, family offices, or diplomatic services near 5th Circle hotels and banks. Features acoustic oak slat walls, digital access control, high-speed fiber infrastructure, and three parking bays."
+    },
+    "priceJod": 1950,
+    "areaSqm": 175,
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "floor": 1,
+    "furnished": false,
+    "yearBuilt": 2023,
+    "featured": false,
+    "createdAt": "2026-11-02",
+    "coordinates": { "lat": 31.9648, "lng": 35.8774 },
+    "features": [
+      { "ar": "تشطيبات خشبية عازلة للصوت", "en": "Acoustic timber slat wall systems" },
+      { "ar": "3 مواقف خاصة في الكراج", "en": "3 underground parking bays" },
+      { "ar": "قريب من الدوار الخامس وشارع مكة", "en": "Immediate access to 5th Circle" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "المبنى التجاري الأنيق في أم أذينة",
+          "en": "Contemporary stone and glass commercial building in Um Uthaina"
+        }
+      },
+      {
+        "src": "/images/listings/office-interior-suite.webp",
+        "alt": {
+          "ar": "التصميم الداخلي للمكتب وقاعة الاجتماعات",
+          "en": "Executive office interior with meeting room"
+        }
+      },
+      {
+        "src": "/images/listings/office-shmeisani-tower.webp",
+        "alt": {
+          "ar": "مدخل المبنى التجاري والمرافق المحيطة",
+          "en": "Building lobby frontage and surrounding street"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-26",
+    "refCode": "SF-AMM-26",
+    "slug": "um-uthaina-mixed-use-corner-land",
+    "purpose": "sale",
+    "type": "land",
+    "city": "amman",
+    "neighborhood": "um-uthaina",
+    "title": {
+      "ar": "قطعة أرض تجاري ضمن سكني استثمارية في أم أذينة",
+      "en": "Mixed-Use Investment Land Parcel in Um Uthaina"
+    },
+    "summary": {
+      "ar": "قطعة استثمارية 860 م² قرب الدوار السادس مناسبة لمجمع مكاتب بوتيك.",
+      "en": "860 m² prime commercial-residential corner plot near 6th Circle."
+    },
+    "description": {
+      "ar": "فرصة استثمارية نادرة في أم أذينة بمساحة 860 م²، مناسبة لبناء مبنى مكاتب إدارية حديث أو مشروع متعدد الاستخدامات بموقع محوري يخدم غرب ووسط عمّان.",
+      "en": "Strategic 860 m² development parcel near 6th Circle carrying mixed commercial-office potential. Well suited for a modern boutique office building or diplomatic annex serving West and Central Amman."
+    },
+    "priceJod": 1050000,
+    "areaSqm": 860,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "floor": null,
+    "furnished": null,
+    "yearBuilt": null,
+    "featured": false,
+    "createdAt": "2026-10-10",
+    "coordinates": { "lat": 31.9614, "lng": 35.8721 },
+    "features": [
+      { "ar": "موقع محوري قرب الدوار السادس", "en": "Prime location off 6th Circle" },
+      { "ar": "تنظيم يسمح بمكاتب ومبنى إداري", "en": "Commercial-office zoning eligibility" },
+      { "ar": "واجهة مرئية وسهولة مداخل ومخارج", "en": "Wide frontage with effortless ingress" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/land-khalda-plot.webp",
+        "alt": {
+          "ar": "قطعة أرض تجارية مستوية داخل النسيج الحضري",
+          "en": "Level urban parcel framed by perimeter stone walls"
+        }
+      },
+      {
+        "src": "/images/listings/office-um-uthaina.webp",
+        "alt": {
+          "ar": "الطابع المعماري التجاري المجاور في أم أذينة",
+          "en": "Neighboring commercial architecture in Um Uthaina"
+        }
+      },
+      {
+        "src": "/images/listings/int-terrace-penthouse.webp",
+        "alt": {
+          "ar": "النسيج العمراني المحيط في عمّان",
+          "en": "Urban context across Amman hills"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-27",
+    "refCode": "SF-AQB-27",
+    "slug": "aqaba-tala-bay-marina-villa",
+    "purpose": "sale",
+    "type": "villa",
+    "city": "aqaba",
+    "neighborhood": "aqaba-tala",
+    "title": {
+      "ar": "فيلا ساحلية مطلة على المرسى والبحر الأحمر في العقبة",
+      "en": "Waterfront Marina Villa on the Red Sea in Aqaba"
+    },
+    "summary": {
+      "ar": "فيلا 380 م² بإطلالة مباشرة على مرسى تالا باي مع مسبح خاص وتراس مظلل.",
+      "en": "380 m² Red Sea residence overlooking Tala Bay Marina with private pool deck."
+    },
+    "description": {
+      "ar": "فيلا مصممة لأجواء البحر الأحمر الدافئة في تالا باي بالعقبة، تضم أربع غرف نوم، صالة مفتوحة على تراس المسبح والمارينا، تكييفاً مركزياً عالي الكفاءة، ومظلات خارجية مقاومة للملوحة.",
+      "en": "Engineered for year-round Red Sea living in Tala Bay, Aqaba, this 380 m² waterfront villa offers four bedrooms, marina-facing pool terrace, marine-grade aluminum glazing, high-efficiency cooling, and direct promenade access."
+    },
+    "priceJod": 520000,
+    "areaSqm": 380,
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "floor": null,
+    "furnished": true,
+    "yearBuilt": 2023,
+    "featured": true,
+    "createdAt": "2026-11-25",
+    "coordinates": { "lat": 29.4098, "lng": 34.9742 },
+    "features": [
+      { "ar": "إطلالة مباشرة على المرسى والبحر الأحمر", "en": "Direct Red Sea & marina frontage" },
+      { "ar": "مسبح خاص وتراس شواء مظلل", "en": "Private plunge pool & shaded dining deck" },
+      {
+        "ar": "مفروشة بالكامل بتجهيز مقاوم للرطوبة",
+        "en": "Turnkey furnished with coastal finishes"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/villa-dabouq-estate.webp",
+        "alt": {
+          "ar": "فيلا ساحلية بيضاء مع مسبح وتراسات خارجية في تالا باي العقبة",
+          "en": "White stone waterfront villa with pool deck in Tala Bay, Aqaba"
+        }
+      },
+      {
+        "src": "/images/listings/land-aqaba-coastal.webp",
+        "alt": {
+          "ar": "إطلالة خليج العقبة والبحر الأحمر وجبال الجنوب",
+          "en": "View across Aqaba Bay, Red Sea waters, and coastal mountains"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة معيشة هادئة ومبردة بنوافذ بانورامية",
+          "en": "Bright cool living space with panoramic sliders"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-28",
+    "refCode": "SF-AQB-28",
+    "slug": "aqaba-coastal-development-parcel",
+    "purpose": "sale",
+    "type": "land",
+    "city": "aqaba",
+    "neighborhood": "aqaba-tala",
+    "title": {
+      "ar": "أرض استثمارية مطلة على خليج العقبة والجبال",
+      "en": "Coastal Development Parcel Overlooking Aqaba Bay"
+    },
+    "summary": {
+      "ar": "قطعة أرض 1,600 م² مناسبة لمشروع شقق فندقية أو منتجع خاص في العقبة.",
+      "en": "1,600 m² elevated coastal land ideal for boutique hospitality or private compound."
+    },
+    "description": {
+      "ar": "تطل هذه القطعة على مياه خليج العقبة الصافية وجبال الجنوب، ضمن المنطقة الاقتصادية الخاصة، مع وصول مباشر من الطريق الساحلي وتجهيز تخطيطي لمشروع سياحي أو سكني منخفض الكثافة.",
+      "en": "Set within the Aqaba Special Economic Zone with panoramic bay and mountain vistas, this 1,600 m² parcel enjoys direct coastal road access and suits a boutique hospitality villa cluster or resort residence."
+    },
+    "priceJod": 410000,
+    "areaSqm": 1600,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "floor": null,
+    "furnished": null,
+    "yearBuilt": null,
+    "featured": false,
+    "createdAt": "2026-10-18",
+    "coordinates": { "lat": 29.4372, "lng": 34.9831 },
+    "features": [
+      {
+        "ar": "ضمن منطقة العقبة الاقتصادية الخاصة",
+        "en": "Aqaba Special Economic Zone advantages"
+      },
+      { "ar": "إطلالة بحرية بانورامية غير محجوبة", "en": "Unobstructed Red Sea bay panorama" },
+      { "ar": "وصول مباشر من الشارع الساحلي", "en": "Direct coastal highway frontage" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/land-aqaba-coastal.webp",
+        "alt": {
+          "ar": "أرض ساحلية مطلة على البحر الأحمر وجبال العقبة",
+          "en": "Coastal land parcel overlooking Red Sea bay and Aqaba mountains"
+        }
+      },
+      {
+        "src": "/images/listings/villa-dabouq-estate.webp",
+        "alt": {
+          "ar": "نموذج العمارة الساحلية المجاورة في العقبة",
+          "en": "Neighboring waterfront development style in Aqaba"
+        }
+      },
+      {
+        "src": "/images/listings/land-dabouq-hillside.webp",
+        "alt": {
+          "ar": "التدرج الطبيعي للأرض والمحيط الجبلي",
+          "en": "Natural desert-limestone terrain contour"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-29",
+    "refCode": "SF-IRB-29",
+    "slug": "irbid-university-corridor-apartment-sale",
+    "purpose": "sale",
+    "type": "apartment",
+    "city": "irbid",
+    "neighborhood": "irbid-university",
+    "title": {
+      "ar": "شقة حجرية حديثة بثلاث غرف قرب الجامعة في إربد",
+      "en": "Modern 3-Bedroom Stone Apartment in East Irbid"
+    },
+    "summary": {
+      "ar": "مساحة 175 م² في مبنى حجري هادئ وتشطيب حديث في إربد.",
+      "en": "175 m² third-floor limestone residence near Irbid's university and medical corridor."
+    },
+    "description": {
+      "ar": "شقة عائلية حديثة البناء في الحي الشرقي بإربد، تتميز بواجهة حجرية متقنة، ثلاث غرف نوم واسعة، مطبخ راكب، تدفئة مستقلة، وبنية تحتية هادئة قريبة من الجامعات والمجمعات التجارية.",
+      "en": "Freshly completed family residence in Irbid's sought-after eastern corridor, featuring dressed limestone cladding, three generous bedrooms, a fitted kitchen, independent heating, and convenient proximity to universities and regional highways."
+    },
+    "priceJod": 118000,
+    "areaSqm": 175,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floor": 3,
+    "furnished": false,
+    "yearBuilt": 2024,
+    "featured": false,
+    "createdAt": "2026-11-17",
+    "coordinates": { "lat": 32.5368, "lng": 35.8594 },
+    "features": [
+      { "ar": "حجر أردني معزول وزجاج مزدوج", "en": "Insulated stone cladding & double glazing" },
+      { "ar": "مصعد حديث وموقف خاص", "en": "Modern elevator & allocated parking" },
+      { "ar": "خزان ماء إضافي وسخان شمسي", "en": "Extra water storage & solar heater" }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "عمارة سكنية حديثة من الحجر الأبيض في إربد",
+          "en": "Modern white limestone apartment building in Irbid"
+        }
+      },
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "صالة معيشة مضاءة بتشطيب نظيف",
+          "en": "Bright main living room with clean finishes"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ واسع جاهز للاستخدام",
+          "en": "Well-proportioned contemporary kitchen"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lst-30",
+    "refCode": "SF-IRB-30",
+    "slug": "irbid-furnished-studio-apartment-rent",
+    "purpose": "rent",
+    "type": "apartment",
+    "city": "irbid",
+    "neighborhood": "irbid-university",
+    "title": {
+      "ar": "شقة غرفة وصالة مفروشة قرب شارع الجامعة في إربد",
+      "en": "Furnished 1-Bedroom Apartment near University St, Irbid"
+    },
+    "summary": {
+      "ar": "وحدة 78 م² مفروشة بعناية ومناسبة للأكاديميين والأطباء المقيمين.",
+      "en": "78 m² turnkey furnished suite suited for faculty, medical residents, or researchers."
+    },
+    "description": {
+      "ar": "شقة هادئة ومفروشة بالكامل في الطابق الثاني قرب شارع الجامعة بإربد، تشمل غرفة نوم مستقلة، صالة مع ركن دراسة، مطبخاً مجهزاً، وتكييفاً وإنترنت فايبر.",
+      "en": "Quiet second-floor furnished suite off University Street in Irbid, tailored for academic faculty or hospital staff. Includes a bright bedroom, study nook, equipped kitchenette, inverter AC, and fiber internet connectivity."
+    },
+    "priceJod": 420,
+    "areaSqm": 78,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor": 2,
+    "furnished": true,
+    "yearBuilt": 2022,
+    "featured": false,
+    "createdAt": "2026-11-04",
+    "coordinates": { "lat": 32.5391, "lng": 35.8548 },
+    "features": [
+      {
+        "ar": "أثاث كامل مع مكتب للدراسة والعمل",
+        "en": "Complete furnishing including study desk"
+      },
+      { "ar": "ألياف ضوئية ومكيف حار/بارد", "en": "Fiber-ready & inverter climate control" },
+      {
+        "ar": "مبنى هادئ مخصص للعائلات والأكاديميين",
+        "en": "Quiet residential building near campus"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/listings/int-living-limestone.webp",
+        "alt": {
+          "ar": "غرفة نوم مستقلة ومرتبة بإضاءة نهارية",
+          "en": "Neat furnished bedroom with natural daylight"
+        }
+      },
+      {
+        "src": "/images/listings/apt-sweifieh-modern.webp",
+        "alt": {
+          "ar": "واجهة المبنى السكني في إربد",
+          "en": "Residential stone facade in Irbid"
+        }
+      },
+      {
+        "src": "/images/listings/int-kitchen-modern.webp",
+        "alt": {
+          "ar": "مطبخ حديث مدمج ومجهز",
+          "en": "Equipped compact kitchen"
+        }
+      }
+    ]
+  }
+]
