@@ -8,7 +8,8 @@ A bilingual Arabic-first (RTL) and English (LTR) static real estate portal for a
 
 ## Live Demo
 
-- **Deployment target:** Static export (`out/`) built for `$0` hosting on **Cloudflare Pages** or **Netlify** (deployment link pending hosting configuration).
+- **Live Site:** https://al-safh-realty.pages.dev
+- **Hosting:** Static export (`out/`) deployed on **Cloudflare Pages** (`$0` tier).
 - Preview locally from the static build:
   ```bash
   pnpm build
