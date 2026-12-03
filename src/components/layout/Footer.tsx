@@ -38,7 +38,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/"
-                  className="inline-flex min-h-[44px] items-center hover:text-[var(--accent-primary)]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('home')}
                 </Link>
@@ -46,7 +46,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/listings"
-                  className="inline-flex min-h-[44px] items-center hover:text-[var(--accent-primary)]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('listings')}
                 </Link>
@@ -54,7 +54,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/saved"
-                  className="inline-flex min-h-[44px] items-center hover:text-[var(--accent-primary)]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('saved')}
                 </Link>
@@ -62,7 +62,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="inline-flex min-h-[44px] items-center hover:text-[var(--accent-primary)]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center hover:text-[var(--accent-primary)]"
                 >
                   {tNav('contact')}
                 </Link>
