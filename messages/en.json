@@ -35,8 +35,15 @@
     "savedCountLabel": "Saved properties: {count}"
   },
   "home": {
-    "heroTitle": "Curated properties across Amman's limestone hills and corridors",
+    "heroTitle": "Curated properties across Amman's limestone hills",
     "heroSubtitle": "Data-forward residential, office, and land brokerage grounded in transparent JOD pricing across Amman, Aqaba, and Irbid.",
+    "heroSlides": {
+      "switcherLabel": "Flagship residences showcase",
+      "openDossier": "Open dossier",
+      "slide1Alt": "Contemporary white dressed Amman limestone terrace residence framed by olive trees and basalt walls in Abdoun",
+      "slide2Alt": "Twilight view of a cantilevered pale Jordanian limestone pavilion villa with reflection pool in Dabouq",
+      "slide3Alt": "Late afternoon architectural view of a carved white stone and glass Grade-A office tower in Shmeisani"
+    },
     "quickSearch": {
       "label": "Quick property search",
       "purposeLabel": "Purpose",
@@ -44,13 +51,18 @@
       "neighborhoodLabel": "Neighborhood",
       "allTypes": "All property types",
       "allNeighborhoods": "All neighborhoods",
-      "searchAction": "View listings"
+      "searchAction": "View listings",
+      "exploreMap": "Explore on Map"
     },
     "metrics": {
       "curatedCount": "Verified-spec listings",
       "corridorsCount": "Key Jordanian corridors",
       "currencyLabel": "Clear JOD pricing & stats",
-      "mapLabel": "Synced map exploration"
+      "mapLabel": "Synced map exploration",
+      "curatedShort": "Curated Residences",
+      "corridorsShort": "Corridors",
+      "currencyShort": "JOD Pricing",
+      "mapShort": "Live Map"
     },
     "featured": {
       "title": "Featured listings this week",
@@ -59,10 +71,12 @@
     },
     "neighborhoods": {
       "title": "Amman neighborhoods & regional corridors",
-      "subtitle": "Live snapshot of available inventory and average asking rate per square meter for sale listings.",
+      "subtitle": "Select any corridor to preview asking rates per square meter and launch directly into the filtered explorer or map.",
       "listingsCount": "{count, plural, zero {No listings} one {1 listing} other {# listings}}",
       "avgPerSqm": "Avg. sale rate",
-      "exploreArea": "Explore area",
+      "saleRentSplit": "For sale / rent",
+      "exploreArea": "View {name}",
+      "exploreOnMap": "Explore on Map",
       "onDemand": "By inquiry"
     },
     "advisory": {
@@ -202,7 +216,7 @@
     "annualRent": "Annual lease total",
     "securityDeposit": "Suggested refundable deposit (1 month)",
     "monthlyRent": "Monthly rent",
-    "estimateNotice": "Estimate only — not a bank offer or credit commitment. Actual financing terms depend on Jordanian lender underwriting.",
+    "estimateNotice": "Estimate only: not a bank offer or credit commitment. Actual financing terms depend on Jordanian lender underwriting.",
     "propertyPrice": "Listed property price",
     "downPayment": "Down payment",
     "interestRate": "Annual rate (%)",
@@ -249,7 +263,7 @@
     },
     "messageLabel": "Message",
     "messagePlaceholder": "Preferred viewing dates or specific criteria...",
-    "messagePrefilled": "I would like to schedule a viewing or receive additional details for: {title} ({ref}) — {url}",
+    "messagePrefilled": "I would like to schedule a viewing or receive additional details for: {title} ({ref}), {url}",
     "submitButton": "Submit demo request",
     "validationError": "Please enter your name, a valid phone number, and a brief message.",
     "successTitle": "Demo request recorded locally",
@@ -266,7 +280,7 @@
     "exploreTitle": "Explore",
     "corridorsTitle": "Key corridors",
     "contactTitle": "Contact",
-    "copyright": "© {year} Al-Safh Realty — Portfolio demonstration for Jordan.",
+    "copyright": "© {year} Al-Safh Realty. Portfolio demonstration for Jordan.",
     "credit": "Made by Hayderov",
     "dataCredit": "Maps powered by MapLibre GL JS & OpenFreeMap (© OpenStreetMap)."
   },

@@ -92,7 +92,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
   {
     id: 'aqaba-tala',
     city: 'aqaba',
-    name: { ar: 'العقبة — تالا باي والميناء', en: 'Aqaba — Coastal & Marina' },
+    name: { ar: 'العقبة، تالا باي والميناء', en: 'Aqaba, Coastal & Marina' },
     descriptor: {
       ar: 'فلل ساحلية وشقق عطلات وأراضٍ استثمارية على البحر الأحمر',
       en: 'Red Sea waterfront residences and coastal investment plots',
@@ -103,7 +103,7 @@ export const NEIGHBORHOODS: NeighborhoodMeta[] = [
   {
     id: 'irbid-university',
     city: 'irbid',
-    name: { ar: 'إربد — الحي الشرقي والجامعة', en: 'Irbid — University & East' },
+    name: { ar: 'إربد، الحي الشرقي والجامعة', en: 'Irbid, University & East' },
     descriptor: {
       ar: 'مساكن حديثة ومكاتب وأراضٍ استثمارية في شمال المملكة',
       en: 'Modern stone residences and plots across northern Jordan',

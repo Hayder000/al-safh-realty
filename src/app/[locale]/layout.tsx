@@ -1,6 +1,11 @@
 import type { ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { IBM_Plex_Sans_Arabic, Plus_Jakarta_Sans } from 'next/font/google';
+import {
+  IBM_Plex_Mono,
+  IBM_Plex_Sans_Arabic,
+  Instrument_Serif,
+  Plus_Jakarta_Sans,
+} from 'next/font/google';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -11,6 +16,22 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import '../globals.css';
 
+const instrumentSerif = Instrument_Serif({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-instrument-serif',
+  display: 'swap',
+  preload: false,
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-ibm-plex-mono',
+  display: 'swap',
+  preload: false,
+});
+
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-plus-jakarta',
@@ -19,7 +40,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic'],
-  weight: ['400', '600', '700'],
+  weight: ['400', '700'],
   variable: '--font-ibm-plex-arabic',
   display: 'swap',
 });
@@ -87,7 +108,11 @@ export default async function LocaleLayout({
   const dir = locale === 'ar' ? 'rtl' : 'ltr';
 
   return (
-    <html lang={locale} dir={dir} className={`${plusJakarta.variable} ${ibmPlexArabic.variable}`}>
+    <html
+      lang={locale}
+      dir={dir}
+      className={`${instrumentSerif.variable} ${ibmPlexMono.variable} ${plusJakarta.variable} ${ibmPlexArabic.variable}`}
+    >
       <body className="flex min-h-svh flex-col antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <a

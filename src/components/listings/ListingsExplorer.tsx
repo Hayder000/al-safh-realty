@@ -53,7 +53,9 @@ export function ListingsExplorer() {
   const results = useMemo(() => filterAndSortListings(filters), [filters]);
   const activeCount = useMemo(() => countActiveFilters(filters), [filters]);
 
-  const [mobileView, setMobileView] = useState<'list' | 'map'>('list');
+  const [mobileView, setMobileView] = useState<'list' | 'map'>(() =>
+    searchParams.get('view') === 'map' ? 'map' : 'list',
+  );
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focusTrigger, setFocusTrigger] = useState<{ id: string; nonce: number } | null>(null);

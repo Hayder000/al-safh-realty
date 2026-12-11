@@ -230,37 +230,59 @@ test.describe('Al-Safh Realty core user flows', () => {
     }
   });
 
-  test('landing credibility metrics appear above search form and advisory section precedes featured listings', async ({
+  test('flagship home hero switcher, transparent header transition, docked map CTA, and spotlight work across AR/EN', async ({
     page,
+    isMobile,
   }) => {
     for (const locale of ['ar', 'en']) {
       await page.goto(`/${locale}/`);
 
-      const metricsBar = page.getByTestId('landing-metrics-bar');
-      const heroForm = page.locator('main section form').first();
-      const advisorySection = page.getByTestId('advisory-metrics-section');
-      const featuredHeading = page.locator('#featured-heading');
+      const header = page.locator('header');
+      await expect(header).toHaveAttribute('data-transparent-header', 'true');
 
-      await expect(metricsBar).toBeVisible();
-      await expect(advisorySection).toBeVisible();
-      await expect(featuredHeading).toBeVisible();
+      const telemetry = page.getByTestId('hero-telemetry-line');
+      await expect(telemetry).toBeVisible();
+      await expect(telemetry).toContainText('30');
+      await expect(telemetry).toContainText('10');
 
-      const metricsBox = await metricsBar.boundingBox();
-      const formBox = await heroForm.boundingBox();
-      const advisoryBox = await advisorySection.boundingBox();
-      const featuredBox = await featuredHeading.boundingBox();
+      const titleBefore = await page.getByTestId('hero-active-title').innerText();
+      await page.getByTestId('hero-slide-tab-02').click();
+      await expect(page.getByTestId('hero-slide-tab-02')).toHaveAttribute('aria-pressed', 'true');
+      const titleAfter = await page.getByTestId('hero-active-title').innerText();
+      expect(titleAfter).not.toEqual(titleBefore);
 
-      expect(metricsBox).not.toBeNull();
-      expect(formBox).not.toBeNull();
-      expect(advisoryBox).not.toBeNull();
-      expect(featuredBox).not.toBeNull();
+      await expect(page.getByTestId('hero-active-dossier-link')).toHaveAttribute(
+        'href',
+        new RegExp(`/${locale}/listings/dabouq-limestone-estate-villa/`),
+      );
 
-      expect(metricsBox!.y).toBeLessThan(formBox!.y);
-      expect(advisoryBox!.y).toBeLessThan(featuredBox!.y);
+      await page.evaluate(() => window.scrollTo(0, 620));
+      await expect(header).toHaveAttribute('data-transparent-header', 'false');
+
+      await expect(page.getByTestId('featured-section')).toBeVisible();
+
+      const dabouqTab = page.getByTestId('corridor-tab-dabouq');
+      await dabouqTab.scrollIntoViewIfNeeded();
+      await dabouqTab.click();
+      await expect(dabouqTab).toHaveAttribute('aria-pressed', 'true');
+      await expect(page.getByTestId('corridor-spotlight-map-link')).toHaveAttribute(
+        'href',
+        new RegExp(`/${locale}/listings/\\?neighborhood=dabouq&view=map`),
+      );
+
+      await expect(page.getByTestId('advisory-footnote-section')).toBeVisible();
+    }
+
+    await page.goto('/en/');
+    await page.getByTestId('hero-explore-map-link').click();
+    await expect(page).toHaveURL(/\/en\/listings\/\?view=map/);
+    await expect(page.getByTestId('listings-map-canvas')).toBeVisible();
+    if (isMobile) {
+      await expect(page.getByTestId('mobile-view-map')).toHaveAttribute('aria-pressed', 'true');
     }
   });
 
-  test('all 30 listings and 10 neighborhoods use distinct local images without reuse', async () => {
+  test('all 30 listings and 10 neighborhoods use distinct local images and dedicated hero photos exist', async () => {
     const listingsPath = path.resolve(process.cwd(), 'src/data/listings.json');
     const neighborhoodsPath = path.resolve(process.cwd(), 'src/data/neighborhoods.ts');
     const listings = JSON.parse(fs.readFileSync(listingsPath, 'utf8')) as Array<{
@@ -283,7 +305,16 @@ test.describe('Al-Safh Realty core user flows', () => {
       }
     }
 
-    const allSrcs = [...listingImgSrcs, ...neighborhoodImgs];
+    const heroImgs = [
+      '/images/hero/hero-01.webp',
+      '/images/hero/hero-01-sm.webp',
+      '/images/hero/hero-02.webp',
+      '/images/hero/hero-02-sm.webp',
+      '/images/hero/hero-03.webp',
+      '/images/hero/hero-03-sm.webp',
+    ];
+
+    const allSrcs = [...listingImgSrcs, ...neighborhoodImgs, ...heroImgs];
     expect(new Set(allSrcs).size).toBe(allSrcs.length);
 
     for (const src of allSrcs) {

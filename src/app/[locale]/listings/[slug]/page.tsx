@@ -110,7 +110,7 @@ export default async function ListingDetailPage({
     },
     {
       label: tDetail('cityLabel'),
-      value: `${tProp(`cities.${listing.city}`)} — ${getLocalizedText(neighborhood.name, resolved)}`,
+      value: `${tProp(`cities.${listing.city}`)} / ${getLocalizedText(neighborhood.name, resolved)}`,
     },
     {
       label: tDetail('areaLabel'),
@@ -238,7 +238,7 @@ export default async function ListingDetailPage({
               {title}
             </h1>
             <p className="mt-1.5 text-sm font-medium text-[var(--text-secondary)]">
-              {getLocalizedText(neighborhood.name, resolved)} — {tProp(`cities.${listing.city}`)}
+              {getLocalizedText(neighborhood.name, resolved)} / {tProp(`cities.${listing.city}`)}
             </p>
 
             <div className="mt-5 flex flex-wrap items-baseline gap-4 lg:hidden">

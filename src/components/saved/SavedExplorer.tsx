@@ -43,7 +43,7 @@ export function SavedExplorer() {
     const lines = savedListings
       .map(
         (item) =>
-          `- ${getLocalizedText(item.title, locale)} (${item.refCode}) — ${formatJod(item.priceJod, locale)} — ${baseUrl}/${locale}/listings/${item.slug}/`,
+          `- ${getLocalizedText(item.title, locale)} (${item.refCode}), ${formatJod(item.priceJod, locale)} (${baseUrl}/${locale}/listings/${item.slug}/)`,
       )
       .join('\n');
     return buildWhatsAppUrl(t('shortlistTemplate', { items: lines }));

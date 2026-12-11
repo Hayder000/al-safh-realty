@@ -89,7 +89,7 @@ export function ContactWorkspace() {
               </Link>
             </p>
             <p className="text-xs text-[var(--text-secondary)] tabular-nums">
-              {attachedListing.refCode} — {formatJod(attachedListing.priceJod, locale)}
+              {attachedListing.refCode} / {formatJod(attachedListing.priceJod, locale)}
             </p>
           </div>
           <Button

@@ -16,6 +16,7 @@ interface ListingCardProps {
   listing: Listing;
   priority?: boolean;
   headingLevel?: 'h2' | 'h3';
+  variant?: 'default' | 'lead' | 'compact';
   isHighlighted?: boolean;
   onHoverChange?: (listingId: string | null) => void;
   onLocate?: (listing: Listing) => void;
@@ -25,6 +26,7 @@ export function ListingCard({
   listing,
   priority = false,
   headingLevel = 'h3',
+  variant = 'default',
   isHighlighted = false,
   onHoverChange,
   onLocate,
@@ -51,6 +53,9 @@ export function ListingCard({
         ? t('groundFloor')
         : t('floorNumber', { floor: listing.floor });
 
+  const isLead = variant === 'lead';
+  const isCompact = variant === 'compact';
+
   return (
     <article
       data-testid={`listing-card-${listing.id}`}
@@ -60,12 +65,20 @@ export function ListingCard({
       onBlurCapture={() => onHoverChange?.(null)}
       className={cn(
         'card-hover-frame group flex flex-col overflow-hidden rounded-[8px] border bg-[var(--bg-surface)]',
+        isLead && 'h-full lg:grid lg:grid-cols-12 lg:items-stretch',
+        isCompact && 'sm:grid sm:grid-cols-12 sm:items-stretch',
         isHighlighted
           ? 'border-[var(--accent-primary)] ring-2 ring-[var(--accent-primary)]/20'
           : 'border-[var(--border-rule)]',
       )}
     >
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]">
+      <div
+        className={cn(
+          'relative aspect-[16/10] w-full overflow-hidden bg-[var(--bg-muted)]',
+          isLead && 'lg:col-span-7 lg:aspect-auto lg:min-h-[340px]',
+          isCompact && 'sm:col-span-5 sm:aspect-auto sm:min-h-[190px]',
+        )}
+      >
         {cover ? (
           <Link href={`/listings/${listing.slug}/`} className="block h-full w-full">
             <Image
@@ -91,13 +104,15 @@ export function ListingCard({
             >
               {t(`purposes.${listing.purpose}`)}
             </Badge>
-            <Badge
-              variant="neutral"
-              className="bg-[var(--bg-surface)]/95 text-[var(--text-primary)]"
-            >
-              {t(`types.${listing.type}`)}
-            </Badge>
-            {listing.featured ? (
+            {!isCompact ? (
+              <Badge
+                variant="neutral"
+                className="bg-[var(--bg-surface)]/95 text-[var(--text-primary)]"
+              >
+                {t(`types.${listing.type}`)}
+              </Badge>
+            ) : null}
+            {listing.featured && !isCompact ? (
               <Badge variant="accent" className="bg-[var(--accent-soft)]/95">
                 {t('featuredBadge')}
               </Badge>
@@ -127,10 +142,16 @@ export function ListingCard({
         </div>
       </div>
 
-      <div className="flex flex-1 flex-col p-4 sm:p-5">
+      <div
+        className={cn(
+          'flex flex-1 flex-col',
+          isLead ? 'p-4 sm:p-6 lg:col-span-5' : isCompact ? 'p-4 sm:col-span-7' : 'p-4 sm:p-5',
+        )}
+      >
         <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-secondary)]">
           <span className="font-medium text-[var(--text-primary)]">
             {getLocalizedText(neighborhood.name, locale)}
+            {isCompact ? ` / ${t(`types.${listing.type}`)}` : null}
           </span>
           <span className="font-mono text-[11px] tracking-tight text-[var(--text-secondary)]">
             {listing.refCode}
@@ -138,7 +159,12 @@ export function ListingCard({
         </div>
 
         <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
-          <p className="text-xl font-bold tracking-tight text-[var(--text-primary)] tabular-nums">
+          <p
+            className={cn(
+              'font-bold tracking-tight text-[var(--text-primary)] tabular-nums',
+              isLead ? 'text-2xl' : 'text-xl',
+            )}
+          >
             {priceText}
             {listing.purpose === 'rent' ? (
               <span className="ms-1.5 text-xs font-medium text-[var(--text-secondary)]">
@@ -153,7 +179,12 @@ export function ListingCard({
           ) : null}
         </div>
 
-        <Heading className="mt-2 line-clamp-2 text-base leading-snug font-semibold text-[var(--text-primary)]">
+        <Heading
+          className={cn(
+            'mt-2 line-clamp-2 leading-snug font-semibold text-[var(--text-primary)]',
+            isLead ? 'text-lg sm:text-xl' : 'text-base',
+          )}
+        >
           <Link
             href={`/listings/${listing.slug}/`}
             className="smooth-interactive inline-flex min-h-[46px] min-w-[46px] items-center hover:text-[var(--accent-primary)] focus-visible:underline"
@@ -162,7 +193,12 @@ export function ListingCard({
           </Link>
         </Heading>
 
-        <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+        <p
+          className={cn(
+            'mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)]',
+            isLead ? 'line-clamp-3' : isCompact ? 'line-clamp-1' : 'line-clamp-2',
+          )}
+        >
           {getLocalizedText(listing.summary, locale)}
         </p>
 

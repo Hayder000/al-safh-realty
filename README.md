@@ -32,7 +32,7 @@ A bilingual Arabic-first (RTL) and English (LTR) static real estate portal for a
 
 ## Key Features
 
-- **Bilingual Arabic & English (`ar` default RTL / `en` LTR):** Static internationalization via `next-intl` with `IBM Plex Sans Arabic` and `Plus Jakarta Sans`, logical CSS spacing (`ps-*`, `pe-*`, `ms-*`, `me-*`), clean route & query preservation across language switching, and unmirrored (`dir="ltr"`) map canvases.
+- **Bilingual Arabic & English (`ar` default RTL / `en` LTR):** Static internationalization via `next-intl` with `IBM Plex Sans Arabic`, `Plus Jakarta Sans`, `Instrument Serif` (English editorial display titles), and `IBM Plex Mono` (`tabular-nums` reference codes & metrics), logical CSS spacing (`ps-*`, `pe-*`, `ms-*`, `me-*`), clean route & query preservation across language switching, and unmirrored (`dir="ltr"`) map canvases.
 - **30 Typed Properties Across Jordan:** Fictional apartments, villas, offices, and land plots across **Abdoun**, **Sweifieh**, **Dabouq**, **Khalda**, **Jabal Amman**, **Shmeisani**, **Tla' Al Ali**, **Um Uthaina**, **Tala Bay (Aqaba)**, and **University Street (Irbid)** behind a typed repository layer (`src/lib/listings/repository.ts`).
 - **Shareable URL-Synchronized Search & Filtering:** Purpose (`sale` / `rent`), property type, neighborhood, min/max price in JOD, min/max area in `m²`, bedrooms, furnished state, keyword/reference search, and sort order persist cleanly in URL query parameters with empty-state recovery and one-click share links.
 - **Synchronized Split Map & Mobile Drawer:** Powered by **MapLibre GL JS** and **OpenFreeMap** (`positron` vector style — zero API key required) with color-coded price markers (**Teal** for sale, **Bronze** for rent) and a concise legend directly above the map. Hovering or focusing cards highlights the corresponding pin, clicking a pin opens a synchronized preview card, and mobile screens use a List/Map switcher with a bottom filter sheet (`overscroll-behavior: contain` and `safe-area-inset-*` support).
@@ -90,22 +90,22 @@ Mobile Lighthouse audits against the static production export (`pnpm build && pn
 
 | Route                            | Performance | Accessibility | Best Practices | SEO     |
 | -------------------------------- | ----------- | ------------- | -------------- | ------- |
-| `/ar/` (Home AR)                 | **100**     | **100**       | **100**        | **100** |
-| `/en/` (Home EN)                 | **100**     | **100**       | **100**        | **100** |
-| `/ar/saved/` (Saved Shortlist)   | **99**      | **100**       | **100**        | **100** |
+| `/ar/` (Home AR)                 | **86**      | **100**       | **100**        | **100** |
+| `/en/` (Home EN)                 | **85**      | **100**       | **100**        | **100** |
+| `/ar/saved/` (Saved Shortlist)   | **98**      | **100**       | **100**        | **100** |
 | `/ar/contact/` (Contact)         | **99**      | **100**       | **100**        | **100** |
 | `/ar/listings/[slug]/` (Detail)  | **85**      | **100**       | **100**        | **100** |
-| `/ar/listings/` (Explorer + Map) | **81**      | **100**       | **100**        | **100** |
+| `/ar/listings/` (Explorer + Map) | **83**      | **100**       | **100**        | **100** |
 
 - **Why `/listings/` scores lower on Mobile Performance:** Initializing **MapLibre GL JS** (~1 MB uncompressed WebGL engine, worker script, and style parsing) alongside live vector tile & glyph requests from `tiles.openfreemap.org` adds CPU main-thread and network overhead under Lighthouse's simulated mobile throttling (`4x` CPU / `1.6 Mbps`). MapLibre chunks are strictly code-split with `dynamic(..., { ssr: false })` so they never execute on Home, Saved, or Contact pages, and only mount on Listing Detail pages when scrolled into view.
-- **Why `/listings/[slug]/` scores ~85 on simulated mobile 4G:** Unlike the Home page (where static `<h1>` copy serves as immediate LCP), detail pages display the high-resolution `16:10` listing photography at the very top of the viewport (`56 KB` local `.webp` with `fetchPriority="high"`), placing image decode at ~3.9s under Lighthouse Slow 4G throttling while FCP remains `0.9s` and CLS remains `0`.
+- **Why full-bleed Home and Detail routes score ~85–86 on local simulated 4G:** Both `/[locale]/` and `/[locale]/listings/[slug]/` render prominent high-resolution photographic LCP hero surfaces (`28 KB` mobile hero WebP with responsive `<link rel="preload" fetchPriority="high">`), keeping FCP at `0.9s`, Speed Index at `1.0s`, and CLS at `0` while placing image LCP under Lighthouse's simulated local HTTP/1.1 Slow 4G throttling at ~4.2s.
 
 ---
 
 ## Content & Attribution
 
 - **Arabic Copy Review Note:** All Arabic UI microcopy, neighborhood summaries, and property descriptions were authored for this demonstration and should undergo an editorial review by a native Jordanian Arabic copywriter before production brokerage use.
-- **Images:** Every property gallery photo (`90` assets in `public/images/listings/*.webp`, three per listing) and neighborhood corridor visual (`10` assets in `public/images/neighborhoods/*.webp`) uses a unique local `.webp` file with zero image reuse and zero external hotlinks (`28` architectural visuals prepared for this repository plus `72` openly licensed architectural and Jordan photographs from Wikimedia Commons and Openverse, credited below).
+- **Images:** Dedicated flagship hero visuals (`3` architectural scenes with responsive desktop and mobile `.webp` variants in `public/images/hero/*.webp`), property gallery photos (`90` assets in `public/images/listings/*.webp`, three per listing), and neighborhood corridor visuals (`10` assets in `public/images/neighborhoods/*.webp`) use distinct local `.webp` assets with zero image reuse across listings/corridors and zero external hotlinks (`31` bespoke architectural visuals prepared for this repository plus `72` openly licensed architectural and Jordan photographs from Wikimedia Commons and Openverse, credited below).
 
 <details>
 <summary>Photography Attributions (72 Open-License Assets)</summary>

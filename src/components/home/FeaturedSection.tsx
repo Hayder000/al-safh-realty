@@ -12,17 +12,21 @@ interface FeaturedSectionProps {
 
 export async function FeaturedSection({ listings, locale }: FeaturedSectionProps) {
   const t = await getTranslations({ locale, namespace: 'home.featured' });
+  const lead = listings[0];
+  const companions = listings.slice(1, 3);
+  const trailing = listings.slice(3, 6);
 
   return (
     <section
       aria-labelledby="featured-heading"
-      className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16"
+      data-testid="featured-section"
+      className="mx-auto max-w-7xl scroll-mt-24 px-4 py-14 sm:px-6 lg:px-8 lg:py-16"
     >
       <div className="animate-editorial flex flex-col justify-between gap-4 border-b border-[var(--border-rule)] pb-6 sm:flex-row sm:items-end">
         <div>
           <h2
             id="featured-heading"
-            className="text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
+            className="font-display-editorial text-3xl text-[var(--text-primary)] sm:text-4xl"
           >
             {t('title')}
           </h2>
@@ -40,10 +44,30 @@ export async function FeaturedSection({ listings, locale }: FeaturedSectionProps
         </Link>
       </div>
 
-      <div className="animate-editorial-delay-1 mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {listings.map((listing) => (
-          <ListingCard key={listing.id} listing={listing} />
-        ))}
+      <div className="animate-editorial-delay-1 mt-8 space-y-6">
+        {lead ? (
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <ListingCard listing={lead} variant="lead" />
+            </div>
+
+            {companions.length > 0 ? (
+              <div className="flex flex-col gap-6 lg:col-span-5">
+                {companions.map((listing) => (
+                  <ListingCard key={listing.id} listing={listing} variant="compact" />
+                ))}
+              </div>
+            ) : null}
+          </div>
+        ) : null}
+
+        {trailing.length > 0 ? (
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {trailing.map((listing) => (
+              <ListingCard key={listing.id} listing={listing} />
+            ))}
+          </div>
+        ) : null}
       </div>
     </section>
   );

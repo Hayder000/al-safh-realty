@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Bookmark, Menu, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
@@ -16,12 +16,19 @@ import {
 } from '@/components/ui/dialog';
 import { LanguageSwitcher } from './LanguageSwitcher';
 
-function BrandMark() {
+function BrandMark({ inverted = false }: { inverted?: boolean }) {
   return (
     <svg viewBox="0 0 28 28" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
-      <rect x="2" y="18" width="24" height="7" rx="1" fill="#171A1D" />
-      <rect x="6" y="10" width="16" height="6" rx="1" fill="#525C63" />
-      <rect x="10" y="3" width="12" height="5" rx="1" fill="#0E5A5A" />
+      <rect x="2" y="18" width="24" height="7" rx="1" fill={inverted ? '#FFFFFF' : '#171A1D'} />
+      <rect
+        x="6"
+        y="10"
+        width="16"
+        height="6"
+        rx="1"
+        fill={inverted ? 'rgba(255,255,255,0.74)' : '#525C63'}
+      />
+      <rect x="10" y="3" width="12" height="5" rx="1" fill={inverted ? '#5EEAD4' : '#0E5A5A'} />
     </svg>
   );
 }
@@ -32,6 +39,25 @@ export function Header() {
   const pathname = usePathname();
   const { count } = useSavedListings();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  const isHome = pathname === '/';
+
+  useEffect(() => {
+    const syncScroll = () => setScrolled(isHome ? window.scrollY > 36 : false);
+    const frameId = window.requestAnimationFrame(syncScroll);
+    if (!isHome) {
+      return () => window.cancelAnimationFrame(frameId);
+    }
+
+    window.addEventListener('scroll', syncScroll, { passive: true });
+    return () => {
+      window.cancelAnimationFrame(frameId);
+      window.removeEventListener('scroll', syncScroll);
+    };
+  }, [isHome]);
+
+  const isTransparent = isHome && !scrolled;
 
   const navLinks = [
     { href: '/', label: t('home'), active: pathname === '/' },
@@ -54,18 +80,40 @@ export function Header() {
   ];
 
   return (
-    <header className="glass-surface pt-safe sticky top-0 z-40 border-b border-[var(--border-rule)]">
+    <header
+      data-transparent-header={isTransparent ? 'true' : 'false'}
+      className={cn(
+        'pt-safe sticky top-0 z-40 border-b transition-colors duration-300',
+        isHome && '-mb-16',
+        isTransparent
+          ? 'border-white/15 bg-transparent text-white'
+          : 'glass-surface border-[var(--border-rule)] text-[var(--text-primary)]',
+      )}
+    >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="smooth-interactive inline-flex min-h-[46px] items-center gap-2.5 rounded-[6px] px-1 py-1 text-[var(--text-primary)] hover:opacity-85"
+          className={cn(
+            'smooth-interactive inline-flex min-h-[46px] items-center gap-2.5 rounded-[6px] px-1 py-1 hover:opacity-85',
+            isTransparent ? 'text-white focus-visible:outline-white' : 'text-[var(--text-primary)]',
+          )}
         >
-          <BrandMark />
+          <BrandMark inverted={isTransparent} />
           <span className="flex flex-col leading-tight">
-            <span className="text-base font-bold tracking-tight text-[var(--text-primary)]">
+            <span
+              className={cn(
+                'text-base font-bold tracking-tight',
+                isTransparent ? 'text-white' : 'text-[var(--text-primary)]',
+              )}
+            >
               {tBrand('name')}
             </span>
-            <span className="text-[11px] font-medium text-[var(--text-secondary)]">
+            <span
+              className={cn(
+                'text-[11px] font-medium',
+                isTransparent ? 'text-white/80' : 'text-[var(--text-secondary)]',
+              )}
+            >
               {tBrand('city')}
             </span>
           </span>
@@ -79,9 +127,16 @@ export function Header() {
               aria-current={item.active ? 'page' : undefined}
               className={cn(
                 'smooth-interactive inline-flex min-h-[44px] items-center gap-2 rounded-[6px] px-3.5 py-2 text-sm font-medium',
-                item.active
-                  ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
-                  : 'text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
+                isTransparent
+                  ? cn(
+                      'focus-visible:outline-white',
+                      item.active
+                        ? 'border border-white/25 bg-black/30 text-white'
+                        : 'text-white/90 hover:bg-black/25 hover:text-white',
+                    )
+                  : item.active
+                    ? 'bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                    : 'text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
               )}
             >
               {item.href === '/saved' ? (
@@ -91,7 +146,12 @@ export function Header() {
               {typeof item.badge === 'number' && item.badge > 0 ? (
                 <span
                   aria-label={t('savedCountLabel', { count: item.badge })}
-                  className="inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-[var(--accent-primary)] px-1.5 text-[11px] font-semibold text-white tabular-nums"
+                  className={cn(
+                    'inline-flex h-5 min-w-[20px] items-center justify-center rounded-full px-1.5 text-[11px] font-semibold tabular-nums',
+                    isTransparent
+                      ? 'bg-[#5EEAD4] text-[#0E2424]'
+                      : 'bg-[var(--accent-primary)] text-white',
+                  )}
                 >
                   {item.badge}
                 </span>
@@ -101,14 +161,19 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <LanguageSwitcher />
+          <LanguageSwitcher variant={isTransparent ? 'transparent' : 'default'} />
 
           <Dialog open={menuOpen} onOpenChange={setMenuOpen}>
             <DialogTrigger asChild>
               <button
                 type="button"
                 aria-label={t('openMenu')}
-                className="smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-muted)] md:hidden"
+                className={cn(
+                  'smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[6px] border md:hidden',
+                  isTransparent
+                    ? 'border-white/30 bg-black/30 text-white hover:bg-black/45 focus-visible:outline-white'
+                    : 'border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-muted)]',
+                )}
               >
                 <Menu className="h-5 w-5" aria-hidden="true" />
               </button>

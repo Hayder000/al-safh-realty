@@ -36,6 +36,8 @@
 
   --font-sans: var(--font-plus-jakarta), var(--font-ibm-plex-arabic), system-ui, sans-serif;
   --font-arabic: var(--font-ibm-plex-arabic), var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-display: var(--font-instrument-serif), var(--font-ibm-plex-arabic), Georgia, serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 html {
@@ -70,6 +72,22 @@ textarea {
   font-size: 16px;
 }
 
+a[href],
+button:not(:disabled),
+select:not(:disabled),
+summary,
+label[for],
+[role='button']:not([aria-disabled='true']),
+[role='tab']:not([aria-disabled='true']) {
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
 button,
 [role='button'],
 a {
@@ -94,6 +112,25 @@ button {
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+.font-display-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+  line-height: 1.06;
+}
+
+html[dir='rtl'] .font-display-editorial {
+  font-family: var(--font-arabic);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.22;
+}
+
+.glass-dock {
+  background-color: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
 }
 
 .pb-safe {
