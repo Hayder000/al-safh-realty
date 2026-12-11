@@ -21,6 +21,9 @@ interface HeroFlagshipProps {
   locale: AppLocale;
 }
 
+const HERO_LIGHT_SCRIM =
+  'linear-gradient(180deg, rgba(246, 247, 245, 0.86) 0%, rgba(246, 247, 245, 0.44) 22%, rgba(246, 247, 245, 0.0) 39%, rgba(246, 247, 245, 0.0) 69%, rgba(246, 247, 245, 0.66) 87%, rgba(246, 247, 245, 0.97) 100%)';
+
 export async function HeroFlagship({
   slides,
   totalCount,
@@ -61,7 +64,7 @@ export async function HeroFlagship({
   return (
     <section
       aria-label={t('heroTitle')}
-      className="relative isolate flex min-h-[88svh] w-full scroll-mt-24 flex-col justify-between overflow-x-clip bg-[#14181B] pt-24 pb-6 text-white sm:pt-28 lg:min-h-[92svh] lg:pb-8"
+      className="relative isolate flex min-h-[calc(100svh-2.25rem)] w-full scroll-mt-24 flex-col justify-between overflow-x-clip bg-[#E2E8EB] pt-20 pb-4 text-[var(--text-primary)] sm:pt-24 lg:pt-24 lg:pb-5"
     >
       <div className="pointer-events-none absolute inset-0 -z-10">
         <picture>
@@ -72,43 +75,40 @@ export async function HeroFlagship({
         <div
           aria-hidden="true"
           className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(180deg, rgba(16, 20, 22, 0.74) 0%, rgba(16, 20, 22, 0.48) 38%, rgba(16, 20, 22, 0.70) 68%, rgba(16, 20, 22, 0.90) 100%)',
-          }}
+          style={{ background: HERO_LIGHT_SCRIM }}
         />
       </div>
 
-      <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-7 px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-end gap-6 pt-2 lg:grid-cols-12 lg:gap-10 lg:pt-8">
-          <div className="lg:col-span-7">
-            <h1 className="font-display-editorial text-4xl text-white sm:text-5xl lg:text-[3.75rem]">
-              {t('heroTitle')}
-            </h1>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">
-              {t('heroSubtitle')}
-            </p>
-          </div>
-
-          <HeroSwitcherIsland slides={serializedSlides} locale={locale} />
+      <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-6 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-xl pt-2 sm:pt-4 lg:max-w-2xl lg:pt-5">
+          <h1 className="font-display-editorial text-4xl text-[var(--text-primary)] sm:text-5xl lg:text-[4rem]">
+            {t('heroTitle')}
+          </h1>
+          <p className="mt-3 max-w-lg text-base leading-relaxed text-[#343C43] sm:text-lg">
+            {t('heroSubtitle')}
+          </p>
         </div>
 
-        <div className="w-full space-y-4">
+        <div aria-hidden="true" className="min-h-[10svh] sm:min-h-[16svh] lg:min-h-[20svh]" />
+
+        <div className="w-full space-y-2.5">
+          <HeroSwitcherIsland slides={serializedSlides} locale={locale} />
+
           <HeroSearch />
 
           <ul
             data-testid="hero-telemetry-line"
             aria-label={t('metrics.curatedCount')}
-            className="grid grid-cols-2 gap-x-6 gap-y-2 border-t border-white/15 pt-3.5 text-xs text-white/85 sm:flex sm:flex-wrap sm:items-center sm:justify-between"
+            className="grid grid-cols-2 gap-x-6 gap-y-1.5 border-t border-[#171A1D]/12 pt-3 text-xs text-[#3C444B] sm:flex sm:flex-wrap sm:items-center sm:justify-between"
           >
             <li className="font-medium">
-              <span className="font-mono font-semibold text-white tabular-nums">
+              <span className="font-mono font-semibold text-[var(--text-primary)] tabular-nums">
                 {formatNumber(totalCount, locale)}
               </span>{' '}
               {t('metrics.curatedShort')}
             </li>
             <li className="font-medium">
-              <span className="font-mono font-semibold text-white tabular-nums">
+              <span className="font-mono font-semibold text-[var(--text-primary)] tabular-nums">
                 {formatNumber(corridorsCount, locale)}
               </span>{' '}
               {t('metrics.corridorsShort')}

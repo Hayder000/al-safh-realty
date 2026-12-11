@@ -1,6 +1,6 @@
 'use client';
 
-import { ChevronDown, Search } from 'lucide-react';
+import { Search } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { NEIGHBORHOODS } from '@/data/neighborhoods';
 import type { AppLocale } from '@/i18n/routing';
@@ -14,6 +14,7 @@ import {
   type PropertyType,
 } from '@/lib/listings/types';
 import { cn } from '@/lib/utils';
+import { SelectField } from '@/components/ui/SelectField';
 
 interface FilterFieldsProps {
   filters: ListingFilterState;
@@ -109,24 +110,16 @@ export function FilterFields({
         >
           {t('type')}
         </label>
-        <div className="relative">
-          <select
-            id={`${idPrefix}-type`}
-            value={filters.type}
-            onChange={(e) => onChange({ type: e.target.value as PropertyType | 'all' })}
-            className="smooth-interactive min-h-[46px] w-full appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-canvas)] ps-3 pe-9 text-base text-[var(--text-primary)] focus:border-[var(--accent-primary)]"
-          >
-            {PROPERTY_TYPES.map((typeOption) => (
-              <option key={typeOption} value={typeOption}>
-                {tProp(`types.${typeOption}`)}
-              </option>
-            ))}
-          </select>
-          <ChevronDown
-            className="pointer-events-none absolute end-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-            aria-hidden="true"
-          />
-        </div>
+        <SelectField
+          id={`${idPrefix}-type`}
+          surface="canvas"
+          value={filters.type}
+          onValueChange={(val) => onChange({ type: val as PropertyType | 'all' })}
+          options={PROPERTY_TYPES.map((typeOption) => ({
+            value: typeOption,
+            label: tProp(`types.${typeOption}`),
+          }))}
+        />
       </div>
 
       <div className={compactDesktop ? 'md:col-span-3' : undefined}>
@@ -136,25 +129,19 @@ export function FilterFields({
         >
           {t('neighborhood')}
         </label>
-        <div className="relative">
-          <select
-            id={`${idPrefix}-neighborhood`}
-            value={filters.neighborhood}
-            onChange={(e) => onChange({ neighborhood: e.target.value as NeighborhoodId | 'all' })}
-            className="smooth-interactive min-h-[46px] w-full appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-canvas)] ps-3 pe-9 text-base text-[var(--text-primary)] focus:border-[var(--accent-primary)]"
-          >
-            <option value="all">{t('allNeighborhoods')}</option>
-            {NEIGHBORHOODS.map((hood) => (
-              <option key={hood.id} value={hood.id}>
-                {getLocalizedText(hood.name, locale)}
-              </option>
-            ))}
-          </select>
-          <ChevronDown
-            className="pointer-events-none absolute end-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-            aria-hidden="true"
-          />
-        </div>
+        <SelectField
+          id={`${idPrefix}-neighborhood`}
+          surface="canvas"
+          value={filters.neighborhood}
+          onValueChange={(val) => onChange({ neighborhood: val as NeighborhoodId | 'all' })}
+          options={[
+            { value: 'all', label: t('allNeighborhoods') },
+            ...NEIGHBORHOODS.map((hood) => ({
+              value: hood.id,
+              label: getLocalizedText(hood.name, locale),
+            })),
+          ]}
+        />
       </div>
 
       <div className={compactDesktop ? 'md:col-span-3' : undefined}>

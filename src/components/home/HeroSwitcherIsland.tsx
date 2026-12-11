@@ -27,6 +27,9 @@ interface HeroSwitcherIslandProps {
   locale: AppLocale;
 }
 
+const OVERLAY_LIGHT_SCRIM =
+  'linear-gradient(180deg, rgba(246, 247, 245, 0.86) 0%, rgba(246, 247, 245, 0.44) 22%, rgba(246, 247, 245, 0.0) 39%, rgba(246, 247, 245, 0.0) 69%, rgba(246, 247, 245, 0.66) 87%, rgba(246, 247, 245, 0.97) 100%)';
+
 function SlideOverlayImage({ slide, visible }: { slide: HeroSlideItem; visible: boolean }) {
   const {
     props: { srcSet: desktopSet, src: desktopSrc, alt, ...rest },
@@ -87,63 +90,19 @@ export function HeroSwitcherIsland({ slides, locale }: HeroSwitcherIslandProps) 
           <div
             aria-hidden="true"
             className="absolute inset-0"
-            style={{
-              background:
-                'linear-gradient(180deg, rgba(16, 20, 22, 0.74) 0%, rgba(16, 20, 22, 0.48) 38%, rgba(16, 20, 22, 0.70) 68%, rgba(16, 20, 22, 0.90) 100%)',
-            }}
+            style={{ background: OVERLAY_LIGHT_SCRIM }}
           />
         </div>
       ) : null}
 
-      <div data-testid="hero-showcase-switcher" className="lg:col-span-5">
-        <div className="rounded-[8px] border border-white/20 bg-[#14181B]/78 p-4 shadow-md">
-          <div className="flex items-center justify-between gap-3 text-xs">
-            <bdi dir="ltr" className="font-mono font-medium text-[#5EEAD4]">
-              {activeSlide.refCode}
-            </bdi>
-            <span data-testid="hero-active-neighborhood" className="font-medium text-white/85">
-              {activeSlide.neighborhoodName}
-            </span>
-          </div>
-
-          <p
-            data-testid="hero-active-title"
-            className="mt-2 line-clamp-2 text-base leading-snug font-semibold text-white"
-          >
-            {activeSlide.title}
-          </p>
-
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 pt-3">
-            <div>
-              <span
-                data-testid="hero-active-price"
-                className="block text-lg font-bold text-white tabular-nums"
-              >
-                {formatJod(activeSlide.priceJod, locale)}
-              </span>
-              <span
-                data-testid="hero-active-area"
-                className="font-mono text-xs text-white/80 tabular-nums"
-              >
-                {formatNumber(activeSlide.areaSqm, locale)} {tProp('sqmUnit')}
-              </span>
-            </div>
-
-            <Link
-              href={`/listings/${activeSlide.slug}/`}
-              data-testid="hero-active-dossier-link"
-              className="smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[6px] border border-white/30 bg-white/10 px-3.5 py-2 text-xs font-semibold text-white hover:border-[#5EEAD4] hover:bg-white/20 focus-visible:outline-white"
-            >
-              <span>{t('heroSlides.openDossier')}</span>
-              <ArrowRight className="h-3.5 w-3.5 shrink-0 rtl:rotate-180" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-
+      <div
+        data-testid="hero-showcase-switcher"
+        className="glass-dock flex flex-col gap-3 rounded-[10px] border border-[var(--border-rule)] px-3.5 py-3 shadow-[0_14px_34px_-22px_rgba(23,26,29,0.20)] lg:flex-row lg:items-center lg:justify-between lg:gap-4"
+      >
         <div
           role="group"
           aria-label={t('heroSlides.switcherLabel')}
-          className="mt-2.5 grid grid-cols-3 gap-2"
+          className="grid shrink-0 grid-cols-3 gap-1.5 sm:flex sm:items-center"
         >
           {slides.map((slide, index) => {
             const selected = index === activeIndex;
@@ -157,27 +116,70 @@ export function HeroSwitcherIsland({ slides, locale }: HeroSwitcherIslandProps) 
                 onFocus={() => ensureMounted(index)}
                 aria-pressed={selected}
                 className={cn(
-                  'smooth-interactive flex min-h-[50px] flex-col items-start justify-center rounded-[6px] border px-3 py-2 text-start focus-visible:outline-white',
+                  'smooth-interactive inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-[6px] border px-3 py-1.5 text-start text-xs font-semibold sm:justify-start',
                   selected
-                    ? 'border-[#5EEAD4] bg-[#14181B]/92 text-white'
-                    : 'border-white/25 bg-[#14181B]/60 text-white/85 hover:border-white/50 hover:bg-[#14181B]/80 hover:text-white',
+                    ? 'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]'
+                    : 'border-transparent bg-white/60 text-[var(--text-secondary)] hover:border-[var(--border-rule)] hover:bg-white hover:text-[var(--text-primary)]',
                 )}
               >
-                <span
-                  dir="ltr"
-                  className={cn(
-                    'font-mono text-[11px] font-medium',
-                    selected ? 'text-[#5EEAD4]' : 'text-white/75',
-                  )}
-                >
+                <span dir="ltr" className="font-mono text-[11px] font-semibold">
                   0{index + 1}
                 </span>
-                <span className="mt-0.5 w-full truncate text-xs font-semibold">
-                  {slide.neighborhoodName}
-                </span>
+                <span className="truncate">{slide.neighborhoodName}</span>
               </button>
             );
           })}
+        </div>
+
+        <div className="flex min-w-0 flex-1 flex-col gap-2.5 border-t border-[var(--border-rule)] pt-2.5 sm:flex-row sm:items-center sm:justify-between lg:border-s lg:border-t-0 lg:ps-4 lg:pt-0">
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-xs">
+              <bdi dir="ltr" className="font-mono font-semibold text-[var(--accent-primary)]">
+                {activeSlide.refCode}
+              </bdi>
+              <span className="text-[var(--border-rule)]" aria-hidden="true">
+                /
+              </span>
+              <span
+                data-testid="hero-active-neighborhood"
+                className="font-medium text-[var(--text-secondary)]"
+              >
+                {activeSlide.neighborhoodName}
+              </span>
+            </div>
+            <p
+              data-testid="hero-active-title"
+              className="mt-0.5 truncate text-sm font-semibold text-[var(--text-primary)] sm:text-base"
+            >
+              {activeSlide.title}
+            </p>
+          </div>
+
+          <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-end sm:gap-4">
+            <div className="text-start sm:text-end">
+              <span
+                data-testid="hero-active-price"
+                className="block text-sm font-bold text-[var(--text-primary)] tabular-nums sm:text-base"
+              >
+                {formatJod(activeSlide.priceJod, locale)}
+              </span>
+              <span
+                data-testid="hero-active-area"
+                className="font-mono text-[11px] text-[var(--text-secondary)] tabular-nums"
+              >
+                {formatNumber(activeSlide.areaSqm, locale)} {tProp('sqmUnit')}
+              </span>
+            </div>
+
+            <Link
+              href={`/listings/${activeSlide.slug}/`}
+              data-testid="hero-active-dossier-link"
+              className="smooth-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+            >
+              <span>{t('heroSlides.openDossier')}</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 rtl:rotate-180" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </div>
     </>

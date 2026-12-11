@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { ChevronDown, MessageCircle, Trash2 } from 'lucide-react';
+import { MessageCircle, Trash2 } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
@@ -10,6 +10,7 @@ import { getListingsByIds } from '@/lib/listings/repository';
 import { getLocalizedText, type SortOption } from '@/lib/listings/types';
 import { useSavedListings } from '@/lib/storage/saved-listings';
 import { Button } from '@/components/ui/button';
+import { SelectField } from '@/components/ui/SelectField';
 import { ListingCard } from '@/components/listings/ListingCard';
 
 const SORT_OPTIONS: SortOption[] = ['featured', 'price-asc', 'price-desc', 'area-desc'];
@@ -67,25 +68,21 @@ export function SavedExplorer() {
 
         {savedListings.length > 0 ? (
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="relative">
+            <div>
               <label htmlFor="saved-sort" className="sr-only">
                 {tFilter('sortLabel')}
               </label>
-              <select
+              <SelectField
                 id="saved-sort"
+                ariaLabel={tFilter('sortLabel')}
+                size="compact"
+                className="w-auto min-w-[175px]"
                 value={sort}
-                onChange={(e) => setSort(e.target.value as SortOption)}
-                className="smooth-interactive min-h-[44px] appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] ps-3.5 pe-9 text-base font-medium text-[var(--text-primary)]"
-              >
-                {SORT_OPTIONS.map((option) => (
-                  <option key={option} value={option}>
-                    {tFilter(`sortOptions.${option}`)}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                className="pointer-events-none absolute end-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-                aria-hidden="true"
+                onValueChange={(val) => setSort(val as SortOption)}
+                options={SORT_OPTIONS.map((option) => ({
+                  value: option,
+                  label: tFilter(`sortOptions.${option}`),
+                }))}
               />
             </div>
 

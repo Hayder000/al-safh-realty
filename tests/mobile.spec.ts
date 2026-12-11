@@ -26,7 +26,7 @@ for (const route of routes) {
     test('form fields are at least 16px (prevents iOS zoom)', async ({ page }) => {
       await page.goto(route);
       const small = await page.evaluate(() =>
-        [...document.querySelectorAll('input, select, textarea')]
+        [...document.querySelectorAll('input, select, textarea, [role="combobox"]')]
           .filter((el) => {
             const rect = el.getBoundingClientRect();
             return (

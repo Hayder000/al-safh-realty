@@ -125,7 +125,7 @@ export function ListingCard({
             aria-pressed={saved}
             aria-label={saved ? t('saved') : t('save')}
             className={cn(
-              'smooth-interactive pointer-events-auto inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border bg-[var(--bg-surface)]/92 shadow-sm',
+              'smooth-interactive pointer-events-auto inline-flex min-h-[46px] min-w-[46px] shrink-0 items-center justify-center rounded-full border bg-[var(--bg-surface)]/92 shadow-sm',
               saved
                 ? 'border-[var(--accent-primary)] text-[var(--accent-primary)]'
                 : 'border-[var(--border-rule)] text-[var(--text-primary)] hover:border-[var(--accent-primary)]',

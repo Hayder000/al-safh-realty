@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { CheckCircle2, ChevronDown, Clock, MapPin, MessageCircle, Phone, X } from 'lucide-react';
+import { CheckCircle2, Clock, MapPin, MessageCircle, Phone, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
@@ -11,6 +11,7 @@ import { getLocalizedText } from '@/lib/listings/types';
 import { useClientQueryParam } from '@/lib/use-query-param';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { SelectField } from '@/components/ui/SelectField';
 
 export function ContactWorkspace() {
   const locale = useLocale() as AppLocale;
@@ -292,24 +293,19 @@ export function ContactWorkspace() {
                   >
                     {t('purposeLabel')}
                   </label>
-                  <div className="relative">
-                    <select
-                      id="contact-purpose"
-                      value={purpose}
-                      onChange={(e) =>
-                        setPurpose(e.target.value as 'viewing' | 'valuation' | 'corporate')
-                      }
-                      className="smooth-interactive min-h-[46px] w-full appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-canvas)] ps-3.5 pe-10 text-base text-[var(--text-primary)] focus:border-[var(--accent-primary)]"
-                    >
-                      <option value="viewing">{t('purposeOptions.viewing')}</option>
-                      <option value="valuation">{t('purposeOptions.valuation')}</option>
-                      <option value="corporate">{t('purposeOptions.corporate')}</option>
-                    </select>
-                    <ChevronDown
-                      className="pointer-events-none absolute end-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-                      aria-hidden="true"
-                    />
-                  </div>
+                  <SelectField
+                    id="contact-purpose"
+                    surface="canvas"
+                    value={purpose}
+                    onValueChange={(val) =>
+                      setPurpose(val as 'viewing' | 'valuation' | 'corporate')
+                    }
+                    options={[
+                      { value: 'viewing', label: t('purposeOptions.viewing') },
+                      { value: 'valuation', label: t('purposeOptions.valuation') },
+                      { value: 'corporate', label: t('purposeOptions.corporate') },
+                    ]}
+                  />
                 </div>
 
                 <div>

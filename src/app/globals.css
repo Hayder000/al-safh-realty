@@ -78,7 +78,9 @@ select:not(:disabled),
 summary,
 label[for],
 [role='button']:not([aria-disabled='true']),
-[role='tab']:not([aria-disabled='true']) {
+[role='tab']:not([aria-disabled='true']),
+[role='combobox']:not([aria-disabled='true']),
+[role='option']:not([aria-disabled='true']) {
   cursor: pointer;
 }
 
@@ -128,9 +130,9 @@ html[dir='rtl'] .font-display-editorial {
 }
 
 .glass-dock {
-  background-color: rgba(255, 255, 255, 0.94);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.86);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
 }
 
 .pb-safe {
@@ -273,6 +275,28 @@ html[dir='rtl'] .font-display-editorial {
   }
 }
 
+@keyframes selectMenuIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes selectMenuOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -4px, 0) scale(0.985);
+  }
+}
+
 .animate-hero-glide {
   animation: heroGlide 900ms var(--ease-editorial) both;
 }
@@ -314,6 +338,19 @@ html[dir='rtl'] .font-display-editorial {
 .dialog-modal[data-state='closed'] {
   pointer-events: none;
   animation: modalOut 420ms var(--ease-gentle) forwards;
+}
+
+.select-popover {
+  pointer-events: auto;
+}
+
+.select-popover[data-state='open'] {
+  animation: selectMenuIn 260ms var(--ease-editorial) forwards;
+}
+
+.select-popover[data-state='closed'] {
+  pointer-events: none;
+  animation: selectMenuOut 180ms var(--ease-gentle) forwards;
 }
 
 .bottom-sheet[data-state='open'] {

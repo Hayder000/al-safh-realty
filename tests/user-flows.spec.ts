@@ -24,8 +24,10 @@ test.describe('Al-Safh Realty core user flows', () => {
     await page.goto('/en/');
 
     await page.getByRole('button', { name: 'For Rent' }).click();
-    await page.locator('#hero-type').selectOption('apartment');
-    await page.locator('#hero-neighborhood').selectOption('sweifieh');
+    await page.locator('#hero-type').click();
+    await page.getByRole('option', { name: 'Apartment' }).click();
+    await page.locator('#hero-neighborhood').click();
+    await page.getByRole('option', { name: 'Sweifieh' }).click();
     await page.getByRole('button', { name: 'View listings' }).click();
 
     await expect(page).toHaveURL(
@@ -38,7 +40,7 @@ test.describe('Al-Safh Realty core user flows', () => {
     await expect(page.getByTestId('listing-card-lst-06')).toBeVisible();
   });
 
-  test('listings empty state and reset work on desktop and mobile drawer', async ({
+  test('listings empty state, custom select filters, and reset work on desktop and mobile drawer', async ({
     page,
     isMobile,
   }) => {
@@ -46,9 +48,21 @@ test.describe('Al-Safh Realty core user flows', () => {
 
     if (isMobile) {
       await page.getByTestId('mobile-filter-trigger').click();
+      await expect(page.getByRole('dialog')).toBeVisible();
+      await page.locator('#mobile-filter-neighborhood').click();
+      await page.getByRole('option', { name: 'Abdoun' }).click();
+      await page.getByTestId('mobile-filter-apply').click();
+      await expect(page).toHaveURL(/neighborhood=abdoun/);
+      await expect(page.getByRole('dialog')).toBeHidden();
+
+      await page.getByTestId('mobile-filter-trigger').click();
+      await expect(page.getByRole('dialog')).toBeVisible();
       await page.getByRole('dialog').getByLabel('Min price').fill('99999999');
       await page.getByTestId('mobile-filter-apply').click();
     } else {
+      await page.locator('#desktop-filter-neighborhood').click();
+      await page.getByRole('option', { name: 'Abdoun' }).click();
+      await expect(page).toHaveURL(/neighborhood=abdoun/);
       await page.getByLabel('Min price').fill('99999999');
     }
 

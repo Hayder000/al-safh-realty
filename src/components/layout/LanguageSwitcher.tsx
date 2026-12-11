@@ -33,18 +33,12 @@ function LanguageSwitcherInner({ className, variant = 'default' }: LanguageSwitc
       className={cn(
         'smooth-interactive inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-[6px] border px-3.5 py-2 text-sm font-medium',
         isTransparent
-          ? 'border-white/30 bg-black/30 text-white hover:border-white/55 hover:bg-black/45 focus-visible:outline-white'
+          ? 'border-[#171A1D]/15 bg-white/75 text-[var(--text-primary)] backdrop-blur-sm hover:border-[var(--accent-primary)]/40 hover:bg-white'
           : 'border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[#b7c0b8] hover:bg-[var(--bg-muted)]',
         className,
       )}
     >
-      <Globe
-        className={cn(
-          'h-4 w-4 shrink-0',
-          isTransparent ? 'text-[#5EEAD4]' : 'text-[var(--accent-primary)]',
-        )}
-        aria-hidden="true"
-      />
+      <Globe className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
       <span>{t('switchLanguage')}</span>
     </Link>
   );
@@ -58,7 +52,7 @@ export function LanguageSwitcher({ className, variant = 'default' }: LanguageSwi
           className={cn(
             'inline-flex min-h-[44px] min-w-[82px] items-center justify-center rounded-[6px] border px-3.5 py-2 text-sm',
             variant === 'transparent'
-              ? 'border-white/30 bg-black/30'
+              ? 'border-[#171A1D]/15 bg-white/75'
               : 'border-[var(--border-rule)] bg-[var(--bg-surface)]',
             className,
           )}

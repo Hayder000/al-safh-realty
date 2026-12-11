@@ -3,7 +3,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { useSearchParams } from 'next/navigation';
-import { Check, ChevronDown, List, Map as MapIcon, RotateCcw, Share2, X } from 'lucide-react';
+import { Check, List, Map as MapIcon, RotateCcw, Share2, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { NEIGHBORHOOD_MAP } from '@/data/neighborhoods';
 import { usePathname, useRouter } from '@/i18n/navigation';
@@ -24,6 +24,7 @@ import {
 } from '@/lib/listings/types';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
+import { SelectField } from '@/components/ui/SelectField';
 import { FilterFields } from './FilterFields';
 import { ListingCard } from './ListingCard';
 import { MobileFilterDrawer } from './MobileFilterDrawer';
@@ -216,25 +217,21 @@ export function ListingsExplorer() {
             </Button>
           ) : null}
 
-          <div className="relative hidden lg:block">
+          <div className="hidden lg:block">
             <label htmlFor="desktop-sort" className="sr-only">
               {t('sortLabel')}
             </label>
-            <select
+            <SelectField
               id="desktop-sort"
+              ariaLabel={t('sortLabel')}
+              size="compact"
+              className="w-auto min-w-[185px]"
               value={filters.sort}
-              onChange={(e) => updateFilters({ sort: e.target.value as SortOption })}
-              className="smooth-interactive min-h-[44px] appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] ps-3.5 pe-9 text-base font-medium text-[var(--text-primary)] focus:border-[var(--accent-primary)]"
-            >
-              {SORT_OPTIONS.map((option) => (
-                <option key={option} value={option}>
-                  {t(`sortOptions.${option}`)}
-                </option>
-              ))}
-            </select>
-            <ChevronDown
-              className="pointer-events-none absolute end-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-              aria-hidden="true"
+              onValueChange={(val) => updateFilters({ sort: val as SortOption })}
+              options={SORT_OPTIONS.map((option) => ({
+                value: option,
+                label: t(`sortOptions.${option}`),
+              }))}
             />
           </div>
         </div>
@@ -293,25 +290,21 @@ export function ListingsExplorer() {
           <div className="flex items-center gap-2">
             <MobileFilterDrawer filters={filters} onApply={commitFilters} onReset={resetFilters} />
 
-            <div className="relative">
+            <div>
               <label htmlFor="mobile-sort" className="sr-only">
                 {t('sortLabel')}
               </label>
-              <select
+              <SelectField
                 id="mobile-sort"
+                ariaLabel={t('sortLabel')}
+                size="compact"
+                className="w-auto max-w-[162px] min-w-[138px]"
                 value={filters.sort}
-                onChange={(e) => updateFilters({ sort: e.target.value as SortOption })}
-                className="smooth-interactive min-h-[44px] max-w-[155px] appearance-none rounded-[6px] border border-[var(--border-rule)] bg-[var(--bg-surface)] ps-3 pe-8 text-base font-medium text-[var(--text-primary)]"
-              >
-                {SORT_OPTIONS.map((option) => (
-                  <option key={option} value={option}>
-                    {t(`sortOptions.${option}`)}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                className="pointer-events-none absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-secondary)]"
-                aria-hidden="true"
+                onValueChange={(val) => updateFilters({ sort: val as SortOption })}
+                options={SORT_OPTIONS.map((option) => ({
+                  value: option,
+                  label: t(`sortOptions.${option}`),
+                }))}
               />
             </div>
           </div>
