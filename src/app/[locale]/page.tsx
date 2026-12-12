@@ -45,9 +45,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const featured = getFeaturedListings(6);
   const neighborhoods = getNeighborhoodSummaries();
 
-  const slide1 = getListingById('lst-01') ?? featured[0] ?? allListings[0];
+  const slide1 = getListingById('lst-03') ?? featured[0] ?? allListings[0];
   const slide2 = getListingById('lst-08') ?? featured[1] ?? allListings[1];
-  const slide3 = getListingById('lst-18') ?? featured[2] ?? allListings[2];
+  const slide3 = getListingById('lst-27') ?? featured[2] ?? allListings[2];
 
   const heroSlides: HeroShowcaseSlide[] = [
     slide1

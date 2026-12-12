@@ -58,57 +58,61 @@ export async function HeroFlagship({
     alt: slide.alt,
   }));
 
+  const leadPicture = (
+    <picture>
+      <source media="(max-width: 1023px)" srcSet={leadSlide.mobileImageSrc} />
+      <img {...leadRest} src={desktopSrc} srcSet={desktopSet} alt={leadAlt} />
+    </picture>
+  );
+
   return (
     <section
       aria-label={t('heroTitle')}
-      className="relative isolate flex min-h-[calc(100svh-2.25rem)] w-full scroll-mt-24 flex-col justify-between overflow-x-clip bg-[#DCE3E7] pt-20 pb-4 text-[var(--text-primary)] sm:pt-24 lg:pt-24 lg:pb-5"
+      className="relative isolate flex w-full scroll-mt-24 flex-col overflow-x-clip bg-[#F6F7F5] pt-[4.5rem] pb-6 text-[var(--text-primary)] sm:pt-20 lg:min-h-[calc(100svh-2.25rem)] lg:justify-between lg:bg-transparent lg:pt-24 lg:pb-5"
     >
-      <div className="pointer-events-none absolute inset-0 -z-10">
-        <picture>
-          <source media="(max-width: 767px)" srcSet={leadSlide.mobileImageSrc} />
-          <img {...leadRest} src={desktopSrc} srcSet={desktopSet} alt={leadAlt} />
-        </picture>
-      </div>
-
-      <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-6 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-xl pt-2 sm:pt-4 lg:max-w-2xl lg:pt-5">
-          <h1 className="font-display-editorial text-4xl text-[var(--text-primary)] sm:text-5xl lg:text-[4rem]">
+      <div className="mx-auto w-full max-w-7xl px-4 pb-3 sm:px-6 lg:px-8 lg:pb-0">
+        <div className="max-w-xl lg:max-w-2xl lg:pt-1">
+          <h1 className="font-display-editorial text-[2.1rem] leading-[1.06] text-[var(--text-primary)] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.04]">
             {t('heroTitle')}
           </h1>
-          <p className="mt-3 max-w-lg text-base leading-relaxed text-[#2C343A] sm:text-lg">
+          <p className="mt-2 max-w-lg text-sm leading-relaxed text-[#171A1D]/90 sm:mt-2.5 sm:text-base lg:text-[17px]">
             {t('heroSubtitle')}
           </p>
         </div>
-
-        <div aria-hidden="true" className="min-h-[12svh] sm:min-h-[18svh] lg:min-h-[22svh]" />
-
-        <div className="w-full space-y-2.5">
-          <HeroSwitcherIsland slides={serializedSlides} locale={locale} />
-
-          <HeroSearch />
-
-          <ul
-            data-testid="hero-telemetry-line"
-            aria-label={t('metrics.curatedCount')}
-            className="grid grid-cols-2 gap-x-6 gap-y-1.5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/92 px-4 py-2.5 text-xs text-[#2C343A] sm:flex sm:flex-wrap sm:items-center sm:justify-between"
-          >
-            <li className="font-medium">
-              <span className="font-mono font-semibold text-[var(--text-primary)] tabular-nums">
-                {formatNumber(totalCount, locale)}
-              </span>{' '}
-              {t('metrics.curatedShort')}
-            </li>
-            <li className="font-medium">
-              <span className="font-mono font-semibold text-[var(--text-primary)] tabular-nums">
-                {formatNumber(corridorsCount, locale)}
-              </span>{' '}
-              {t('metrics.corridorsShort')}
-            </li>
-            <li className="font-medium">{t('metrics.currencyShort')} (JOD)</li>
-            <li className="font-medium">{t('metrics.mapShort')} (MapLibre GL)</li>
-          </ul>
-        </div>
       </div>
+
+      <HeroSwitcherIsland slides={serializedSlides} locale={locale} leadPicture={leadPicture}>
+        <HeroSearch />
+
+        <ul
+          data-testid="hero-telemetry-line"
+          className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-[#171A1D]/12 pt-2.5 text-xs font-medium text-[#2C343A] lg:px-1"
+        >
+          <li className="inline-flex items-center gap-1.5">
+            <span dir="ltr" className="font-mono font-semibold text-[var(--text-primary)]">
+              {formatNumber(totalCount, locale)}
+            </span>
+            <span>{t('metrics.curatedShort')}</span>
+          </li>
+          <li aria-hidden="true" className="text-[#171A1D]/30">
+            ·
+          </li>
+          <li className="inline-flex items-center gap-1.5">
+            <span dir="ltr" className="font-mono font-semibold text-[var(--text-primary)]">
+              {formatNumber(corridorsCount, locale)}
+            </span>
+            <span>{t('metrics.corridorsShort')}</span>
+          </li>
+          <li aria-hidden="true" className="text-[#171A1D]/30">
+            ·
+          </li>
+          <li>{t('metrics.currencyShort')}</li>
+          <li aria-hidden="true" className="text-[#171A1D]/30">
+            ·
+          </li>
+          <li className="font-semibold text-[var(--accent-primary)]">{t('metrics.mapShort')}</li>
+        </ul>
+      </HeroSwitcherIsland>
     </section>
   );
 }
