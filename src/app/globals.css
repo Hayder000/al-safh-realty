@@ -101,15 +101,17 @@ button {
   appearance: none;
 }
 
-:focus {
-  outline: none;
-  scroll-margin-top: 96px;
-  scroll-margin-bottom: 72px;
-}
+@layer base {
+  :focus {
+    outline: none;
+    scroll-margin-top: 96px;
+    scroll-margin-bottom: 72px;
+  }
 
-:focus-visible {
-  outline: 2px solid var(--accent-primary);
-  outline-offset: 2px;
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
 }
 
 .tabular-nums {
@@ -412,10 +414,24 @@ html[dir='ltr'] .side-drawer[data-state='closed'] {
   }
 }
 
-/* Custom architectural scrollbar for split desktop list */
+/* Custom architectural scrollbar for split desktop list and select menus */
 .limestone-scroll {
   scrollbar-width: thin;
-  scrollbar-color: #c5cdc6 transparent;
+  scrollbar-color: #8c999c #edf0ee;
+}
+
+.limestone-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.limestone-scroll::-webkit-scrollbar-track {
+  background: #edf0ee;
+  border-radius: 9999px;
+}
+
+.limestone-scroll::-webkit-scrollbar-thumb {
+  background-color: #93a1a3;
+  border-radius: 9999px;
 }
 
 /* Respect user reduced motion settings strictly */

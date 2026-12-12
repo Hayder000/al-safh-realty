@@ -26,7 +26,26 @@ test.describe('Al-Safh Realty core user flows', () => {
     await page.getByRole('button', { name: 'For Rent' }).click();
     await page.locator('#hero-type').click();
     await page.getByRole('option', { name: 'Apartment' }).click();
+
     await page.locator('#hero-neighborhood').click();
+    await expect(page.getByTestId('select-scroll-down-hint')).toBeVisible();
+    await page.getByRole('option', { name: 'Abdoun' }).click();
+
+    // Reopen while Abdoun is selected and hover All neighborhoods: verify separated options and no outline overlap
+    await page.locator('#hero-neighborhood').click();
+    const allHoodsOpt = page.getByRole('option', { name: 'All neighborhoods' });
+    const abdounOpt = page.getByRole('option', { name: 'Abdoun' });
+    await allHoodsOpt.hover();
+    const allBox = await allHoodsOpt.boundingBox();
+    const abdounBox = await abdounOpt.boundingBox();
+    expect(allBox).not.toBeNull();
+    expect(abdounBox).not.toBeNull();
+    expect((abdounBox?.y ?? 0) - ((allBox?.y ?? 0) + (allBox?.height ?? 0))).toBeGreaterThanOrEqual(
+      3,
+    );
+    await expect(allHoodsOpt).toHaveCSS('outline-style', 'none');
+    await expect(abdounOpt).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+
     await page.getByRole('option', { name: 'Sweifieh' }).click();
     await page.getByRole('button', { name: 'View listings' }).click();
 

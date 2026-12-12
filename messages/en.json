@@ -166,7 +166,9 @@
     },
     "emptyTitle": "No properties match your current filters",
     "emptySubtitle": "Try broadening your JOD price or area bounds, or clear individual active filters below.",
-    "clearOneFilter": "Remove {filter}"
+    "clearOneFilter": "Remove {filter}",
+    "moreOptionsAbove": "Scroll up for previous options",
+    "moreOptionsBelow": "Scroll down for more options"
   },
   "map": {
     "loading": "Loading interactive map...",
