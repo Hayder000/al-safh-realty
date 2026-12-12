@@ -27,9 +27,6 @@ interface HeroSwitcherIslandProps {
   locale: AppLocale;
 }
 
-const OVERLAY_LIGHT_SCRIM =
-  'linear-gradient(180deg, rgba(246, 247, 245, 0.86) 0%, rgba(246, 247, 245, 0.44) 22%, rgba(246, 247, 245, 0.0) 39%, rgba(246, 247, 245, 0.0) 69%, rgba(246, 247, 245, 0.66) 87%, rgba(246, 247, 245, 0.97) 100%)';
-
 function SlideOverlayImage({ slide, visible }: { slide: HeroSlideItem; visible: boolean }) {
   const {
     props: { srcSet: desktopSet, src: desktopSrc, alt, ...rest },
@@ -59,13 +56,17 @@ export function HeroSwitcherIsland({ slides, locale }: HeroSwitcherIslandProps) 
   const [activeIndex, setActiveIndex] = useState(0);
   const [mountedIndices, setMountedIndices] = useState<number[]>([]);
 
-  const ensureMounted = (index: number) => {
-    if (index === 0) return;
-    setMountedIndices((prev) => (prev.includes(index) ? prev : [...prev, index]));
+  const preloadSlideImage = (slide: HeroSlideItem) => {
+    if (typeof window === 'undefined') return;
+    const isSmall = window.matchMedia('(max-width: 767px)').matches;
+    const loader = new window.Image();
+    loader.src = isSmall ? slide.mobileImageSrc : slide.imageSrc;
   };
 
   const selectSlide = (index: number) => {
-    ensureMounted(index);
+    if (index > 0) {
+      setMountedIndices((prev) => (prev.includes(index) ? prev : [...prev, index]));
+    }
     setActiveIndex(index);
   };
 
@@ -87,11 +88,6 @@ export function HeroSwitcherIsland({ slides, locale }: HeroSwitcherIslandProps) 
               />
             );
           })}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0"
-            style={{ background: OVERLAY_LIGHT_SCRIM }}
-          />
         </div>
       ) : null}
 
@@ -106,24 +102,25 @@ export function HeroSwitcherIsland({ slides, locale }: HeroSwitcherIslandProps) 
         >
           {slides.map((slide, index) => {
             const selected = index === activeIndex;
+            const num = index + 1;
             return (
               <button
                 key={slide.id}
                 type="button"
-                data-testid={`hero-slide-tab-0${index + 1}`}
+                data-testid={`hero-slide-tab-${num}`}
                 onClick={() => selectSlide(index)}
-                onMouseEnter={() => ensureMounted(index)}
-                onFocus={() => ensureMounted(index)}
+                onMouseEnter={() => preloadSlideImage(slide)}
+                onFocus={() => preloadSlideImage(slide)}
                 aria-pressed={selected}
                 className={cn(
                   'smooth-interactive inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-[6px] border px-3 py-1.5 text-start text-xs font-semibold sm:justify-start',
                   selected
                     ? 'border-[var(--accent-primary)] bg-[var(--accent-soft)] text-[var(--accent-primary)]'
-                    : 'border-transparent bg-white/60 text-[var(--text-secondary)] hover:border-[var(--border-rule)] hover:bg-white hover:text-[var(--text-primary)]',
+                    : 'border-transparent bg-white/75 text-[var(--text-secondary)] hover:border-[var(--border-rule)] hover:bg-white hover:text-[var(--text-primary)]',
                 )}
               >
                 <span dir="ltr" className="font-mono text-[11px] font-semibold">
-                  0{index + 1}
+                  {num}
                 </span>
                 <span className="truncate">{slide.neighborhoodName}</span>
               </button>

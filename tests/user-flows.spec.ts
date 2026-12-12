@@ -279,8 +279,20 @@ test.describe('Al-Safh Realty core user flows', () => {
       await expect(telemetry).toContainText('10');
 
       const titleBefore = await page.getByTestId('hero-active-title').innerText();
-      await page.getByTestId('hero-slide-tab-02').click();
-      await expect(page.getByTestId('hero-slide-tab-02')).toHaveAttribute('aria-pressed', 'true');
+      // Hovering tab 2 must not alter DOM overlays or switch active slide before click
+      const overlayCountBefore = await page
+        .locator('[data-testid="hero-showcase-switcher"] ~ *, section picture')
+        .count();
+      await page.getByTestId('hero-slide-tab-2').hover();
+      expect(await page.getByTestId('hero-active-title').innerText()).toEqual(titleBefore);
+      expect(
+        await page.locator('[data-testid="hero-showcase-switcher"] ~ *, section picture').count(),
+      ).toBe(overlayCountBefore);
+
+      await page.getByTestId('hero-slide-tab-2').click();
+      await expect(page.getByTestId('hero-slide-tab-2')).toHaveAttribute('aria-pressed', 'true');
+      await expect(page.getByTestId('hero-slide-tab-1')).toContainText('1');
+      await expect(page.getByTestId('hero-slide-tab-1')).not.toContainText('01');
       const titleAfter = await page.getByTestId('hero-active-title').innerText();
       expect(titleAfter).not.toEqual(titleBefore);
 

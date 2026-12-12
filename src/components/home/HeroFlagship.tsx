@@ -21,9 +21,6 @@ interface HeroFlagshipProps {
   locale: AppLocale;
 }
 
-const HERO_LIGHT_SCRIM =
-  'linear-gradient(180deg, rgba(246, 247, 245, 0.86) 0%, rgba(246, 247, 245, 0.44) 22%, rgba(246, 247, 245, 0.0) 39%, rgba(246, 247, 245, 0.0) 69%, rgba(246, 247, 245, 0.66) 87%, rgba(246, 247, 245, 0.97) 100%)';
-
 export async function HeroFlagship({
   slides,
   totalCount,
@@ -64,19 +61,13 @@ export async function HeroFlagship({
   return (
     <section
       aria-label={t('heroTitle')}
-      className="relative isolate flex min-h-[calc(100svh-2.25rem)] w-full scroll-mt-24 flex-col justify-between overflow-x-clip bg-[#E2E8EB] pt-20 pb-4 text-[var(--text-primary)] sm:pt-24 lg:pt-24 lg:pb-5"
+      className="relative isolate flex min-h-[calc(100svh-2.25rem)] w-full scroll-mt-24 flex-col justify-between overflow-x-clip bg-[#DCE3E7] pt-20 pb-4 text-[var(--text-primary)] sm:pt-24 lg:pt-24 lg:pb-5"
     >
       <div className="pointer-events-none absolute inset-0 -z-10">
         <picture>
           <source media="(max-width: 767px)" srcSet={leadSlide.mobileImageSrc} />
           <img {...leadRest} src={desktopSrc} srcSet={desktopSet} alt={leadAlt} />
         </picture>
-
-        <div
-          aria-hidden="true"
-          className="absolute inset-0"
-          style={{ background: HERO_LIGHT_SCRIM }}
-        />
       </div>
 
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-6 px-4 sm:px-6 lg:px-8">
@@ -84,12 +75,12 @@ export async function HeroFlagship({
           <h1 className="font-display-editorial text-4xl text-[var(--text-primary)] sm:text-5xl lg:text-[4rem]">
             {t('heroTitle')}
           </h1>
-          <p className="mt-3 max-w-lg text-base leading-relaxed text-[#343C43] sm:text-lg">
+          <p className="mt-3 max-w-lg text-base leading-relaxed text-[#2C343A] sm:text-lg">
             {t('heroSubtitle')}
           </p>
         </div>
 
-        <div aria-hidden="true" className="min-h-[10svh] sm:min-h-[16svh] lg:min-h-[20svh]" />
+        <div aria-hidden="true" className="min-h-[12svh] sm:min-h-[18svh] lg:min-h-[22svh]" />
 
         <div className="w-full space-y-2.5">
           <HeroSwitcherIsland slides={serializedSlides} locale={locale} />
@@ -99,7 +90,7 @@ export async function HeroFlagship({
           <ul
             data-testid="hero-telemetry-line"
             aria-label={t('metrics.curatedCount')}
-            className="grid grid-cols-2 gap-x-6 gap-y-1.5 border-t border-[#171A1D]/12 pt-3 text-xs text-[#3C444B] sm:flex sm:flex-wrap sm:items-center sm:justify-between"
+            className="grid grid-cols-2 gap-x-6 gap-y-1.5 rounded-[8px] border border-[var(--border-rule)] bg-[var(--bg-surface)]/92 px-4 py-2.5 text-xs text-[#2C343A] sm:flex sm:flex-wrap sm:items-center sm:justify-between"
           >
             <li className="font-medium">
               <span className="font-mono font-semibold text-[var(--text-primary)] tabular-nums">

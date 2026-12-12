@@ -146,7 +146,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             <ol className="divide-y divide-[var(--border-rule)] border-t border-b border-[var(--border-rule)] lg:col-span-7">
               <li className="grid grid-cols-1 gap-2 py-4 sm:grid-cols-12 sm:items-baseline sm:gap-4">
                 <span className="font-mono text-xs font-medium text-[var(--accent-primary)] sm:col-span-1">
-                  01
+                  1
                 </span>
                 <h3 className="text-sm font-bold text-[var(--text-primary)] sm:col-span-4">
                   {t('advisory.point1Title')}
@@ -157,7 +157,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </li>
               <li className="grid grid-cols-1 gap-2 py-4 sm:grid-cols-12 sm:items-baseline sm:gap-4">
                 <span className="font-mono text-xs font-medium text-[var(--accent-primary)] sm:col-span-1">
-                  02
+                  2
                 </span>
                 <h3 className="text-sm font-bold text-[var(--text-primary)] sm:col-span-4">
                   {t('advisory.point2Title')}
@@ -168,7 +168,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </li>
               <li className="grid grid-cols-1 gap-2 py-4 sm:grid-cols-12 sm:items-baseline sm:gap-4">
                 <span className="font-mono text-xs font-medium text-[var(--accent-primary)] sm:col-span-1">
-                  03
+                  3
                 </span>
                 <h3 className="text-sm font-bold text-[var(--text-primary)] sm:col-span-4">
                   {t('advisory.point3Title')}
